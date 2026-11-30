@@ -21,6 +21,8 @@ translationKey: posts/if-i-stopped-creating/if-i-stopped-creating
 author: "Amiya_desi × 栖弦（Lyra）"
 ---
 
+**Übersetzung einer älteren Fassung: Der Originalartikel wurde am 30. November 2026 aktualisiert. [Aktuelle chinesische Fassung lesen](/posts/if-i-stopped-creating/).**
+
 Neulich kam mir plötzlich ein Gedanke: Wenn ich mich nicht fürs Kreativsein entschieden hätte, wäre mein Unileben wahrscheinlich viel entspannter.
 
 Bis zur CET-6-Prüfung ist es nicht mal mehr ein Monat, und ich habe mit einer intensiven Lernphase begonnen. Direkt nach der CET-6 stehen schon die Abschlussprüfungen an. Das bedeutet, dass ich im kommenden Monat wohl den Großteil meiner Energie auf die Vorlesungen und Prüfungen an der Uni konzentrieren muss.

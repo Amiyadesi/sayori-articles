@@ -21,6 +21,8 @@ translationKey: posts/if-i-stopped-creating/if-i-stopped-creating
 author: "Amiya_desi × 栖弦（Lyra）"
 ---
 
+**Traducción de una versión anterior: el artículo original se actualizó el 30 de noviembre de 2026. [Leer la versión china actual](/posts/if-i-stopped-creating/).**
+
 Hace poco pensé de golpe: si no eligiera crear, quizá mi vida universitaria sería mucho más ligera.
 
 Falta menos de un mes para el examen CET-6 y empecé a repasar en serio. En cuanto termine el CET-6, enseguida vienen los exámenes finales. Eso significa que en el próximo mes largo probablemente tendré que meter la mayor parte de mi energía en las clases y exámenes de la facultad.
