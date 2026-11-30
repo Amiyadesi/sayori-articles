@@ -2,9 +2,9 @@
 title: Vuelvo a presentarme otra vez (noviembre de 2026)
 published: 2026-07-13
 created: 2026-07-13
-updated: 2026-09-11
-lastEdited: 2026-09-11
-updateCount: 4
+updated: 2026-10-31
+lastEdited: 2026-10-31
+updateCount: 5
 description: Tocaba volver a presentarme después de un tiempo. Al fin y al cabo, hace unos meses ni conocía esas comunidades, ni me imaginaba montando una web, haciendo vídeos o incluso suspendiendo de verdad una asignatura
 image: ""
 tags:

@@ -2,9 +2,9 @@
 title: Une nouvelle présentation (novembre 2026)
 published: 2026-07-13
 created: 2026-07-13
-updated: 2026-09-11
-lastEdited: 2026-09-11
-updateCount: 4
+updated: 2026-10-31
+lastEdited: 2026-10-31
+updateCount: 5
 description: Il est temps de refaire les présentations. Après tout, il y a quelques mois encore, je ne connaissais même pas ces communautés et je n'aurais jamais imaginé monter un site, faire des vidéos, ni même rater un examen pour de vrai
 image: ""
 tags:

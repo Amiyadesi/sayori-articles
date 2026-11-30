@@ -2,9 +2,9 @@
 title: Noch mal eine kurze Vorstellung (November 2026)
 published: 2026-07-13
 created: 2026-07-13
-updated: 2026-09-11
-lastEdited: 2026-09-11
-updateCount: 4
+updated: 2026-10-31
+lastEdited: 2026-10-31
+updateCount: 5
 description: Es ist wieder Zeit, mich neu vorzustellen. Immerhin kannte ich vor ein paar Monaten diese ganzen Communities noch gar nicht und hätte nie gedacht, dass ich mal Websites baue, Videos mache oder tatsächlich durch eine Prüfung rassle
 image: ""
 tags:

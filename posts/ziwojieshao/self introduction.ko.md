@@ -2,9 +2,9 @@
 title: 또 한 번 자기소개를 해봅니다 (2026년 11월)
 published: 2026-07-13
 created: 2026-07-13
-updated: 2026-09-11
-lastEdited: 2026-09-11
-updateCount: 4
+updated: 2026-10-31
+lastEdited: 2026-10-31
+updateCount: 5
 description: 가끔씩은 자기소개를 다시 써보려고 합니다. 몇 달 전의 저는 그런 커뮤니티들이 있는지도 몰랐고, 웹사이트를 만들거나 영상을 찍을 줄도, 심지어 진짜로 학점을 말아먹고 재수강하게 될 줄도 몰랐으니까요.
 image: ""
 tags:

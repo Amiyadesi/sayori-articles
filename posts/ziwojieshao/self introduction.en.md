@@ -3,9 +3,9 @@ translationKey: posts/ziwojieshao/self introduction
 title: Another Self-Introduction (November 2026)
 published: 2026-07-13
 created: 2026-07-13
-updated: 2026-09-11
-lastEdited: 2026-09-11
-updateCount: 4
+updated: 2026-10-31
+lastEdited: 2026-10-31
+updateCount: 5
 description: Time to reintroduce myself again. After all, a few months ago I didn't know about those communities, nor did I expect to build websites, make videos, or even actually fail a course.
 image: ""
 tags: ["Summer 2026","Growth Reflection","Indie Game","Godot"]

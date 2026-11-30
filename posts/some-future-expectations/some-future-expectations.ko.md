@@ -1,10 +1,10 @@
 ---
-title: "아직 완성하지 못한 생각들, 여기에 적어 두기"
+title: "내가 바라는 장기적인 AI 동반자: 아직 완성되지 않은 생각들"
 published: 2026-11-26
 created: 2026-11-26
-updated: 2026-11-26
-lastEdited: 2026-11-26
-updateCount: 0
+updated: 2026-11-30
+lastEdited: 2026-11-30
+updateCount: 1
 description: "아직 다 정리되지 않은 생각들. AI 슈퍼 파트너가 있었으면 좋겠다, 하하."
 image: ""
 tags:

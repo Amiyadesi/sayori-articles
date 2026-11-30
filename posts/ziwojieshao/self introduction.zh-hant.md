@@ -3,9 +3,9 @@ translationKey: posts/ziwojieshao/self introduction
 title: 又來做一次自我介紹了（2026 年 11 月）
 published: 2026-07-13
 created: 2026-07-13
-updated: 2026-09-11
-lastEdited: 2026-09-11
-updateCount: 4
+updated: 2026-10-31
+lastEdited: 2026-10-31
+updateCount: 5
 description: 隔一段時間重新介紹一次自己吧。畢竟幾個月前的我還不知道那些社區，也沒想到自己會去搭網站、做視頻，甚至真的掛科
 image: ""
 tags:

@@ -2,9 +2,9 @@
 title: またまた自己紹介を書いてみる（2026年11月）
 published: 2026-07-13
 created: 2026-07-13
-updated: 2026-09-11
-lastEdited: 2026-09-11
-updateCount: 4
+updated: 2026-10-31
+lastEdited: 2026-10-31
+updateCount: 5
 description: たまには改めて自己紹介をしてみようと思う。なにせ数ヶ月前の自分は、あんなコミュニティの存在も知らなかったし、サイトを作ったり動画を作ったり、さらには本当に単位を落としたりするなんて思ってもいなかったから
 image: ""
 tags:

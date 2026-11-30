@@ -1,10 +1,10 @@
 ---
-title: "Ein paar unfertige Gedanken, hier festgehalten"
+title: "Was ich mir von einer langfristigen KI-Begleiterin wünsche: einige unfertige Gedanken"
 published: 2026-11-26
 created: 2026-11-26
-updated: 2026-11-26
-lastEdited: 2026-11-26
-updateCount: 0
+updated: 2026-11-30
+lastEdited: 2026-11-30
+updateCount: 1
 description: "Noch nicht zu Ende gedacht. Von einer KI-Supergefährtin träume ich trotzdem, haha."
 image: ""
 tags:

@@ -1,10 +1,10 @@
 ---
-title: "まだ形になっていないアイデアを、ここに書き留めておく"
+title: "長く付き合う AI パートナーに望むこと：まだまとまらない考え"
 published: 2026-11-26
 created: 2026-11-26
-updated: 2026-11-26
-lastEdited: 2026-11-26
-updateCount: 0
+updated: 2026-11-30
+lastEdited: 2026-11-30
+updateCount: 1
 description: "まだまとまっていない考え。AIのスーパー相棒がいたらいいな（笑）"
 image: ""
 tags:

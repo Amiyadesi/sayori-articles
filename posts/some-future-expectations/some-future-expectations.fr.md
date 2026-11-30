@@ -1,10 +1,10 @@
 ---
-title: "Quelques idées inachevées, notées ici"
+title: "Ma compagne IA à long terme idéale : quelques idées inachevées"
 published: 2026-11-26
 created: 2026-11-26
-updated: 2026-11-26
-lastEdited: 2026-11-26
-updateCount: 0
+updated: 2026-11-30
+lastEdited: 2026-11-30
+updateCount: 1
 description: "Des idées en chantier. Je rêve toujours d’une super-compagne IA, haha."
 image: ""
 tags:

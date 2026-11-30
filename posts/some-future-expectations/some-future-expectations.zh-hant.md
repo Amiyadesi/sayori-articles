@@ -1,10 +1,10 @@
 ---
-title: 一些未完成的想法，記錄於此
+title: "我想要怎樣的 AI 長期伴侶：一些未完成的想法"
 published: 2026-11-26
 created: 2026-11-26
-updated: 2026-11-26
-lastEdited: 2026-11-26
-updateCount: 0
+updated: 2026-11-30
+lastEdited: 2026-11-30
+updateCount: 1
 description: 還沒想完的一些點子，還是很期待有個 AI 超級伴侶，哈哈。
 image: ""
 tags:

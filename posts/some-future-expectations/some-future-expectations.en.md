@@ -1,10 +1,10 @@
 ---
-title: "A Few Unfinished Ideas, Jotted Down"
+title: "What I Want in a Long-Term AI Companion: A Few Unfinished Ideas"
 published: 2026-11-26
 created: 2026-11-26
-updated: 2026-11-26
-lastEdited: 2026-11-26
-updateCount: 0
+updated: 2026-11-30
+lastEdited: 2026-11-30
+updateCount: 1
 description: "Unfinished thoughts. Still hoping for an AI super-companion, haha."
 image: ""
 tags:

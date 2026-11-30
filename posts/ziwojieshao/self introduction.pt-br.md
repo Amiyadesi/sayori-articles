@@ -2,9 +2,9 @@
 title: Fazendo mais uma apresentação (novembro de 2026)
 published: 2026-07-13
 created: 2026-07-13
-updated: 2026-09-11
-lastEdited: 2026-09-11
-updateCount: 4
+updated: 2026-10-31
+lastEdited: 2026-10-31
+updateCount: 5
 description: Hora de me apresentar de novo depois de um tempo. Afinal, há poucos meses eu nem conhecia essas comunidades, nem imaginava que ia montar site, fazer vídeo ou até reprovar em matéria de verdade
 image: ""
 tags:

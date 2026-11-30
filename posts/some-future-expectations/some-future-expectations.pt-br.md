@@ -1,10 +1,10 @@
 ---
-title: "Algumas ideias inacabadas, anotadas aqui"
+title: "O que espero de uma companheira de IA de longo prazo: algumas ideias inacabadas"
 published: 2026-11-26
 created: 2026-11-26
-updated: 2026-11-26
-lastEdited: 2026-11-26
-updateCount: 0
+updated: 2026-11-30
+lastEdited: 2026-11-30
+updateCount: 1
 description: "Ideias ainda em aberto. Continuo sonhando com uma supercompanheira de IA, haha."
 image: ""
 tags:
