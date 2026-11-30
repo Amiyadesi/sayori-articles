@@ -57,8 +57,8 @@ translationKey: "posts/site-article-index/site-article-index"
 | --- | --- | --- |
 | 01 | [Neuanfang, das Game-Dev-Leben von Null an](../re0-game-dev-life/) | Sommer 2026 · Resümee der Prüfungsphase: Entwicklungsstruggles von März bis Juni und Neuanfang |
 | 02 | [Zusammenfassung nach dem GMTK Jam](../after-gmtk/) | Sommer 2026 · Resümee zum GMTK Jam: Extreme Sechs-Stunden-Feature-Kürzungen und erfolgreicher Abschluss |
-| 03 | [Watchkeeper-Entwicklertagebuch 01: Die Gegenwart bewahren, in die Zukunft blicken](../osgj-log-1/) | Herbst 2026 · Entwicklung eines Rätselspiels über zwei Zeitebenen |
-| 04 | [Watchkeeper: Ein Rätselspiel über das Sehen und Verändern der Zukunft](../osgj-finished/) | Herbst 2026 · Das fertige Spiel, der Jam und die Suche nach einem eigenen Stil |
+| 03 | [Watchkeeper-Entwicklertagebuch 01: Die Gegenwart bewahren, in die Zukunft blicken · chinesisch](/posts/osgj-log-1/) | Herbst 2026 · Entwicklung eines Rätselspiels über zwei Zeitebenen |
+| 04 | [Watchkeeper: Ein Rätselspiel über das Sehen und Verändern der Zukunft · chinesisch](/posts/osgj-finished/) | Herbst 2026 · Das fertige Spiel, der Jam und die Suche nach einem eigenen Stil |
 
 ## Serie 3: Aufzeichnungen zu Internet-Communitys und Open-Source-Diensten
 

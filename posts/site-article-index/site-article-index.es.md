@@ -57,8 +57,8 @@ Este es el índice general de todos los artículos públicos del sitio, organiza
 | --- | --- | --- |
 | 01 | [Partiendo de nuevo, vida de desarrollo de videojuegos desde cero](../re0-game-dev-life/) | Verano de 2026 · Balance de exámenes finales sobre los tropiezos de marzo a junio y volver a arrancar |
 | 02 | [Resumen tras la GMTK Jam](../after-gmtk/) | Verano de 2026 · Recortar funciones a contrarreloj en seis horas para la GMTK Jam y balance al terminar |
-| 03 | [Diario de desarrollo de Watchkeeper 01: cuidar el presente, mirar al futuro](../osgj-log-1/) | Otoño de 2026 · Desarrollo de un juego de puzles en dos épocas |
-| 04 | [Watchkeeper: un juego de puzles sobre ver y cambiar el futuro](../osgj-finished/) | Otoño de 2026 · El juego terminado, la jam y la búsqueda de un estilo propio |
+| 03 | [Diario de desarrollo de Watchkeeper 01: cuidar el presente, mirar al futuro · en chino](/posts/osgj-log-1/) | Otoño de 2026 · Desarrollo de un juego de puzles en dos épocas |
+| 04 | [Watchkeeper: un juego de puzles sobre ver y cambiar el futuro · en chino](/posts/osgj-finished/) | Otoño de 2026 · El juego terminado, la jam y la búsqueda de un estilo propio |
 
 ## Serie 3: Registro de comunidades de internet y servicios abiertos
 
