@@ -2,9 +2,9 @@
 title: Site Article & Series Index
 published: 2026-07-02
 created: 2026-07-02
-updated: 2026-10-17
-lastEdited: 2026-10-17
-updateCount: 5
+updated: 2026-11-30
+lastEdited: 2026-11-30
+updateCount: 6
 description: Complete directory of public articles on this blog organized by three major categories — Personal Records, Subjective Thoughts, and Tutorials & Guides — and their reading series.
 image: ""
 tags:
@@ -49,7 +49,7 @@ This page is the master directory of public articles on this site, organized int
 | --- | --- | --- |
 | 01 | [Before 18: From Running and Fitness to Making My First Game](../before-18-record/) | Before 18 · Weight loss, running, and shipping my first game |
 | 02 | [Age 18 to 19 Record](../age-18-to-19-record/) | Age 18–19 · Freshman year game dev, life changes, and self-observation |
-| 03 | [Re-introducing Myself (July 2026)](../ziwojieshao/self-introduction/) | Summer 2026 · End-of-semester stocktaking of skills and projects |
+| 03 | [Re-introducing Myself (November 2026)](../ziwojieshao/self-introduction/) | Autumn 2026 · A fresh look at skills, projects, and life |
 | 04 | [A Bitter Summer at 19: Trying to Awaken the Core of Cursed Energy?](../summer-2026-end/) | Summer 2026 · Why learning more tools made it harder to finish a game |
 
 ## Series 2: Indie Game Dev & Game Jam Logs
@@ -58,6 +58,8 @@ This page is the master directory of public articles on this site, organized int
 | --- | --- | --- |
 | 01 | [Starting Over: Game Dev Life from Zero](../re0-game-dev-life/) | Summer 2026 · End-of-term reflection on March–June dev struggles |
 | 02 | [Post-GMTK Jam Summary](../after-gmtk/) | Summer 2026 · Cutting scope in the final six hours to ship a playable jam entry |
+| 03 | [Watchkeeper Devlog 01: Hold On to the Present, Look to the Future](../osgj-log-1/) | Autumn 2026 · Developing a puzzle game across two eras |
+| 04 | [I Made Watchkeeper, a Puzzle Game About Seeing and Changing the Future](../osgj-finished/) | Autumn 2026 · The finished game, the jam, and finding a creative style |
 
 ## Series 3: Internet Communities & Open Services Notes
 
@@ -108,6 +110,7 @@ This page is the master directory of public articles on this site, organized int
 | 02 | [15 Self-Reflection Questions for Independent Bloggers](../independent-blog-self-check-15-draft/) | My relationship with blogging beyond metrics |
 | 03 | [The Creator's Confidence Loop — Trapped Inside It](../creaters-confidence-circle/) | Positive and negative feedback loops in indie creation |
 | 04 | [After Making SubaruTap, I Rethought What It Means to Be a Content Creator](../subarutap-and-selfthink/) | Identity tension, shipping small works, and sustainable creation |
+| 05 | [If I Stopped Creating, University Life Might Hurt Less](../if-i-stopped-creating/) | University life, creative anxiety, and the reasons to keep creating |
 
 ## Series 3: Peers & University Observations
 

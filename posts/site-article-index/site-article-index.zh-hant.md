@@ -2,9 +2,9 @@
 title: 本站文章與系列索引
 published: 2026-07-02
 created: 2026-07-02
-updated: 2026-10-17
-lastEdited: 2026-10-17
-updateCount: 5
+updated: 2026-11-30
+lastEdited: 2026-11-30
+updateCount: 6
 description: 按「個人記錄」「主觀思考」「教程教學」三大類與站內系列整理全部公開文章，方便按主題和閱讀順序查找
 image: ""
 tags:
@@ -50,7 +50,7 @@ translationKey: posts/site-article-index/site-article-index
 | --- | --- | --- |
 | 01 | [18 歲前記錄：從跑步、健身到第一次做遊戲](../before-18-record/) | 18 歲前 · 減肥、跑步與第一次把遊戲做出來 |
 | 02 | [18到19歲記錄](../age-18-to-19-record/) | 18–19 歲 · 大一遊戲開發、生活變化與自我觀察 |
-| 03 | [又來做一次自我介紹了（2026 年 7 月）](../ziwojieshao/self-introduction/) | 2026 夏 · 學期末重新梳理技能、項目與狀態 |
+| 03 | [又來做一次自我介紹了（2026 年 11 月）](../ziwojieshao/self-introduction/) | 2026 秋 · 重新梳理技能、項目與狀態 |
 | 04 | [19歲的苦夏，也想覺醒”咒力“的核心？](../summer-2026-end/) | 2026 夏 · 暑假復盤：為什麼會的東西變多了，反而做不出遊戲 |
 
 ## 系列 2：獨立遊戲開發與 Jam 真實記錄
@@ -59,6 +59,8 @@ translationKey: posts/site-article-index/site-article-index
 | --- | --- | --- |
 | 01 | [再次啟程，從零開始的遊戲開發生活](../re0-game-dev-life/) | 2026 夏 · 期末周復盤 3–6 月開發掙扎與重新出發 |
 | 02 | [GmtkJam之後的總結](../after-gmtk/) | 2026 夏 · GMTK Jam 極限六小時砍功能與完賽復盤 |
+| 03 | [《守望》開發日誌01：守住現在，望向未來](../osgj-log-1/) | 2026 秋 · 雙時代解謎遊戲的開發記錄 |
+| 04 | [我做了個能先看未來、再改變結果的解謎遊戲〈守望〉，現在可以試玩了](../osgj-finished/) | 2026 秋 · 成品介紹、Jam 復盤與創作風格思考 |
 
 ## 系列 3：互聯網社區與開源服務整理記錄
 
@@ -109,6 +111,7 @@ translationKey: posts/site-article-index/site-article-index
 | 02 | [獨立博客自省問卷 15 題答卷](../independent-blog-self-check-15-draft/) | 我與獨立博客的關係，不把寫作做成指標競賽 |
 | 03 | [創作者的自信心循環——深陷其中的我們](../creaters-confidence-circle/) | 獨立遊戲與創作中的正負反饋循環與破局 |
 | 04 | [做完SubaruTap後，我重新思考了我作為內容創作者這件事](../subarutap-and-selfthink/) | 多重身份撕扯、小作品閉環與持續表達 |
+| 05 | [如果我不創作，大學生活也許就沒那麼痛苦了](../if-i-stopped-creating/) | 大學生活、創作壓力與繼續表達的理由 |
 
 ## 系列 3：同齡人與外部世界觀察
 
