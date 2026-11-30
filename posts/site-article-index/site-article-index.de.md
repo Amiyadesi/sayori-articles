@@ -2,9 +2,9 @@
 title: Artikel- und Serienindex dieser Website
 published: 2026-07-02
 created: 2026-07-02
-updated: 2026-10-17
-lastEdited: 2026-10-17
-updateCount: 5
+updated: 2026-11-30
+lastEdited: 2026-11-30
+updateCount: 6
 description: Alle veröffentlichten Artikel sortiert nach den drei Hauptkategorien „Persönliche Notizen“, „Subjektive Gedanken“ und „Anleitungen & Tutorials“ sowie nach Serien, um sie bequem nach Thema und Lesereihenfolge zu finden
 image: ""
 tags:
@@ -48,7 +48,7 @@ translationKey: "posts/site-article-index/site-article-index"
 | --- | --- | --- |
 | 01 | [Aufzeichnungen vor dem 18. Lebensjahr: Vom Laufen und Krafttraining bis zum ersten eigenen Spiel](../before-18-record/) | Vor dem 18. · Abnehmen, Laufen und das erste Spiel umsetzen |
 | 02 | [Aufzeichnungen vom 18. bis 19. Lebensjahr](../age-18-to-19-record/) | 18–19 Jahre · Gamedev im ersten Semester, Lebensveränderungen und Selbstbeobachtung |
-| 03 | [Zeit für eine erneute Selbstvorstellung (Juli 2026)](../ziwojieshao/self-introduction/) | Sommer 2026 · Neuordnung von Fähigkeiten, Projekten und Status zum Semesterende |
+| 03 | [Zeit für eine erneute Selbstvorstellung (November 2026)](../ziwojieshao/self-introduction/) | Herbst 2026 · Fähigkeiten, Projekte und Leben im Überblick |
 | 04 | [Der schmerzhafte Sommer mit 19 – will man wirklich das Zentrum der „Fluchenergie“ erwecken?](../summer-2026-end/) | Sommer 2026 · Sommerferien-Resümee: Warum man mehr kann, aber trotzdem kein Spiel fertigbekommt |
 
 ## Serie 2: Echte Aufzeichnungen zu Indie-Game-Entwicklung & Jams
@@ -57,6 +57,8 @@ translationKey: "posts/site-article-index/site-article-index"
 | --- | --- | --- |
 | 01 | [Neuanfang, das Game-Dev-Leben von Null an](../re0-game-dev-life/) | Sommer 2026 · Resümee der Prüfungsphase: Entwicklungsstruggles von März bis Juni und Neuanfang |
 | 02 | [Zusammenfassung nach dem GMTK Jam](../after-gmtk/) | Sommer 2026 · Resümee zum GMTK Jam: Extreme Sechs-Stunden-Feature-Kürzungen und erfolgreicher Abschluss |
+| 03 | [Watchkeeper-Entwicklertagebuch 01: Die Gegenwart bewahren, in die Zukunft blicken](../osgj-log-1/) | Herbst 2026 · Entwicklung eines Rätselspiels über zwei Zeitebenen |
+| 04 | [Watchkeeper: Ein Rätselspiel über das Sehen und Verändern der Zukunft](../osgj-finished/) | Herbst 2026 · Das fertige Spiel, der Jam und die Suche nach einem eigenen Stil |
 
 ## Serie 3: Aufzeichnungen zu Internet-Communitys und Open-Source-Diensten
 
@@ -107,6 +109,7 @@ translationKey: "posts/site-article-index/site-article-index"
 | 02 | [Fragebogen zur Selbstreflexion für Indie-Blogs in 15 Fragen](../independent-blog-self-check-15-draft/) | Meine Beziehung zu Indie-Blogs, das Schreiben nicht zum Metrik-Wettbewerb machen |
 | 03 | [Der Teufelskreis des Selbstvertrauens von Creatorn – Wenn wir tief darin stecken](../creaters-confidence-circle/) | Positive und negative Feedbackschleifen in Indie-Spielen und kreativer Arbeit sowie Wege daraus |
 | 04 | [Nach der Fertigstellung von SubaruTap habe ich meine Rolle als Content Creator neu überdenkt](../subarutap-and-selfthink/) | Zerrissenheit durch mehrere Identitäten, geschlossene Kreisläufe kleiner Projekte und kontinuierlicher Ausdruck |
+| 05 | [Wenn ich nicht selbst etwas erschaffen würde, täte das Unileben vielleicht weniger weh](../if-i-stopped-creating/) | Uni, kreativer Druck und die Gründe weiterzumachen |
 
 ## Serie 3: Beobachtung von Altersgenossen und der Außenwelt
 

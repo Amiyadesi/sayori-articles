@@ -2,9 +2,9 @@
 title: Índice de artigos e séries do site
 published: 2026-07-02
 created: 2026-07-02
-updated: 2026-10-17
-lastEdited: 2026-10-17
-updateCount: 5
+updated: 2026-11-30
+lastEdited: 2026-11-30
+updateCount: 6
 description: Todos os artigos públicos organizados nas três categorias principais — "Registros pessoais", "Reflexões pessoais" e "Tutoriais e guias" — além das séries do site, para facilitar a busca por tema e ordem de leitura
 image: ""
 tags:
@@ -48,7 +48,7 @@ Este é o diretório geral de todos os artigos públicos do site, organizados em
 | --- | --- | --- |
 | 01 | [Registro antes dos 18 anos: de corrida e musculação à criação do primeiro jogo](../before-18-record/) | Antes dos 18 anos · Perda de peso, corrida e a criação do primeiro jogo |
 | 02 | [Registro dos 18 aos 19 anos](../age-18-to-19-record/) | 18 a 19 anos · Desenvolvimento de jogos no primeiro ano de faculdade, mudanças na vida e auto-observação |
-| 03 | [Fazendo outra autoapresentação (julho de 2026)](../ziwojieshao/self-introduction/) | Verão de 2026 · Reorganização de habilidades, projetos e estado no final do semestre |
+| 03 | [Fazendo outra autoapresentação (novembro de 2026)](../ziwojieshao/self-introduction/) | Outono de 2026 · Uma nova visão das habilidades, projetos e vida |
 | 04 | [O verão amargo dos 19 anos, querendo despertar o núcleo da "energia amaldiçoada"?](../summer-2026-end/) | Verão de 2026 · Retrospectiva das férias de verão: por que, quanto mais coisas aprendo, menos consigo fazer jogos |
 
 ## Série 2: Desenvolvimento de jogos independentes e registros reais de Jam
@@ -57,6 +57,8 @@ Este é o diretório geral de todos os artigos públicos do site, organizados em
 | --- | --- | --- |
 | 01 | [Recomeçando, a vida de desenvolvimento de jogos do zero](../re0-game-dev-life/) | Verão de 2026 · Retrospectiva da semana de provas, lutas de desenvolvimento de março a junho e recomeço |
 | 02 | [Resumo após a GmtkJam](../after-gmtk/) | Verão de 2026 · Corte de funcionalidades em limite de seis horas na GMTK Jam e retrospectiva de conclusão |
+| 03 | [Diário de desenvolvimento de Watchkeeper 01: cuidar do presente, olhar para o futuro](../osgj-log-1/) | Outono de 2026 · Desenvolvimento de um jogo de quebra-cabeças em duas épocas |
+| 04 | [Watchkeeper: um jogo de quebra-cabeças sobre ver e mudar o futuro](../osgj-finished/) | Outono de 2026 · O jogo concluído, a jam e a busca por um estilo próprio |
 
 ## Série 3: Registros de organização de comunidades da internet e serviços de código aberto
 
@@ -107,6 +109,7 @@ Este é o diretório geral de todos os artigos públicos do site, organizados em
 | 02 | [Questionário de introspecção de blogueiro independente (15 perguntas)](../independent-blog-self-check-15-draft/) | Minha relação com blogs independentes, sem transformar a escrita em uma competição de métricas |
 | 03 | [O ciclo de autoconfiança dos criadores — nós presos nele](../creaters-confidence-circle/) | O ciclo de feedback positivo e negativo em jogos independentes e criação, e como superá-lo |
 | 04 | [Depois de terminar o SubaruTap, repensei meu papel como criador de conteúdo](../subarutap-and-selfthink/) | Conflito de identidades múltiplas, fechamento de ciclo de obras menores e expressão contínua |
+| 05 | [Talvez a vida universitária doesse menos se eu não criasse](../if-i-stopped-creating/) | Vida universitária, ansiedade criativa e motivos para continuar criando |
 
 ## Série 3: Observações sobre os colegas de geração e o mundo exterior
 

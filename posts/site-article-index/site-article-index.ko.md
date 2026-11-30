@@ -2,9 +2,9 @@
 title: 사이트 글 및 시리즈 색인
 published: 2026-07-02
 created: 2026-07-02
-updated: 2026-10-17
-lastEdited: 2026-10-17
-updateCount: 5
+updated: 2026-11-30
+lastEdited: 2026-11-30
+updateCount: 6
 description: 「개인 기록」, 「주관적 사고」, 「튜토리얼」 세 가지 큰 분류와 사이트 내 시리즈별로 전체 공개 글을 정리해 주제와 읽는 순서대로 찾기 쉽게 만든 색인
 image: ""
 tags:
@@ -48,7 +48,7 @@ translationKey: "posts/site-article-index/site-article-index"
 | --- | --- | --- |
 | 01 | [18세 이전 기록: 달리기, 헬스부터 첫 게임 만들기까지](../before-18-record/) | 18세 이전 · 다이어트, 달리기와 첫 게임 완성 |
 | 02 | [18~19세 기록](../age-18-to-19-record/) | 18–19세 · 대학교 1학년 게임 개발, 일상 변화와 자기 관찰 |
-| 03 | [또 한 번의 자기소개 (2026년 7월)](../ziwojieshao/self-introduction/) | 2026년 여름 · 학기말에 다시 정리하는 스킬, 프로젝트와 상태 |
+| 03 | [또 한 번의 자기소개 (2026년 11월)](../ziwojieshao/self-introduction/) | 2026년 가을 · 기술, 프로젝트와 일상을 다시 돌아보기 |
 | 04 | [19세의 혹독한 여름, '주력'의 핵심이라도 각성하고 싶다고?](../summer-2026-end/) | 2026년 여름 · 여름방학 회고: 할 줄 아는 게 늘었는데 왜 게임은 못 만들까 |
 
 ## 시리즈 2: 인디 게임 개발과 Jam 생생 기록
@@ -57,6 +57,8 @@ translationKey: "posts/site-article-index/site-article-index"
 | --- | --- | --- |
 | 01 | [다시 출발, 제로부터 시작하는 게임 개발 라이프](../re0-game-dev-life/) | 2026년 여름 · 기말고사 기간에 돌아보는 3–6월 개발 삽질과 재출발 |
 | 02 | [GmtkJam 이후의 요약](../after-gmtk/) | 2026년 여름 · GMTK Jam 6시간 극한 기능 쳐내기와 완주 회고 |
+| 03 | [《守望》 개발 일지 01: 현재를 지키고 미래를 바라보다](../osgj-log-1/) | 2026년 가을 · 두 시대를 오가는 퍼즐 게임 개발 |
+| 04 | [미래를 보고 결과를 바꾸는 퍼즐 게임 《守望》 완성](../osgj-finished/) | 2026년 가을 · 완성한 게임과 게임 잼, 나만의 창작 방식 찾기 |
 
 ## 시리즈 3: 인터넷 커뮤니티 및 오픈소스 서비스 정리 기록
 
@@ -107,6 +109,7 @@ translationKey: "posts/site-article-index/site-article-index"
 | 02 | [독립 블로그 자기 성찰 설문 15문항 답변](../independent-blog-self-check-15-draft/) | 나와 독립 블로그의 관계, 글쓰기를 지표 경쟁으로 만들지 않기 |
 | 03 | [창작자의 자신감 루프——그 안에 깊이 빠진 우리](../creaters-confidence-circle/) | 인디 게임과 창작 속 긍정·부정 피드백 루프와 돌파구 |
 | 04 | [SubaruTap을 만들고 나서 콘텐츠 창작자라는 일에 대해 다시 생각하게 되었다](../subarutap-and-selfthink/) | 다중 정체성 사이의 줄다리기, 작은 작품의 완결성과 지속적인 표현 |
+| 05 | [창작을 하지 않았다면 대학 생활은 조금 덜 힘들었을지도 모른다](../if-i-stopped-creating/) | 대학 생활과 창작 불안, 계속 창작하는 이유 |
 
 ## 시리즈 3: 또래와 바깥세상 관찰
 
