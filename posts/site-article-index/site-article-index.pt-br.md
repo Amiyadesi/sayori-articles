@@ -57,8 +57,8 @@ Este é o diretório geral de todos os artigos públicos do site, organizados em
 | --- | --- | --- |
 | 01 | [Recomeçando, a vida de desenvolvimento de jogos do zero](../re0-game-dev-life/) | Verão de 2026 · Retrospectiva da semana de provas, lutas de desenvolvimento de março a junho e recomeço |
 | 02 | [Resumo após a GmtkJam](../after-gmtk/) | Verão de 2026 · Corte de funcionalidades em limite de seis horas na GMTK Jam e retrospectiva de conclusão |
-| 03 | [Diário de desenvolvimento de Watchkeeper 01: cuidar do presente, olhar para o futuro · em chinês](/posts/osgj-log-1/) | Outono de 2026 · Desenvolvimento de um jogo de quebra-cabeças em duas épocas |
-| 04 | [Watchkeeper: um jogo de quebra-cabeças sobre ver e mudar o futuro · em chinês](/posts/osgj-finished/) | Outono de 2026 · O jogo concluído, a jam e a busca por um estilo próprio |
+| 03 | [Diário de Desenvolvimento de Watchkeeper 01: Guardando o Presente, Olhando para o Futuro](../osgj-log-1/) | Outono de 2026 · Desenvolvimento de um jogo de quebra-cabeças em duas épocas |
+| 04 | [Fiz um jogo de puzzle chamado "Watchkeeper" onde você pode ver o futuro antes de mudar o resultado, e já está disponível para jogar](../osgj-finished/) | Outono de 2026 · O jogo concluído, a jam e a busca por um estilo próprio |
 
 ## Série 3: Registros de organização de comunidades da internet e serviços de código aberto
 
@@ -109,7 +109,7 @@ Este é o diretório geral de todos os artigos públicos do site, organizados em
 | 02 | [Questionário de introspecção de blogueiro independente (15 perguntas)](../independent-blog-self-check-15-draft/) | Minha relação com blogs independentes, sem transformar a escrita em uma competição de métricas |
 | 03 | [O ciclo de autoconfiança dos criadores — nós presos nele](../creaters-confidence-circle/) | O ciclo de feedback positivo e negativo em jogos independentes e criação, e como superá-lo |
 | 04 | [Depois de terminar o SubaruTap, repensei meu papel como criador de conteúdo](../subarutap-and-selfthink/) | Conflito de identidades múltiplas, fechamento de ciclo de obras menores e expressão contínua |
-| 05 | [Talvez a vida universitária doesse menos se eu não criasse](../if-i-stopped-creating/) | Vida universitária, ansiedade criativa e motivos para continuar criando |
+| 05 | [Se eu não criasse, a vida na faculdade talvez não fosse tão dolorosa](../if-i-stopped-creating/) | Vida universitária, ansiedade criativa e motivos para continuar criando |
 
 ## Série 3: Observações sobre os colegas de geração e o mundo exterior
 

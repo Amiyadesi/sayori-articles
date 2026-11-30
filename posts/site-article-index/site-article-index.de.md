@@ -57,8 +57,8 @@ translationKey: "posts/site-article-index/site-article-index"
 | --- | --- | --- |
 | 01 | [Neuanfang, das Game-Dev-Leben von Null an](../re0-game-dev-life/) | Sommer 2026 · Resümee der Prüfungsphase: Entwicklungsstruggles von März bis Juni und Neuanfang |
 | 02 | [Zusammenfassung nach dem GMTK Jam](../after-gmtk/) | Sommer 2026 · Resümee zum GMTK Jam: Extreme Sechs-Stunden-Feature-Kürzungen und erfolgreicher Abschluss |
-| 03 | [Watchkeeper-Entwicklertagebuch 01: Die Gegenwart bewahren, in die Zukunft blicken · chinesisch](/posts/osgj-log-1/) | Herbst 2026 · Entwicklung eines Rätselspiels über zwei Zeitebenen |
-| 04 | [Watchkeeper: Ein Rätselspiel über das Sehen und Verändern der Zukunft · chinesisch](/posts/osgj-finished/) | Herbst 2026 · Das fertige Spiel, der Jam und die Suche nach einem eigenen Stil |
+| 03 | ["Watchkeeper" Entwicklertagebuch 01: Die Gegenwart bewahren, in die Zukunft blicken](../osgj-log-1/) | Herbst 2026 · Entwicklung eines Rätselspiels über zwei Zeitebenen |
+| 04 | [Ich habe ein Rätselspiel namens „Watchkeeper“ gemacht, in dem man erst die Zukunft sieht und dann das Ergebnis ändert – jetzt spielbar!](../osgj-finished/) | Herbst 2026 · Das fertige Spiel, der Jam und die Suche nach einem eigenen Stil |
 
 ## Serie 3: Aufzeichnungen zu Internet-Communitys und Open-Source-Diensten
 
@@ -109,7 +109,7 @@ translationKey: "posts/site-article-index/site-article-index"
 | 02 | [Fragebogen zur Selbstreflexion für Indie-Blogs in 15 Fragen](../independent-blog-self-check-15-draft/) | Meine Beziehung zu Indie-Blogs, das Schreiben nicht zum Metrik-Wettbewerb machen |
 | 03 | [Der Teufelskreis des Selbstvertrauens von Creatorn – Wenn wir tief darin stecken](../creaters-confidence-circle/) | Positive und negative Feedbackschleifen in Indie-Spielen und kreativer Arbeit sowie Wege daraus |
 | 04 | [Nach der Fertigstellung von SubaruTap habe ich meine Rolle als Content Creator neu überdenkt](../subarutap-and-selfthink/) | Zerrissenheit durch mehrere Identitäten, geschlossene Kreisläufe kleiner Projekte und kontinuierlicher Ausdruck |
-| 05 | [Wenn ich nicht selbst etwas erschaffen würde, täte das Unileben vielleicht weniger weh](../if-i-stopped-creating/) | Uni, kreativer Druck und die Gründe weiterzumachen |
+| 05 | [Wenn ich nichts mehr erschaffen würde, wäre das Uni-Leben vielleicht nicht so eine Qual](../if-i-stopped-creating/) | Uni, kreativer Druck und die Gründe weiterzumachen |
 
 ## Serie 3: Beobachtung von Altersgenossen und der Außenwelt
 

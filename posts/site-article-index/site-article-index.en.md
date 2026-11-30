@@ -58,8 +58,8 @@ This page is the master directory of public articles on this site, organized int
 | --- | --- | --- |
 | 01 | [Starting Over: Game Dev Life from Zero](../re0-game-dev-life/) | Summer 2026 · End-of-term reflection on March–June dev struggles |
 | 02 | [Post-GMTK Jam Summary](../after-gmtk/) | Summer 2026 · Cutting scope in the final six hours to ship a playable jam entry |
-| 03 | [Watchkeeper Devlog 01: Hold On to the Present, Look to the Future](../osgj-log-1/) | Autumn 2026 · Developing a puzzle game across two eras |
-| 04 | [I Made Watchkeeper, a Puzzle Game About Seeing and Changing the Future](../osgj-finished/) | Autumn 2026 · The finished game, the jam, and finding a creative style |
+| 03 | [Watchkeeper Devlog #1: Hold On to the Present, Look to the Future](../osgj-log-1/) | Autumn 2026 · Developing a puzzle game across two eras |
+| 04 | [I Made a Puzzle Game Where You Peek into the Future and Rewrite the Outcome: Watchkeeper Is Playable Now](../osgj-finished/) | Autumn 2026 · The finished game, the jam, and finding a creative style |
 
 ## Series 3: Internet Communities & Open Services Notes
 
@@ -110,7 +110,7 @@ This page is the master directory of public articles on this site, organized int
 | 02 | [15 Self-Reflection Questions for Independent Bloggers](../independent-blog-self-check-15-draft/) | My relationship with blogging beyond metrics |
 | 03 | [The Creator's Confidence Loop — Trapped Inside It](../creaters-confidence-circle/) | Positive and negative feedback loops in indie creation |
 | 04 | [After Making SubaruTap, I Rethought What It Means to Be a Content Creator](../subarutap-and-selfthink/) | Identity tension, shipping small works, and sustainable creation |
-| 05 | [If I Stopped Creating, University Life Might Hurt Less](../if-i-stopped-creating/) | University life, creative anxiety, and the reasons to keep creating |
+| 05 | [If I Stopped Creating, College Life Probably Wouldn't Hurt So Much](../if-i-stopped-creating/) | University life, creative anxiety, and the reasons to keep creating |
 
 ## Series 3: Peers & University Observations
 

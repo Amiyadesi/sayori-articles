@@ -57,8 +57,8 @@ Voici l'index général de tous les articles publics du site, classés selon tro
 | --- | --- | --- |
 | 01 | [Repartir de zéro, le quotidien du dev de jeux](../re0-game-dev-life/) | Été 2026 · Bilan de fin de semestre sur les galères de dev de mars à juin et la reprise |
 | 02 | [Bilan après le GmtkJam](../after-gmtk/) | Été 2026 · GMTK Jam : couper des fonctionnalités en six heures chrono et boucler la jam |
-| 03 | [Journal de développement de Watchkeeper 01 : préserver le présent, regarder vers l’avenir · en chinois](/posts/osgj-log-1/) | Automne 2026 · Développement d’un jeu de réflexion entre deux époques |
-| 04 | [Watchkeeper : un jeu de réflexion pour voir et changer l’avenir · en chinois](/posts/osgj-finished/) | Automne 2026 · Le jeu terminé, la jam et la recherche d’un style personnel |
+| 03 | [Journal de dév de « Watchkeeper » 01 : Garder le présent, observer le futur](../osgj-log-1/) | Automne 2026 · Développement d’un jeu de réflexion entre deux époques |
+| 04 | [J'ai créé un jeu d'énigmes, « Watchkeeper », où l'on peut voir l'avenir avant de changer le présent, et il est jouable dès maintenant](../osgj-finished/) | Automne 2026 · Le jeu terminé, la jam et la recherche d’un style personnel |
 
 ## Série 3 : Notes sur les communautés web et services open source
 
@@ -109,7 +109,7 @@ Voici l'index général de tous les articles publics du site, classés selon tro
 | 02 | [Réponses au questionnaire d'introspection en 15 questions sur le blog indépendant](../independent-blog-self-check-15-draft/) | Mon rapport au blog indé, sans transformer l'écriture en course aux métriques |
 | 03 | [La boucle de confiance du créateur — nous qui sommes pris dedans](../creaters-confidence-circle/) | Cercles vertueux et vicieux dans la création et le jeu indé, et comment en sortir |
 | 04 | [Après avoir fini SubaruTap, j'ai repensé à ce que signifie être créateur de contenu](../subarutap-and-selfthink/) | Tensions entre identités multiples, boucles sur de petits projets et continuité d'expression |
-| 05 | [Si je ne créais pas, ma vie à la fac serait peut-être moins douloureuse](../if-i-stopped-creating/) | Vie universitaire, anxiété créative et raisons de continuer à créer |
+| 05 | [Si je ne créais pas, ma vie universitaire serait peut-être moins pénible](../if-i-stopped-creating/) | Vie universitaire, anxiété créative et raisons de continuer à créer |
 
 ## Série 3 : Regards sur ma génération et le monde extérieur
 

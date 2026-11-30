@@ -57,8 +57,8 @@ Este es el índice general de todos los artículos públicos del sitio, organiza
 | --- | --- | --- |
 | 01 | [Partiendo de nuevo, vida de desarrollo de videojuegos desde cero](../re0-game-dev-life/) | Verano de 2026 · Balance de exámenes finales sobre los tropiezos de marzo a junio y volver a arrancar |
 | 02 | [Resumen tras la GMTK Jam](../after-gmtk/) | Verano de 2026 · Recortar funciones a contrarreloj en seis horas para la GMTK Jam y balance al terminar |
-| 03 | [Diario de desarrollo de Watchkeeper 01: cuidar el presente, mirar al futuro · en chino](/posts/osgj-log-1/) | Otoño de 2026 · Desarrollo de un juego de puzles en dos épocas |
-| 04 | [Watchkeeper: un juego de puzles sobre ver y cambiar el futuro · en chino](/posts/osgj-finished/) | Otoño de 2026 · El juego terminado, la jam y la búsqueda de un estilo propio |
+| 03 | [Diario de desarrollo de «Watchkeeper» 01: Guardar el presente, mirar al futuro](../osgj-log-1/) | Otoño de 2026 · Desarrollo de un juego de puzles en dos épocas |
+| 04 | [Hice un juego de puzles donde primero ves el futuro y luego cambias el resultado, «Watchkeeper» (守望), y ya puedes jugarlo](../osgj-finished/) | Otoño de 2026 · El juego terminado, la jam y la búsqueda de un estilo propio |
 
 ## Serie 3: Registro de comunidades de internet y servicios abiertos
 
@@ -109,7 +109,7 @@ Este es el índice general de todos los artículos públicos del sitio, organiza
 | 02 | [Cuestionario de 15 preguntas de autoexamen para blogs independientes](../independent-blog-self-check-15-draft/) | Mi relación con el blog independiente, sin convertir la escritura en una carrera de métricas |
 | 03 | [El ciclo de confianza del creador — los que estamos atrapados en él](../creaters-confidence-circle/) | Bucles de retroalimentación positiva y negativa en el desarrollo indie y la creación, y cómo romperlos |
 | 04 | [Después de hacer SubaruTap, volví a pensar en qué significa para mí ser creador de contenido](../subarutap-and-selfthink/) | Tironeos entre múltiples identidades, cerrar ciclos con proyectos pequeños y mantener la expresión |
-| 05 | [Si no creara, quizá la vida universitaria no dolería tanto](../if-i-stopped-creating/) | Vida universitaria, ansiedad creativa y motivos para seguir creando |
+| 05 | [Si dejara de crear, tal vez la vida universitaria no sería tan dolorosa](../if-i-stopped-creating/) | Vida universitaria, ansiedad creativa y motivos para seguir creando |
 
 ## Serie 3: Observación de pares y del mundo exterior
 
