@@ -52,7 +52,7 @@ Y además parece que estos tres se registran mutuamente entre sí, bastante curi
 [https://hi.jiuchan.org/docs](https://hi.jiuchan.org/docs), Jiuchan, un proyecto parecido a Travellings llamado Chunqiuchan.
 [https://bf.zzxworld.com/](https://bf.zzxworld.com/), BlogFinder, este trae bastante tráfico; en las estadísticas de Umami del panel del webmaster representa una buena parte.
 [https://bo.ke/](https://bo.ke/), requiere iniciar sesión con una cuenta de GitHub o Google y añadir una verificación de firma TXT.
-[https://blogscn.fun/](https://blogscn.fun/), ~~Biquge~~ Bimoji, tiene una función bastante interesante de mapa estelar que permite visitar blogs según su ubicación geográfica, y además tiene una función de salto parecida a Travellings.
+[https://bimoji.cn/](https://bimoji.cn/), ~~Biquge~~ Bimoji, tiene una función bastante interesante de mapa estelar que permite visitar blogs según su ubicación geográfica, y además tiene una función de salto parecida a Travellings.
 [https://blogtalk.org/](https://blogtalk.org/), también es una organización sin fines de lucro de blogs de primer nivel con terminación .org; de hecho el webmaster la vio justo mientras escribía esta entrada (risas), de verdad que hay muchísimas cosas de estas.
 
 # Cierre

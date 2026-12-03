@@ -52,7 +52,7 @@ alias: ""
 [https://hi.jiuchan.org/docs](https://hi.jiuchan.org/docs), 지우찬(揪蝉). 카이왕이랑 비슷한 프로젝트로 '춘추선(春秋禅)'이라고 부릅니다.
 [https://bf.zzxworld.com/](https://bf.zzxworld.com/), BlogFinder. 여기서 유입되는 트래픽이 꽤 쏠쏠해서 주인장 관리자 페이지 Umami 통계에서도 일정 비중을 차지합니다.
 [https://bo.ke/](https://bo.ke/), GitHub나 Google 계정으로 로그인해야 하고 TXT 서명 인증을 추가해야 합니다.
-[https://blogscn.fun/](https://blogscn.fun/), ~~비취거(笔趣阁)~~ 비모지(笔墨迹). 성도(星图)라는 꽤 재미있는 기능이 있어서 지리적 위치에 따라 블로그를 찾아갈 수 있고, 카이왕이랑 비슷한 워프 기능도 있습니다.
+[https://bimoji.cn/](https://bimoji.cn/), ~~비취거(笔趣阁)~~ 비모지(笔墨迹). 성도(星图)라는 꽤 재미있는 기능이 있어서 지리적 위치에 따라 블로그를 찾아갈 수 있고, 카이왕이랑 비슷한 워프 기능도 있습니다.
 [https://blogtalk.org/](https://blogtalk.org/), 여기도 최상위 .org로 끝나는 블로그 공익 단체인데, 심지어 주인장이 이 글을 쓰다가 발견했습니다(웃음). 이런 건 진짜 엄청나게 많네요.
 
 # 마무리

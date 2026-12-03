@@ -52,7 +52,7 @@ Außerdem scheinen sich diese drei gegenseitig zu registrieren, was ziemlich fas
 [https://hi.jiuchan.org/docs](https://hi.jiuchan.org/docs), Jiuchan (揪蝉): Ein Projekt ähnlich wie Driving In, genannt Chunqiu Chan (春秋禅).
 [https://bf.zzxworld.com/](https://bf.zzxworld.com/), BlogFinder: Bringt ziemlich viel Traffic ein, in den Umami-Backend-Statistiken des Webmasters macht dieser Teil einen merklichen Anteil aus.
 [https://bo.ke/](https://bo.ke/), erfordert die Anmeldung mit einem GitHub- oder Google-Konto und den Beitritt zur TXT-Signaturverifizierung.
-[https://blogscn.fun/](https://blogscn.fun/), ~~Biquge~~ Bimoji (笔墨迹): Hat eine recht interessante Funktion namens Sternenkarte (星图), mit der man Blogs nach geografischem Standort besuchen kann, und verfügt außerdem über eine Transporter-Funktion ähnlich wie Driving In.
+[https://bimoji.cn/](https://bimoji.cn/), ~~Biquge~~ Bimoji (笔墨迹): Hat eine recht interessante Funktion namens Sternenkarte (星图), mit der man Blogs nach geografischem Standort besuchen kann, und verfügt außerdem über eine Transporter-Funktion ähnlich wie Driving In.
 [https://blogtalk.org/](https://blogtalk.org/), ist ebenfalls eine gemeinnützige Top-.org-Blog-Organisation, die der Webmaster sogar beim Schreiben dieses Artikels entdeckt hat (lacht). Von solchen Sachen gibt es wirklich extrem viele, oder?
 
 # Fazit

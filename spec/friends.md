@@ -43,7 +43,7 @@ title: 友情链接
 - [十年之约](https://www.foreverblog.cn/)：鼓励长期维护个人博客的约定与博客聚合入口。
 - [揪蝉](https://hi.jiuchan.org/docs)：独立博客收录与互联入口，具体规则以文档为准。
 - [BlogsClub](https://www.blogsclub.org/)：面向独立站点的博客组织与站点穿梭入口。
-- [笔墨迹](https://blogscn.fun/)：提供博客网络、星图和服务器相关服务的站点。
+- [笔墨迹](https://bimoji.cn/)：提供博客网络、星图和服务器相关服务的站点。
 - [BlogTalk](https://blogtalk.org/)：独立博客与站长交流组织入口。
 
 ### 目录、聚合与发现

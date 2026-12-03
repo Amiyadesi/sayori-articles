@@ -45,7 +45,7 @@ This page currently lists 13 public entry points, grouped by purpose. They are n
 - [Forever Blog](https://www.foreverblog.cn/): A pledge and aggregation entry point for keeping personal blogs alive over the long term.
 - [JiuChan](https://hi.jiuchan.org/docs): An independent-blog listing and linking entry point; follow its documentation for current rules.
 - [BlogsClub](https://www.blogsclub.org/): A blog organization and site-hopping entrance for participating independent sites.
-- [Blogscn](https://blogscn.fun/): A site offering blog-network, constellation, and server-related services.
+- [Bimoji](https://bimoji.cn/): A site offering blog-network, constellation, and server-related services.
 - [BlogTalk](https://blogtalk.org/): An organization and discussion entrance for independent bloggers and site owners.
 
 ### Directories, Aggregation, and Discovery

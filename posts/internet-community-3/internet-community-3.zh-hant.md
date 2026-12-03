@@ -52,7 +52,7 @@ translationKey: posts/internet-community-3/internet-community-3
 [https://hi.jiuchan.org/docs](https://hi.jiuchan.org/docs)，揪蟬，類似開往的一個項目，叫春秋禪
 [https://bf.zzxworld.com/](https://bf.zzxworld.com/)，BlogFinder，這個帶來的流量還挺多的，站長在後臺umami統計裡面這個能佔比一部分
 [https://bo.ke/](https://bo.ke/)，需要用github或者google賬戶登錄，需要加入TXT簽名驗證
-[https://blogscn.fun/](https://blogscn.fun/)，~~筆趣閣~~筆墨跡，有一個比較有意思的功能星圖，能夠根據地理位置訪問博客，然後也有類似開往的穿梭功能
+[https://bimoji.cn/](https://bimoji.cn/)，~~筆趣閣~~筆墨跡，有一個比較有意思的功能星圖，能夠根據地理位置訪問博客，然後也有類似開往的穿梭功能
 [https://blogtalk.org/](https://blogtalk.org/)，也是一個頂級的.org結尾的博客公益組織，甚至是站長在寫這一篇的時候看到的（笑），這種東西真的超級多吧
 
 # 結尾

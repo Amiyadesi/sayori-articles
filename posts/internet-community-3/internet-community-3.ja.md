@@ -52,7 +52,7 @@ translationKey: "posts/internet-community-3/internet-community-3"
 [https://hi.jiuchan.org/docs](https://hi.jiuchan.org/docs)、揪蝉。「開往」に似た「春秋蝉」というプロジェクト。
 [https://bf.zzxworld.com/](https://bf.zzxworld.com/)、BlogFinder。ここからの流入は意外と多くて、管理画面のUmamiアクセス解析でも一定の割合を占めている。
 [https://bo.ke/](https://bo.ke/)、GitHubかGoogleアカウントでのログインが必要で、TXTレコードによる署名認証も求められる。
-[https://blogscn.fun/](https://blogscn.fun/)、~~筆趣閣~~筆墨跡。位置情報をもとにブログへアクセスできる「星図」という面白い機能があって、「開往」みたいな巡回機能も付いている。
+[https://bimoji.cn/](https://bimoji.cn/)、~~筆趣閣~~筆墨跡。位置情報をもとにブログへアクセスできる「星図」という面白い機能があって、「開往」みたいな巡回機能も付いている。
 [https://blogtalk.org/](https://blogtalk.org/)、これも末尾が.orgのハイレベルなブログ公益団体。なんならこの記事を書いている最中に見つけた（笑）。こういうの本当にめちゃくちゃ多いよね。
 
 # おわりに

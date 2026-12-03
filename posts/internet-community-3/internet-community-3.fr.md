@@ -52,7 +52,7 @@ En plus, ces trois-là semblent même s'enregistrer mutuellement, c'est assez co
 [https://hi.jiuchan.org/docs](https://hi.jiuchan.org/docs), Jiuchan : un projet similaire à Travellings, appelé Chunqiu Chan.
 [https://bf.zzxworld.com/](https://bf.zzxworld.com/), BlogFinder : celui-ci rapporte pas mal de trafic, il représente une part non négligeable dans mes statistiques Umami en arrière-plan.
 [https://bo.ke/](https://bo.ke/), nécessite une connexion via un compte GitHub ou Google, ainsi qu'une vérification par signature TXT.
-[https://blogscn.fun/](https://blogscn.fun/), ~~Biquge~~ Bimoji : propose une fonctionnalité assez sympa de carte stellaire permettant de visiter des blogs selon leur position géographique, en plus d'une navette dans le style de Travellings.
+[https://bimoji.cn/](https://bimoji.cn/), ~~Biquge~~ Bimoji : propose une fonctionnalité assez sympa de carte stellaire permettant de visiter des blogs selon leur position géographique, en plus d'une navette dans le style de Travellings.
 [https://blogtalk.org/](https://blogtalk.org/), encore une belle organisation à but non lucratif dédiée aux blogs avec un domaine en .org, sur laquelle je suis carrément tombé pendant que j'écrivais ce billet (rires). Il y en a vraiment une quantité folle.
 
 # Conclusion

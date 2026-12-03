@@ -49,7 +49,7 @@ And these three seem to have a mutual registration system, which is pretty inter
 [https://hi.jiuchan.org/docs](https://hi.jiuchan.org/docs), Jiuchan. A project similar to Travellings, called Chunqiu Chan (Spring and Autumn Zen).
 [https://bf.zzxworld.com/](https://bf.zzxworld.com/), BlogFinder. This one brings in a decent amount of traffic. It accounts for a noticeable chunk in my Umami analytics backend.
 [https://bo.ke/](https://bo.ke/), requires logging in with a GitHub or Google account and needs TXT record verification.
-[https://blogscn.fun/](https://blogscn.fun/), ~~Biquge~~ Bemoji. It has a pretty interesting feature called Star Map, which lets you visit blogs based on their geographical location. It also has a shuttle function similar to Travellings.
+[https://bimoji.cn/](https://bimoji.cn/), ~~Biquge~~ Bemoji. It has a pretty interesting feature called Star Map, which lets you visit blogs based on their geographical location. It also has a shuttle function similar to Travellings.
 [https://blogtalk.org/](https://blogtalk.org/), another top-tier non-profit blogging organization with a .org domain. I actually just saw this one while writing this post (lol). There are seriously so many of these things.
 
 # In Conclusion

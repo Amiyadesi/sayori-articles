@@ -50,7 +50,7 @@ alias: ""
 [https://hi.jiuchan.org/docs](https://hi.jiuchan.org/docs)，揪蝉，类似开往的一个项目，叫春秋禅
 [https://bf.zzxworld.com/](https://bf.zzxworld.com/)，BlogFinder，这个带来的流量还挺多的，站长在后台umami统计里面这个能占比一部分
 [https://bo.ke/](https://bo.ke/)，需要用github或者google账户登录，需要加入TXT签名验证
-[https://blogscn.fun/](https://blogscn.fun/)，~~笔趣阁~~笔墨迹，有一个比较有意思的功能星图，能够根据地理位置访问博客，然后也有类似开往的穿梭功能
+[https://bimoji.cn/](https://bimoji.cn/)，~~笔趣阁~~笔墨迹，有一个比较有意思的功能星图，能够根据地理位置访问博客，然后也有类似开往的穿梭功能
 [https://blogtalk.org/](https://blogtalk.org/)，也是一个顶级的.org结尾的博客公益组织，甚至是站长在写这一篇的时候看到的（笑），这种东西真的超级多吧
 
 # 结尾
