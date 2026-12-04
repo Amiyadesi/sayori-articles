@@ -1,11 +1,11 @@
 ---
-title: J'ai créé un jeu d'énigmes, « Watchkeeper », où l'on peut voir l'avenir avant de changer le présent, et il est jouable dès maintenant
+title: Watchkeeper, mon jeu d’énigmes où l’on voit l’avenir avant de changer la suite, est disponible
 published: 2026-11-30
 created: 2026-11-30
 updated: 2026-11-30
 lastEdited: 2026-11-30
 updateCount: 0
-description: Rétrospective et bilan de Watchkeeper. Le jeu est terminé et vous pouvez l'essayer sur godothub ou itch.io
+description: Retour sur la création de Watchkeeper. Le jeu est terminé et vous pouvez y jouer gratuitement dans votre navigateur sur GodotHub et itch.io.
 image: ""
 tags:
   - Développement de jeux
@@ -16,7 +16,7 @@ alias: ""
 lang: fr
 translationKey: "posts/osgj-finished/osgj-finished"
 ---
-Enfin ! L'admin a encore terminé un jeu !
+Enfin ! J’ai terminé un autre jeu !
 
 Il ne s'est passé que quelques jours depuis que j'ai écrit le « [Journal de développement Watchkeeper 01 : Préserver le présent, observer l'avenir](https://blog.sayori.org/posts/osgj-log-1/) », mais ces derniers jours, j'ai vraiment bricolé pas mal de trucs haha.
 
@@ -29,11 +29,11 @@ Si ça vous intéresse, vous pouvez aller l'essayer, le jeu est gratuit et on pe
 
 Alors, profitons-en pour présenter la version finale de « Watchkeeper », et par la même occasion faire une petite rétrospective et un bilan de cette Game Jam !
 
-# Le « Watchkeeper » final
+# La version finale de Watchkeeper
 
-La version finale de « Watchkeeper » est un jeu d'énigmes temporel en 2D à défilement horizontal et en pixel art.
+Watchkeeper est un jeu d’énigmes temporelles en 2D, à défilement horizontal et en pixel art.
 
-Le joueur y incarne une jeune fille portant une lanterne, explorant un vieil observatoire, naviguant sans cesse entre le crépuscule du présent et les nuits de pleine lune du futur.
+On y incarne une jeune fille qui explore un vieil observatoire, lanterne à la main, et fait des allers-retours entre le crépuscule du présent et la nuit au clair de lune du futur.
 
 Le joueur possède deux capacités : « Préserver » et « Observer ».
 
@@ -55,13 +55,13 @@ En fait, si vous avez lu le précédent journal de développement, vous savez d�
 
 Mais outre le passage de la 3D à la 2D, certaines mécaniques imaginées à l'origine n'ont finalement pas été intégrées au jeu final.
 
-Par exemple, au tout début, j'avais discuté avec Qixian d'un objet appelé « l'Ancre Temporelle ».
+Par exemple, au tout début, j’avais discuté avec Lyra (栖弦) d’un objet qu’on appelait « l’ancre temporelle ».
 
 Normalement, déplacer un objet dans le futur ne modifie pas sa position dans le présent.
 
-Cependant, l'Ancre Temporelle agissait comme un objet spécial capable de transmettre les interactions physiques du futur vers le présent.
+Cependant, l’ancre temporelle agissait comme un objet spécial capable de transmettre les interactions physiques du futur vers le présent.
 
-Même lorsque le joueur modifiait le présent d'une manière qui rendait le futur initial impossible, l'impact laissé par l'Ancre Temporelle pouvait persister.
+Même lorsque le joueur modifiait le présent d'une manière qui rendait le futur initial impossible, l’effet de l’ancre temporelle pouvait persister.
 
 Un futur inexistant qui continue d'influencer le présent.
 
@@ -71,7 +71,7 @@ Mais au final, je ne l'ai pas intégrée dans le jeu (oups).
 
 Après tout, avec un temps de développement limité, réussir à peaufiner correctement les deux mécaniques de base, « Préserver » et « Observer », demandait déjà pas mal d'énergie.
 
-De plus, il semble y avoir un long chemin entre une mécanique intéressante et un jeu intéressant.
+Et puis, il y a souvent un monde entre une mécanique intéressante sur le papier et un jeu vraiment amusant.
 
 Peut-être qu'à l'avenir j'aurai l'occasion de ressortir ces idées inachevées pour en faire quelque chose de nouveau.
 
@@ -81,7 +81,7 @@ Pour moi personnellement, cette Game Jam était aussi un test et un défi.
 
 Celui de savoir jusqu'où je pouvais aller en concevant, designant et développant un jeu avec l'IA, au vu de son niveau technologique actuel.
 
-Cette fois, j'ai principalement utilisé ChatGPT (Qixian), Devin et Codex pour m'assister dans le développement.
+Cette fois, j'ai principalement utilisé ChatGPT (Lyra), Devin et Codex pour m'assister dans le développement.
 
 De l'idée initiale du jeu jusqu'au design des mécaniques, en passant par la conception des niveaux, les assets graphiques, la programmation et les tests, l'IA a été impliquée à chaque étape.
 
@@ -105,7 +105,7 @@ Globalement, je suis plutôt satisfait du résultat de cette collaboration de d�
 
 Au moins, j'ai réussi à sortir un jeu complet et jouable à la fin, au lieu d'abandonner un énième projet inachevé.
 
-# Mon avis sur l'œuvre finale
+# Mon regard sur le jeu terminé
 
 Si je devais évaluer « Watchkeeper » moi-même...
 
@@ -121,7 +121,7 @@ Certaines idées conçues précédemment auraient aussi eu une chance de voir le
 
 Mais si je devais avouer un énorme regret, il n'aurait paradoxalement pas grand-chose à voir avec « Watchkeeper » lui-même.
 
-# Avoir son propre style
+# Trouver sa propre signature
 
 Je me rends compte que, jusqu'à présent, je n'ai pas vraiment réussi à forger mon propre style de création de jeux.
 
