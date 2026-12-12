@@ -267,6 +267,12 @@
 				"href": "https://diary.sayori.org/"
 			},
 			{
+				"index": "TOOLS",
+				"title": "素材工具台",
+				"desc": "在浏览器里把图片像素化、切成图块或生成自动拼接图集，原图留在本机",
+				"href": "/tools/"
+			},
+			{
 				"index": "BOARD",
 				"title": "Amiya 的白板",
 				"desc": "轻量浏览器白板。适合临时画图、讲想法，也适合随手乱涂",
@@ -277,6 +283,12 @@
 				"title": "GeoScore",
 				"desc": "公开 SEO / GEO 审计工具。输入公网域名，查看结构化数据、页面信号和可见内容建议",
 				"href": "https://geo.sayori.org/"
+			},
+			{
+				"index": "CODE",
+				"title": "Search Gateway",
+				"desc": "自己搭建多源搜索服务，保存检索证据并接入 MCP。这里提供源码和部署指南",
+				"href": "https://github.com/Amiyadesi/search-gateway"
 			},
 			{
 				"index": "NOTE",

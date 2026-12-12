@@ -267,6 +267,12 @@
 				"href": "https://diary.sayori.org/"
 			},
 			{
+				"index": "TOOLS",
+				"title": "게임 그래픽 도구",
+				"desc": "이미지를 업로드하지 않고 브라우저에서 픽셀화하거나 타일로 자르고 자동 타일 시트를 만들 수 있습니다.",
+				"href": "/tools/"
+			},
+			{
 				"index": "BOARD",
 				"title": "Amiya Whiteboard",
 				"desc": "스케치와 도식, 정리되지 않은 아이디어를 그리는 작은 브라우저 화이트보드.",
@@ -277,6 +283,12 @@
 				"title": "GeoScore",
 				"desc": "공개 도메인의 구조화 데이터, 페이지 신호, 콘텐츠를 점검하는 공개 SEO·GEO 도구.",
 				"href": "https://geo.sayori.org/"
+			},
+			{
+				"index": "CODE",
+				"title": "Search Gateway",
+				"desc": "여러 검색 소스를 연결하고 근거 자료를 저장하는 MCP 지원 도구입니다. 소스 코드와 직접 설치하는 방법을 확인하세요.",
+				"href": "https://github.com/Amiyadesi/search-gateway"
 			},
 			{
 				"index": "NOTE",

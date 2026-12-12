@@ -267,6 +267,12 @@
 				"href": "https://diary.sayori.org/"
 			},
 			{
+				"index": "TOOLS",
+				"title": "Arte para jogos",
+				"desc": "Pixelize imagens, recorte sprites ou crie folhas de autotiles no navegador, sem enviar arquivos.",
+				"href": "/tools/"
+			},
+			{
 				"index": "BOARD",
 				"title": "Amiya Whiteboard",
 				"desc": "Um quadro branco no navegador para esboços, diagramas e ideias soltas.",
@@ -277,6 +283,12 @@
 				"title": "GeoScore",
 				"desc": "Ferramenta pública de auditoria de SEO e GEO para domínios públicos, dados estruturados, sinais de página e conteúdo.",
 				"href": "https://geo.sayori.org/"
+			},
+			{
+				"index": "CODE",
+				"title": "Search Gateway",
+				"desc": "Reúna fontes de busca, salve evidências e conecte via MCP. Inclui código e guia para hospedar no seu servidor.",
+				"href": "https://github.com/Amiyadesi/search-gateway"
 			},
 			{
 				"index": "NOTE",

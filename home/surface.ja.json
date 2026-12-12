@@ -267,6 +267,12 @@
 				"href": "https://diary.sayori.org/"
 			},
 			{
+				"index": "TOOLS",
+				"title": "素材ツール",
+				"desc": "ブラウザで画像をドット絵にしたり、タイルに分割したり、オートタイル用の画像を作ったりできます。画像の送信は不要です。",
+				"href": "/tools/"
+			},
+			{
 				"index": "BOARD",
 				"title": "Amiya Whiteboard",
 				"desc": "スケッチや図、まとまりかけのアイデアを描けるブラウザーの小さな白板。",
@@ -277,6 +283,12 @@
 				"title": "GeoScore",
 				"desc": "公開ドメインの構造化データやページのシグナル、コンテンツを点検する SEO・GEO ツール。",
 				"href": "https://geo.sayori.org/"
+			},
+			{
+				"index": "CODE",
+				"title": "Search Gateway",
+				"desc": "複数の検索先をまとめ、検索結果の記録を残せる MCP 対応ツール。ソースコードとセルフホストの手順を公開しています。",
+				"href": "https://github.com/Amiyadesi/search-gateway"
 			},
 			{
 				"index": "NOTE",
