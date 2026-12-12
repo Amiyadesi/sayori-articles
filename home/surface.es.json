@@ -1,8 +1,9 @@
 {
 	"meta": {
-		"title": "Amiya_desi · Sitio personal",
-		"description": "Proyectos, obras y apuntes públicos de Amiya_desi.",
-		"themeColor": "#a8d4e6"
+		"title": "Amiya_desi | Juegos indie, código abierto y diario de desarrollo",
+		"description": "Soy Amiya y creo juegos con Godot. Juega a Watchkeeper en el navegador, lee cómo lo hice y explora mis otros juegos y herramientas de código abierto.",
+		"themeColor": "#a8d4e6",
+		"siteName": "El escritorio de Amiya"
 	},
 	"music": {
 		"buttonLabel": "Música",
@@ -90,7 +91,23 @@
 			"Alguien está leyendo esta hoja",
 			"Si hace bueno, sal a pasear",
 			"No te saltes el desayuno"
-		]
+		],
+		"feature": {
+			"role": "Desarrollador de juegos indie",
+			"game": "Watchkeeper",
+			"prompt": "¿Seguirá aquí el reloj de las estrellas en el futuro?",
+			"future": "Ver el futuro",
+			"present": "Volver al presente",
+			"sunsetAlt": "Al atardecer, una chica con un farol está bajo el reloj.",
+			"nightAlt": "Bajo la luz de la luna, el reloj está en ruinas.",
+			"play": "Jugar en línea",
+			"journal": "Diario de desarrollo",
+			"more": "Más juegos",
+			"source": "Código del plugin de guardado de Godot",
+			"portfolio": "Portafolio y CV",
+			"contact": "Contacto",
+			"notes": "Libro de visitas"
+		}
 	},
 	"profile": {
 		"ariaLabel": "Sobre Amiya",

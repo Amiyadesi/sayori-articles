@@ -2,7 +2,7 @@
 
 这里控制 `sayori.org` 的两层页面内容。用 Obsidian 改这些 JSON，再运行预览或部署脚本即可同步到静态站。
 
-- `surface.<lang>.json`：首页入口、服务面板、音乐按钮和贴纸短句。
+- `surface.<lang>.json`：首页入口、作品照片旁的提问与操作文字（surface.feature）、服务面板、音乐按钮和贴纸短句。
 - `about.<lang>.json`：关于页的介绍信、简历链接、FAQ 与联系方式；社交页也使用这里的联系信息。
 - `truth.<lang>.json`：纸背终端的命令、彩蛋、角色对白与提示。
 

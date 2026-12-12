@@ -1,8 +1,9 @@
 {
 	"meta": {
-		"title": "Amiya_desi | Personal site",
-		"description": "Amiya_desi's personal site for projects, selected work, and public notes.",
-		"themeColor": "#a8d4e6"
+		"title": "Amiya_desi | Indie games, open source & devlogs",
+		"description": "I’m Amiya. I make indie games with Godot. Play Watchkeeper in your browser, read how I made it, and explore my games and open-source tools.",
+		"themeColor": "#a8d4e6",
+		"siteName": "Amiya’s Desk"
 	},
 	"music": {
 		"buttonLabel": "music",
@@ -90,7 +91,23 @@
 			"Someone is reading this paper",
 			"Go for a walk if the weather is nice",
 			"Don't forget breakfast"
-		]
+		],
+		"feature": {
+			"role": "Indie game developer",
+			"game": "Watchkeeper",
+			"prompt": "Will the star clock still be here when you look into the future?",
+			"future": "See the future",
+			"present": "Back to now",
+			"sunsetAlt": "A girl holds a lantern beneath the star clock at sunset.",
+			"nightAlt": "By moonlight the clock lies in ruins.",
+			"play": "Play online",
+			"journal": "Devlog",
+			"more": "More games",
+			"source": "Godot save plugin on GitHub",
+			"portfolio": "Portfolio & CV",
+			"contact": "Contact",
+			"notes": "Guestbook notes"
+		}
 	},
 	"profile": {
 		"ariaLabel": "About Amiya",

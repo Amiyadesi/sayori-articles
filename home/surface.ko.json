@@ -1,8 +1,9 @@
 {
 	"meta": {
-		"title": "Amiya_desi · 개인 사이트",
-		"description": "Amiya_desi의 작품과 프로젝트 기록, 공개 노트를 모은 개인 사이트입니다.",
-		"themeColor": "#a8d4e6"
+		"title": "Amiya_desi | 인디 게임, 오픈 소스와 개발 일지",
+		"description": "Godot으로 인디 게임을 만드는 Amiya입니다. 브라우저에서 Watchkeeper를 플레이하고 개발 후기와 다른 게임, 오픈 소스 도구도 만나 보세요.",
+		"themeColor": "#a8d4e6",
+		"siteName": "Amiya의 책상"
 	},
 	"music": {
 		"buttonLabel": "음악",
@@ -90,7 +91,23 @@
 			"누군가 이 종이를 읽고 있어",
 			"날이 좋으면 산책하러 가",
 			"아침밥도 챙겨 먹어"
-		]
+		],
+		"feature": {
+			"role": "인디 게임 개발자",
+			"game": "Watchkeeper",
+			"prompt": "미래의 관측소에도 별시계가 남아 있을까요?",
+			"future": "미래 보기",
+			"present": "현재로 돌아가기",
+			"sunsetAlt": "노을이 지는 관측소에서 등불을 든 소녀가 별시계 아래 서 있다.",
+			"nightAlt": "달빛 아래 별시계가 무너져 있다.",
+			"play": "웹에서 플레이",
+			"journal": "개발 후기",
+			"more": "다른 게임",
+			"source": "Godot 저장 플러그인 소스 코드",
+			"portfolio": "작품과 이력",
+			"contact": "연락처",
+			"notes": "방명록 메모"
+		}
 	},
 	"profile": {
 		"ariaLabel": "Amiya 소개",

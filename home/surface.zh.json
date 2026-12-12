@@ -1,8 +1,9 @@
 {
 	"meta": {
-		"title": "Amiya_desi｜个人主页",
-		"description": "Amiya_desi 的个人主页，整理作品、项目记录与公开入口。",
-		"themeColor": "#a8d4e6"
+		"title": "Amiya_desi｜独立游戏、开源工具与开发手记",
+		"description": "我是 Amiya，用 Godot 做独立游戏。在《守望》里望向未来，试玩我的其他游戏，读开发复盘，或一起改进开源工具。",
+		"themeColor": "#a8d4e6",
+		"siteName": "Amiya 的书桌"
 	},
 	"music": {
 		"buttonLabel": "放点音乐",
@@ -90,7 +91,23 @@
 			"有人在看着这张纸呢",
 			"天气好的话出去走走吧",
 			"不要忘记吃早饭"
-		]
+		],
+		"feature": {
+			"role": "独立游戏开发者",
+			"game": "守望",
+			"prompt": "同一座观测站，到了未来，星钟还在吗？",
+			"future": "望向未来",
+			"present": "回到现在",
+			"sunsetAlt": "夕阳下，星钟悬在提灯少女身前",
+			"nightAlt": "月光下，星钟已倒在地上",
+			"play": "在线试玩",
+			"journal": "开发复盘",
+			"more": "更多游戏",
+			"source": "Godot 存档插件源码",
+			"portfolio": "作品与履历",
+			"contact": "联系我",
+			"notes": "留言纸条"
+		}
 	},
 	"profile": {
 		"ariaLabel": "关于 Amiya",

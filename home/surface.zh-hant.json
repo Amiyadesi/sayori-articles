@@ -1,7 +1,8 @@
 {
 	"meta": {
-		"title": "Amiya_desi｜個人首頁",
-		"description": "Amiya_desi 的個人首頁，整理作品、專案記錄與公開入口。"
+		"title": "Amiya_desi｜獨立遊戲、開源工具與開發手記",
+		"description": "我是 Amiya，用 Godot 做獨立遊戲。在《守望》裡望向未來，試玩我的其他遊戲，讀開發心得，或一起改進開源工具。",
+		"siteName": "Amiya 的書桌"
 	},
 	"surface": {
 		"title": "Amiya_desi",
@@ -54,6 +55,22 @@
 					"href": "https://geo.sayori.org/"
 				}
 			]
+		},
+		"feature": {
+			"role": "獨立遊戲開發者",
+			"game": "守望",
+			"prompt": "同一座觀測站，到了未來，星鐘還在嗎？",
+			"future": "望向未來",
+			"present": "回到現在",
+			"sunsetAlt": "夕陽下，星鐘懸在提燈少女身前",
+			"nightAlt": "月光下，星鐘已倒在地上",
+			"play": "線上試玩",
+			"journal": "開發心得",
+			"more": "更多遊戲",
+			"source": "Godot 存檔外掛原始碼",
+			"portfolio": "作品與履歷",
+			"contact": "聯絡我",
+			"notes": "留言紙條"
 		}
 	}
 }

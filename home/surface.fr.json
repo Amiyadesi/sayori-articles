@@ -1,8 +1,9 @@
 {
 	"meta": {
-		"title": "Amiya_desi · Site personnel",
-		"description": "Les projets, les réalisations et les carnets publics d’Amiya_desi.",
-		"themeColor": "#a8d4e6"
+		"title": "Amiya_desi | Jeux indépendants, logiciels libres et carnet de création",
+		"description": "Je crée des jeux avec Godot. Jouez à Watchkeeper en ligne, découvrez les coulisses du jeu, mes autres créations et mes outils open source.",
+		"themeColor": "#a8d4e6",
+		"siteName": "Le bureau d’Amiya"
 	},
 	"music": {
 		"buttonLabel": "Musique",
@@ -90,7 +91,23 @@
 			"Quelqu’un lit cette feuille",
 			"S’il fait beau, va te promener",
 			"N’oublie pas le petit déjeuner"
-		]
+		],
+		"feature": {
+			"role": "Création de jeux indépendants",
+			"game": "Watchkeeper",
+			"prompt": "Dans le futur, l’horloge des étoiles sera-t-elle encore là ?",
+			"future": "Voir le futur",
+			"present": "Revenir au présent",
+			"sunsetAlt": "Au couchant, une fille à la lanterne se tient sous l’horloge.",
+			"nightAlt": "Au clair de lune, l’horloge est en ruine.",
+			"play": "Jouer en ligne",
+			"journal": "Carnet de création",
+			"more": "Autres jeux",
+			"source": "Code du module de sauvegarde Godot",
+			"portfolio": "Portfolio et CV",
+			"contact": "Contact",
+			"notes": "Livre d’or"
+		}
 	},
 	"profile": {
 		"ariaLabel": "À propos d’Amiya",

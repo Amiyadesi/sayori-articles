@@ -1,8 +1,9 @@
 {
 	"meta": {
-		"title": "Amiya_desi｜個人サイト",
-		"description": "Amiya_desi の作品、プロジェクトの記録、公開ノートをまとめた個人サイト。",
-		"themeColor": "#a8d4e6"
+		"title": "Amiya_desi｜インディーゲーム・オープンソース・開発日誌",
+		"description": "Godot でゲームを作っている Amiya です。ブラウザで遊べる『Watchkeeper』やほかの作品、開発の裏話、自作のオープンソースツールを紹介します。",
+		"themeColor": "#a8d4e6",
+		"siteName": "Amiya の机"
 	},
 	"music": {
 		"buttonLabel": "音楽",
@@ -90,7 +91,23 @@
 			"誰かがこの紙を読んでる",
 			"晴れたら散歩に行こう",
 			"朝ごはんも忘れずに"
-		]
+		],
+		"feature": {
+			"role": "インディーゲーム開発者",
+			"game": "Watchkeeper",
+			"prompt": "未来の観測所にも、星の時計は残っているかな？",
+			"future": "未来を見る",
+			"present": "今に戻る",
+			"sunsetAlt": "夕暮れの観測所で、ランタンを持った少女が星の時計の下に立っている。",
+			"nightAlt": "月明かりの中、時計は崩れ落ちている。",
+			"play": "ブラウザで遊ぶ",
+			"journal": "開発の裏話",
+			"more": "ほかのゲーム",
+			"source": "Godot セーブプラグインのソース",
+			"portfolio": "作品と経歴",
+			"contact": "連絡先",
+			"notes": "ゲストブックのメモ"
+		}
 	},
 	"profile": {
 		"ariaLabel": "Amiya について",
