@@ -246,7 +246,7 @@
 		"backAriaLabel": "Retour à l’accueil",
 		"kicker": "04 / Logiciels et services",
 		"title": "Logiciels et services",
-		"intro": "Les logiciels et projets que je développe ou entretiens. GeoScore, mon principal SaaS, est gratuit pour le moment, sans abonnement payant ni paiement sur le site. Les autres logiciels et jeux sont présentés à leur stade réel.",
+		"intro": "Voici mes outils et services en ligne. GeoScore propose un audit gratuit et, en option, un rapport de correction payant.",
 		"items": [
 			{
 				"index": "TAP",
