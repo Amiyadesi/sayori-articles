@@ -3,6 +3,7 @@ import path from "node:path";
 import process from "node:process";
 
 const root = path.resolve(import.meta.dirname, "..");
+const homeLocales = ["zh", "en", "ja", "fr", "ko", "es", "de", "pt-br"];
 const fixFriendNotes = process.argv.includes("--strip-friend-notes");
 const violations = [];
 const warnings = [];
@@ -26,7 +27,7 @@ for (const directory of ["posts", "essays", "friends", "home", "site", "anime", 
 	requireDirectory(directory);
 }
 
-for (const lang of ["zh", "en", "ja", "fr", "ko", "es", "de", "pt-br"]) {
+for (const lang of homeLocales) {
 	for (const [kind, keys] of Object.entries({
 		surface: ["meta", "surface", "profile", "services"],
 		about: ["meta", "letter", "faq", "contact"],
@@ -36,6 +37,38 @@ for (const lang of ["zh", "en", "ja", "fr", "ko", "es", "de", "pt-br"]) {
 		const value = readJsonObject(file);
 		requireKeys(value, keys, file);
 		collectExternalUrlWarnings(value);
+	}
+}
+
+const catalog = readJsonObject("home/games.json");
+const ids = new Set();
+if (!Array.isArray(catalog.games) || !catalog.games.length) {
+	violations.push("home/games.json needs at least one game");
+} else {
+	for (const entry of catalog.games) {
+		const id = entry?.id;
+		if (typeof id !== "string" || !/^[a-z0-9-]+$/.test(id) || ids.has(id)) {
+			violations.push(`home/games.json invalid or duplicate id: ${id}`);
+			continue;
+		}
+		ids.add(id);
+		if (!entry.name?.trim?.() || !["puzzle", "chase", "story"].includes(entry.genre)) {
+			violations.push(`home/games.json invalid name or genre: ${id}`);
+		}
+		for (const field of ["repo", "post"]) {
+			if (field in entry && (typeof entry[field] !== "string" || !/^[a-zA-Z0-9_-]+$/.test(entry[field]))) {
+				violations.push(`home/games.json invalid ${field}: ${id}`);
+			}
+		}
+	}
+}
+for (const lang of homeLocales) {
+	const text = catalog.locales?.[lang];
+	for (const key of ["title", "intro", "all", "puzzle", "chase", "story", "source", "windows", "touch", "code", "lead"]) {
+		if (!text?.[key]?.trim?.()) violations.push(`home/games.json missing ${lang} label: ${key}`);
+	}
+	for (const id of ids) {
+		if (!text?.games?.[id]?.trim?.()) violations.push(`home/games.json missing ${lang} summary: ${id}`);
 	}
 }
 

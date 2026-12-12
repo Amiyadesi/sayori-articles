@@ -1,0 +1,232 @@
+{
+	"games": [
+		{
+			"id": "retrace",
+			"name": "Retrace",
+			"zh": "溯",
+			"genre": "puzzle"
+		},
+		{
+			"id": "delaytrace",
+			"name": "DelayTrace",
+			"genre": "chase",
+			"repo": "godot-hub-jam"
+		},
+		{
+			"id": "watchkeeper",
+			"name": "Watchkeeper",
+			"zh": "守望",
+			"genre": "puzzle",
+			"post": "osgj-finished",
+			"touch": true
+		},
+		{
+			"id": "thatgamejam",
+			"name": "Mio’s Window Wanderer",
+			"genre": "story",
+			"repo": "ThatGameJam",
+			"role": "code"
+		},
+		{
+			"id": "last-minute-echo",
+			"name": "Last Minute Echo",
+			"genre": "chase",
+			"repo": "gmtk-jam",
+			"post": "after-gmtk"
+		},
+		{
+			"id": "wake-up-at-the-border",
+			"name": "Wake Up at the Border",
+			"zh": "梦醒边界",
+			"genre": "story",
+			"repo": "Wake_up_at_the_border",
+			"role": "lead"
+		},
+		{
+			"id": "time-rewind-linker",
+			"name": "TimeRewindLinker",
+			"zh": "时序链接",
+			"genre": "puzzle",
+			"repo": "time-runner",
+			"windowsOnly": true
+		}
+	],
+	"locales": {
+		"zh": {
+			"title": "我的游戏手记",
+			"intro": "我让过去的你在《溯》里陪你解谜，又让它在 DelayTrace 里追着你跑。",
+			"all": "全部",
+			"puzzle": "时间解谜",
+			"chase": "追逐挑战",
+			"story": "故事冒险",
+			"source": "源码",
+			"windows": "下载 Windows 版",
+			"touch": "支持触控",
+			"code": "合作 · 程序",
+			"lead": "合作 · 主程",
+			"games": {
+				"retrace": "留下回声，和刚才的自己一起唤醒遗迹里的机关。推荐戴上耳机玩 Windows 版。",
+				"delaytrace": "一秒、三秒，还是五秒？过去的你会沿原路追来。躲开它，再录一条能开门的路线。",
+				"watchkeeper": "先去未来看看哪件东西会坏。回到现在，你只能固定一件物品。怎样才能保住星钟？",
+				"thatgamejam": "帮 Mio 在桌面窗口之间找路。网页版可以试玩，完整的多窗口体验请用 Windows 或 Linux 版。",
+				"last-minute-echo": "撑过一分钟。你总共只有十秒可以倒带，每次回溯都会留下一个替你引开追兵的诱饵。",
+				"wake-up-at-the-border": "在一场又一场梦里，与人交谈、解谜、战斗，找回自己丢失的记忆。",
+				"time-rewind-linker": "倒带后，你和分身之间多了一束光。算好两人的走位，让光束扫过感应器，把门打开。"
+			}
+		},
+		"en": {
+			"title": "My game notebook",
+			"intro": "I like putting your past self in my games. In Retrace, you solve puzzles together. In DelayTrace, you’d better run.",
+			"all": "All",
+			"puzzle": "Time puzzles",
+			"chase": "Chase",
+			"story": "Adventure",
+			"source": "Source code",
+			"windows": "Download for Windows",
+			"touch": "Touch controls",
+			"code": "Team · Programming",
+			"lead": "Team · Lead programmer",
+			"games": {
+				"retrace": "Leave an echo in the ruins. Together with your past self, wake the mechanisms in the stone. Best on Windows with headphones.",
+				"delaytrace": "One, three or five seconds behind you, your echo follows every move. Dodge it, then record a route to open the door.",
+				"watchkeeper": "Visit the future to see what breaks. Back in the present you can preserve just one object. How will you save the star clock?",
+				"thatgamejam": "Help Mio find a path between desktop windows. Try it in a browser or play on Windows or Linux for the full multi-window experience.",
+				"last-minute-echo": "Survive a minute with just ten seconds of rewind. Each time you turn back, a decoy stays behind to draw the chase away.",
+				"wake-up-at-the-border": "Talk, solve puzzles and fight your way through a series of dreams to piece together your lost memories.",
+				"time-rewind-linker": "After you rewind, a beam connects you to your echo. Plan both paths so the beam sweeps across the sensor and opens the door."
+			}
+		},
+		"ja": {
+			"title": "ゲーム制作ノート",
+			"intro": "ゲームに「過去の自分」を登場させるのが好きです。Retrace では謎を解く仲間。DelayTrace では追いかけてくる相手です。",
+			"all": "すべて",
+			"puzzle": "時間パズル",
+			"chase": "追いかけっこ",
+			"story": "物語と冒険",
+			"source": "ソースコード",
+			"windows": "Windows 版をダウンロード",
+			"touch": "タッチ対応",
+			"code": "共同制作 · プログラム",
+			"lead": "共同制作 · メインプログラム",
+			"games": {
+				"retrace": "遺跡に残した響きが、少し前の自分になる。二人で眠っている仕掛けを動かそう。Windows 版とヘッドホンがおすすめ。",
+				"delaytrace": "1秒、3秒、それとも5秒後？ 同じ道をたどってくる自分をかわし、扉を開けるためのルートを記録しよう。",
+				"watchkeeper": "未来で何が壊れるかを見て、今に戻ろう。固定できるのは一つだけ。星の時計をどう守る？",
+				"thatgamejam": "デスクトップの窓を渡るミオを手伝おう。ブラウザでも体験可能。複数の窓を使って遊ぶなら Windows 版か Linux 版へ。",
+				"last-minute-echo": "1分間逃げ切ろう。巻き戻せるのは合計10秒。巻き戻すたびに残る分身が追っ手を引きつけてくれる。",
+				"wake-up-at-the-border": "いくつもの夢を渡り、会話や謎解き、戦いを通して失った記憶を取り戻そう。",
+				"time-rewind-linker": "時間を戻すと、自分と分身が光でつながる。二人の動きを合わせて光をセンサーに当て、扉を開こう。"
+			}
+		},
+		"fr": {
+			"title": "Mon carnet de jeux",
+			"intro": "J’aime faire revenir votre double du passé dans mes jeux. Dans Retrace, il résout des énigmes avec vous. Dans DelayTrace, il vous prend en chasse.",
+			"all": "Tout",
+			"puzzle": "Énigmes temporelles",
+			"chase": "Poursuite",
+			"story": "Aventure",
+			"source": "Code source",
+			"windows": "Télécharger pour Windows",
+			"touch": "Écran tactile",
+			"code": "En équipe · Programmation",
+			"lead": "En équipe · Programmation principale",
+			"games": {
+				"retrace": "Laissez un écho dans les ruines. Avec votre double du passé, réveillez les mécanismes enfouis dans la pierre. À découvrir sur Windows avec un casque.",
+				"delaytrace": "Une, trois ou cinq secondes plus tard, votre double suit vos traces. Évitez-le et enregistrez un trajet pour ouvrir la porte.",
+				"watchkeeper": "Allez voir ce qui se brisera dans le futur. De retour au présent, vous ne pouvez préserver qu’un objet. Comment sauver l’horloge stellaire ?",
+				"thatgamejam": "Guidez Mio entre les fenêtres du bureau. Essayez le jeu en ligne ou choisissez Windows ou Linux pour jouer avec plusieurs fenêtres.",
+				"last-minute-echo": "Tenez une minute avec dix secondes de retour en arrière en tout. Chaque saut laisse un leurre pour distraire vos poursuivants.",
+				"wake-up-at-the-border": "Passez de rêve en rêve. Parlez, résolvez des énigmes et combattez pour retrouver vos souvenirs.",
+				"time-rewind-linker": "Remontez le temps. Un rayon vous relie à votre double. Coordonnez vos mouvements pour le faire passer sur le capteur et ouvrir la porte."
+			}
+		},
+		"ko": {
+			"title": "나의 게임 노트",
+			"intro": "저는 게임에 과거의 자신을 등장시키는 걸 좋아해요. Retrace에서는 함께 퍼즐을 풀지만, DelayTrace에서는 그 친구를 피해 달려야 해요.",
+			"all": "전체",
+			"puzzle": "시간 퍼즐",
+			"chase": "추격전",
+			"story": "스토리 모험",
+			"source": "소스 코드",
+			"windows": "Windows 버전 다운로드",
+			"touch": "터치 지원",
+			"code": "공동 제작 · 프로그래밍",
+			"lead": "공동 제작 · 메인 프로그래밍",
+			"games": {
+				"retrace": "유적에 메아리를 남겨 조금 전의 나와 함께 잠든 장치를 깨워 보세요. 헤드폰과 Windows 버전을 추천해요.",
+				"delaytrace": "1초, 3초, 아니면 5초 뒤에 과거의 내가 같은 길을 따라와요. 그 손길을 피하고 문을 열 경로를 기록하세요.",
+				"watchkeeper": "미래로 가서 무엇이 망가지는지 확인하세요. 현재로 돌아와 고정할 수 있는 물건은 단 하나. 별시계를 어떻게 지킬까요?",
+				"thatgamejam": "미오가 바탕 화면의 창 사이에서 길을 찾도록 도와주세요. 웹에서도 체험할 수 있어요. 여러 창을 활용하려면 Windows나 Linux 버전을 추천해요.",
+				"last-minute-echo": "1분을 버티세요. 시간을 되감을 수 있는 건 전부 합쳐 10초예요. 되감을 때마다 남는 분신이 추격자를 유인해요.",
+				"wake-up-at-the-border": "꿈에서 또 다른 꿈으로 건너가며 대화하고 퍼즐을 풀고 싸워서 잃어버린 기억을 되찾으세요.",
+				"time-rewind-linker": "시간을 되감으면 나와 분신 사이에 빛이 이어져요. 두 경로를 맞춰 빛이 센서를 스치게 하면 문이 열려요."
+			}
+		},
+		"es": {
+			"title": "Mi cuaderno de juegos",
+			"intro": "Me gusta dar un papel a tu yo del pasado. En Retrace resolvéis puzles juntos. En DelayTrace te toca huir de él.",
+			"all": "Todos",
+			"puzzle": "Puzles de tiempo",
+			"chase": "Persecución",
+			"story": "Aventura",
+			"source": "Código fuente",
+			"windows": "Descargar para Windows",
+			"touch": "Control táctil",
+			"code": "En equipo · Programación",
+			"lead": "En equipo · Programación principal",
+			"games": {
+				"retrace": "Deja un eco en las ruinas y despierta los mecanismos de piedra junto a tu yo del pasado. Mejor con auriculares y en Windows.",
+				"delaytrace": "Un segundo, tres o cinco después, tu eco sigue tus pasos. Esquívalo y graba una ruta para abrir la puerta.",
+				"watchkeeper": "Viaja al futuro para ver qué se rompe. Al volver solo podrás conservar un objeto. ¿Cómo salvarás el reloj estelar?",
+				"thatgamejam": "Guía a Mio entre las ventanas del escritorio. Puedes probarlo en la web. Para jugar con varias ventanas, usa Windows o Linux.",
+				"last-minute-echo": "Resiste un minuto. Solo tienes diez segundos de rebobinado en total. Cada salto deja un señuelo que distrae a tus perseguidores.",
+				"wake-up-at-the-border": "Viaja de sueño en sueño. Habla, resuelve puzles y lucha para recuperar tus recuerdos.",
+				"time-rewind-linker": "Al rebobinar, un haz de luz te une a tu eco. Coordina los dos recorridos para que el haz cruce el sensor y abra la puerta."
+			}
+		},
+		"de": {
+			"title": "Mein Spieleheft",
+			"intro": "Ich lasse gerne dein früheres Ich mitspielen. In Retrace löst ihr gemeinsam Rätsel. In DelayTrace musst du vor ihm weglaufen.",
+			"all": "Alle",
+			"puzzle": "Zeiträtsel",
+			"chase": "Verfolgung",
+			"story": "Abenteuer",
+			"source": "Quellcode",
+			"windows": "Für Windows herunterladen",
+			"touch": "Touchsteuerung",
+			"code": "Teamarbeit · Programmierung",
+			"lead": "Teamarbeit · Leitende Programmierung",
+			"games": {
+				"retrace": "Lass in den Ruinen ein Echo zurück. Wecke mit deinem früheren Ich die Mechanismen im Stein. Am besten unter Windows mit Kopfhörern.",
+				"delaytrace": "Nach einer, drei oder fünf Sekunden folgt dein Echo jedem Schritt. Weiche ihm aus und zeichne einen Weg auf, der die Tür öffnet.",
+				"watchkeeper": "Sieh in der Zukunft nach, was kaputtgeht. Zurück in der Gegenwart kannst du nur einen Gegenstand bewahren. Wie rettest du die Sternenuhr?",
+				"thatgamejam": "Hilf Mio, den Weg zwischen den Fenstern auf deinem Desktop zu finden. Probiere es im Browser aus. Mit mehreren Fenstern spielst du unter Windows oder Linux.",
+				"last-minute-echo": "Halte eine Minute durch. Insgesamt kannst du zehn Sekunden zurückspulen. Jedes Mal lenkt ein zurückbleibendes Double deine Verfolger ab.",
+				"wake-up-at-the-border": "Reise von Traum zu Traum. Führe Gespräche, löse Rätsel und kämpfe, um deine Erinnerungen zurückzugewinnen.",
+				"time-rewind-linker": "Nach dem Zurückspulen verbindet dich ein Lichtstrahl mit deinem Echo. Stimme beide Wege so ab, dass der Strahl den Sensor trifft und die Tür öffnet."
+			}
+		},
+		"pt-br": {
+			"title": "Meu caderno de jogos",
+			"intro": "Gosto de colocar seu eu do passado nos meus jogos. Em Retrace, vocês resolvem enigmas juntos. Em DelayTrace, é melhor sair correndo.",
+			"all": "Todos",
+			"puzzle": "Enigmas de tempo",
+			"chase": "Perseguição",
+			"story": "Aventura",
+			"source": "Código-fonte",
+			"windows": "Baixar para Windows",
+			"touch": "Controle por toque",
+			"code": "Em equipe · Programação",
+			"lead": "Em equipe · Programação principal",
+			"games": {
+				"retrace": "Deixe um eco nas ruínas. Com seu eu do passado, desperte os mecanismos de pedra. Recomendo jogar no Windows com fones de ouvido.",
+				"delaytrace": "Um, três ou cinco segundos depois, seu eco segue seus passos. Desvie dele e grave um trajeto para abrir a porta.",
+				"watchkeeper": "Visite o futuro para ver o que vai quebrar. De volta ao presente, só dá para preservar um objeto. Como salvar o relógio estelar?",
+				"thatgamejam": "Guie Mio entre as janelas da área de trabalho. Experimente no navegador. Para jogar com várias janelas, use Windows ou Linux.",
+				"last-minute-echo": "Aguente um minuto. Você só tem dez segundos de retrocesso no total. Sempre que volta no tempo, deixa uma isca para distrair quem está atrás de você.",
+				"wake-up-at-the-border": "Viaje de um sonho a outro. Converse, resolva enigmas e lute para recuperar suas memórias.",
+				"time-rewind-linker": "Ao voltar no tempo, um feixe de luz liga você ao seu eco. Combine os dois trajetos para que a luz passe pelo sensor e abra a porta."
+			}
+		}
+	}
+}

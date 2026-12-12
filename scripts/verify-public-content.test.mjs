@@ -32,6 +32,17 @@ try {
 	const valid = run(scriptPath);
 	assert.equal(valid.status, 0, valid.stderr || valid.stdout);
 
+	const catalogPath = path.join(root, "home", "games.json");
+	const catalog = JSON.parse(fs.readFileSync(catalogPath, "utf8"));
+	delete catalog.locales.ja.games.retrace;
+	catalog.games[0].repo = "../other";
+	writeJson(catalogPath, catalog);
+	const badCatalog = run(scriptPath);
+	assert.equal(badCatalog.status, 1);
+	assert.match(badCatalog.stderr, /invalid repo: retrace/);
+	assert.match(badCatalog.stderr, /missing ja summary: retrace/);
+	createValidFixture(root);
+
 	fs.rmSync(path.join(root, "anime", "assets", "watching", "cover.webp"));
 	const missingCover = run(scriptPath);
 	assert.equal(missingCover.status, 1);
@@ -75,7 +86,13 @@ function createValidFixture(root) {
 		fs.mkdirSync(path.join(root, directory), { recursive: true });
 	}
 
-	for (const lang of ["zh", "en", "ja", "fr", "ko", "es", "de", "pt-br"]) {
+	const langs = ["zh", "en", "ja", "fr", "ko", "es", "de", "pt-br"];
+	const labels = Object.fromEntries("title intro all puzzle chase story source windows touch code lead".split(" ").map(key => [key, key]));
+	writeJson(path.join(root, "home", "games.json"), {
+		games: [{ id: "retrace", name: "Retrace", genre: "puzzle" }],
+		locales: Object.fromEntries(langs.map(lang => [lang, { ...labels, games: { retrace: "Echo" } }])),
+	});
+	for (const lang of langs) {
 		writeJson(path.join(root, "home", `surface.${lang}.json`), {
 			meta: {}, surface: {}, profile: {}, services: {}, external: "https://example.invalid/",
 		});
