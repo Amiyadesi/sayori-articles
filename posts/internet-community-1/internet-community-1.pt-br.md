@@ -35,7 +35,7 @@ Um dos grandes destaques do Linux.do é que tem muita gente fera mantendo sites 
 Na seção de brindes e promoções ("福利羊毛"), também tem bastante coisa boa. Embora a maioria seja temporária, às vezes aparecem umas dicas fresquinhas bem úteis por lá, então vale muito a pena ficar de olho.
 
 A parte de desenvolvimento e otimização já é bem mais técnica, cheia de dúvidas e artigos sobre IA e programação, geralmente bem atualizados.
-Este aqui, [Tutorial passo a passo para montar seu próprio proxy/relay: VPS + CLI Proxy API (CPA) + NEW API + Docker + Nginx + Cloudflare + SSL + configuração de domínio]([https://linux.do/t/topic/2140889](https://linux.do/t/topic/2140889?u=amiya_desi)), é um exemplo de post técnico muito bom.
+Este aqui, [Tutorial passo a passo para montar seu próprio proxy/relay: VPS + CLI Proxy API (CPA) + NEW API + Docker + Nginx + Cloudflare + SSL + configuração de domínio](https://linux.do/t/topic/2140889?u=amiya_desi), é um exemplo de post técnico muito bom.
 
 Na área de documentação colaborativa ("文档共建"), há vários tutoriais longos e interessantes, como este [compilado de tutoriais para novatos](https://linux.do/t/topic/2434230?u=amiya_desi), que é bem mais completo do que o que estou explicando aqui (risos) — inclusive o esquema de alterar o DNS para acesso direto está lá. Também tem este [[Guia superdetalhado] Aprenda do zero a entrar no mundo dos domínios, servidores em nuvem e fazer deploy do New API + Open WebUI!](https://linux.do/t/topic/188813?u=Amiya_desi), que traz um conteúdo bem completo. Eu até pretendo fazer algo parecido no futuro (risos).
 

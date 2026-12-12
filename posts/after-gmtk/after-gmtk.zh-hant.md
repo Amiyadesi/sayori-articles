@@ -25,7 +25,7 @@ gtmk做完了，鏈接在這裡，[Last Minute Echo by Amiya_desi](https://amiya
 # 心路歷程
 
 ## 一開始
-一開始看到gmtk的主題是count down的時候，我是覺得比較簡單和舒服的，更何況我之前就有一個比較貼合這個主題的作品，[TimeRewindLinker by Amiya_desi](https://amiya-desi.itch.io/time-rewind-linker)，我打算在這個的時間倒流基礎上，加上倒計時限制的解密，天啊這簡直是一個絕妙的想法，能進[感謝鼓勵](/essays/thanks-encourage/)的那種了（霧），想著想到了如此之好的想法的我，勝利只是理所應當的了（喜）
+一開始看到gmtk的主題是count down的時候，我是覺得比較簡單和舒服的，更何況我之前就有一個比較貼合這個主題的作品，[TimeRewindLinker by Amiya_desi](https://amiya-desi.itch.io/time-rewind-linker)，我打算在這個的時間倒流基礎上，加上倒計時限制的解密，天啊這簡直是一個絕妙的想法，能進[感謝鼓勵](../../essays/#thanks-encourage)的那種了（霧），想著想到了如此之好的想法的我，勝利只是理所應當的了（喜）
 
 ## 中間的開發和暴怒
 由於想到了這個能和我之前做的作品契合上，所有覺得很興奮，於是就直接和AI討論了一個初版然後就開始了......然後前方就是地獄啊......AI改的始終讓我感覺不對，而我也因為似乎玩AI輪椅玩多了，連自己創建一個關卡灰盒都懶得做，只知道讓AI直接抽卡，直接從骨架到血肉一次性生成，也是和雷古洛斯一樣輪椅玩傻了QAQ

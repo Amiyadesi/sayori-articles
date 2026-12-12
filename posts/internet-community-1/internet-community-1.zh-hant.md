@@ -35,7 +35,7 @@ Linux do的一大特點就是有很多大佬開AI公益站，還有一些公益�
 然後福利羊毛裡面，也是福利很多了，雖然大部分都是臨時的，有時候一些最新的羊毛信息也會在這裡出現，還是很有收穫的
 
 開發調優就比較技術向了，裡面一般有很多AI和編程相關的問題帖和技術帖，而且一般都比較新，
-[手把手教你搭建中轉站 VPS+CLI Proxy API（CPA）+NEW API+Docker+Nginx+Cloudflare+SSL+域名配置 保姆級教程]([https://linux.do/t/topic/2140889](https://linux.do/t/topic/2140889?u=amiya_desi))，這個就是一個比較好的技術貼了
+[手把手教你搭建中轉站 VPS+CLI Proxy API（CPA）+NEW API+Docker+Nginx+Cloudflare+SSL+域名配置 保姆級教程](https://linux.do/t/topic/2140889?u=amiya_desi)，這個就是一個比較好的技術貼了
 
 文檔共建裡面有很多長篇的有意思的教程，就比如這個[新人教程彙總](https://linux.do/t/topic/2434230?u=amiya_desi)，比我講的全面多了（笑），那個修改DNS直連的裡面也有，然後還有這個[[超詳細教學] 教你從零開始，入坑域名、雲服務器並部署 New API + Open WebUI！](https://linux.do/t/topic/188813?u=Amiya_desi),也是一個比較全面的知識，我也打算做一個類似的（笑）
 

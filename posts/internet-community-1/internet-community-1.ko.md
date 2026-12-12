@@ -35,7 +35,7 @@ Linux do의 큰 특징 중 하나는 고수들이 열어둔 AI 공익 사이트(
 그리고 혜택/꿀정보(福利羊毛) 게시판에도 좋은 게 정말 많다. 대부분 일시적인 이벤트긴 하지만 가끔 따끈따끈한 최신 꿀정보가 이곳에 올라오기 때문에 쏠쏠하게 챙길 만하다.
 
 개발 튜닝(开发调优) 게시판은 좀 더 기술적인 성향이 강하다. 보통 AI나 프로그래밍 관련 질문글과 기술글이 많이 올라오는데, 대체로 꽤 최신 정보들이다.
-[중계 사이트 구축 A to Z: VPS+CLI Proxy API（CPA）+NEW API+Docker+Nginx+Cloudflare+SSL+도메인 설정 초보자 맞춤형 튜토리얼]([https://linux.do/t/topic/2140889](https://linux.do/t/topic/2140889?u=amiya_desi)), 이 글이 꽤 괜찮은 기술 포스팅이었다.
+[중계 사이트 구축 A to Z: VPS+CLI Proxy API（CPA）+NEW API+Docker+Nginx+Cloudflare+SSL+도메인 설정 초보자 맞춤형 튜토리얼](https://linux.do/t/topic/2140889?u=amiya_desi), 이 글이 꽤 괜찮은 기술 포스팅이었다.
 
 문서 공동 구축(文档共建) 게시판에는 길고 흥미로운 튜토리얼이 많다. 예를 들어 이 [뉴비 튜토리얼 총정리](https://linux.do/t/topic/2434230?u=amiya_desi) 같은 글은 내가 설명한 것보다 훨씬 포괄적이다(웃음). 아까 말한 DNS 수정 직연결 방법도 거기에 나와 있다. 그리고 이 [[초상세 강의] 제로부터 시작해 도메인, 클라우드 서버에 입문하고 New API + Open WebUI 배포하기!](https://linux.do/t/topic/188813?u=Amiya_desi) 역시 꽤 방대한 지식을 담고 있는데, 나도 비슷한 글을 하나 써볼까 생각 중이다(웃음).
 

@@ -20,7 +20,7 @@ translationKey: "posts/site-article-index/site-article-index"
 이 글은 사이트 전체 공개 글의 총목차로, **개인 기록**, **주관적 고찰**, **튜토리얼 및 강의** 세 가지 큰 카테고리와 각 항목 아래의 장기 시리즈별로 정리되어 있습니다
 
 <div class="sayori-link-card-grid">
-  <a class="sayori-link-card no-styling" href="../webmaster-resource-toolbox/">
+  <a class="sayori-link-card no-styling" href="../blog-resource-toolbox/">
     <div class="sayori-link-card-title">외부 웹마스터 리소스</div>
     <div class="sayori-link-card-desc">도메인, 호스팅, 모니터링, 댓글, 이웃블로그, 웹마스터 커뮤니티 입구</div>
   </a>
@@ -55,7 +55,7 @@ translationKey: "posts/site-article-index/site-article-index"
 
 | 순서 | 글 | 기록 시기 및 태그 |
 | --- | --- | --- |
-| 01 | [다시 출발, 제로부터 시작하는 게임 개발 라이프](../re0-game-dev-life/) | 2026년 여름 · 기말고사 기간에 돌아보는 3–6월 개발 삽질과 재출발 |
+| 01 | [다시 출발, 제로부터 시작하는 게임 개발 라이프](../re0game-dev-life/) | 2026년 여름 · 기말고사 기간에 돌아보는 3–6월 개발 삽질과 재출발 |
 | 02 | [GmtkJam 이후의 요약](../after-gmtk/) | 2026년 여름 · GMTK Jam 6시간 극한 기능 쳐내기와 완주 회고 |
 | 03 | [《수망》 개발 일지 01: 현재를 지키고, 미래를 바라보다](../osgj-log-1/) | 2026년 가을 · 두 시대를 오가는 퍼즐 게임 개발 |
 | 04 | [먼저 미래를 보고, 결과를 바꾸는 퍼즐 게임 〈수망〉을 만들었습니다. 지금 플레이해 볼 수 있어요](../osgj-finished/) | 2026년 가을 · 완성한 게임과 게임 잼, 나만의 창작 방식 찾기 |
@@ -77,7 +77,7 @@ translationKey: "posts/site-article-index/site-article-index"
 | --- | --- | --- |
 | 01 | [무료로 쓰기 좋은 소프트웨어 모음: 원격, 변환, 파일 전송, 노트, 화면 녹화와 픽셀아트](../useful-free-software-toolbox/) | 2026년 여름 · UU 원격, File Converter, LocalSend, Obsidian, OBS, Aseprite |
 | 02 | [무료로 쓰기 좋은 브라우저 확장 프로그램 모음: 스크립트, 번역, 비밀번호, 배속, 사이트 조회와 프라이버시](../useful-browser-extensions-toolbox/) | 2026년 여름 · AdGuard, Tampermonkey, Immersive Translate, Bitwarden, GlobalSpeed |
-| 03 | [개인 웹마스터 외부 리소스 모음](../webmaster-resource-toolbox/) | 2026년 여름 · 도메인, 호스팅, 댓글, 모니터링, 셀프호스팅 및 웹마스터 커뮤니티 입구 |
+| 03 | [개인 웹마스터 외부 리소스 모음](../blog-resource-toolbox/) | 2026년 여름 · 도메인, 호스팅, 댓글, 모니터링, 셀프호스팅 및 웹마스터 커뮤니티 입구 |
 | 04 | [꽤 쓸모 있는 Godot 플러그인](../godot-useful-plugins/) | 2026년 여름 · Godot 자주 쓰는 대화, 상태 머신, 카메라, 세이브 개발 플러그인 |
 | 05 | [내 창작 리소스 인덱스](../resource-index/) | 2026년 봄 · 게임 개발, 에셋, 아트, 음악 및 학습 북마크 아카이브 |
 
@@ -115,7 +115,7 @@ translationKey: "posts/site-article-index/site-article-index"
 
 | 순서 | 글 | 핵심 고찰 주제 |
 | --- | --- | --- |
-| 01 | [내가 본 중국 대학생의 초상](../cn-university-studient-portraits/cn-university-student-portaits/) | 스탯창 착각, 또래 압박과 대학 안의 군상 |
+| 01 | [내가 본 중국 대학생의 초상](../cn-university-student-portraits/) | 스탯창 착각, 또래 압박과 대학 안의 군상 |
 
 ## 시리즈 4: 주간 인터넷 글 정독 (Own the Slice)
 

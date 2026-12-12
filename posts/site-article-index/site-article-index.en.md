@@ -21,7 +21,7 @@ alias: ""
 This page is the master directory of public articles on this site, organized into three core categories — **Personal Records**, **Subjective Thoughts**, and **Tutorials & Guides** — along with the ongoing series under each category.
 
 <div class="sayori-link-card-grid">
-  <a class="sayori-link-card no-styling" href="../webmaster-resource-toolbox/">
+  <a class="sayori-link-card no-styling" href="../blog-resource-toolbox/">
     <div class="sayori-link-card-title">External Webmaster Resources</div>
     <div class="sayori-link-card-desc">Domains, Hosting, Monitoring, Comments, Blogrolls, Webmaster Community Entry Points</div>
   </a>
@@ -56,7 +56,7 @@ This page is the master directory of public articles on this site, organized int
 
 | Order | Article | Time & Stage |
 | --- | --- | --- |
-| 01 | [Starting Over: Game Dev Life from Zero](../re0-game-dev-life/) | Summer 2026 · End-of-term reflection on March–June dev struggles |
+| 01 | [Starting Over: Game Dev Life from Zero](../re0game-dev-life/) | Summer 2026 · End-of-term reflection on March–June dev struggles |
 | 02 | [Post-GMTK Jam Summary](../after-gmtk/) | Summer 2026 · Cutting scope in the final six hours to ship a playable jam entry |
 | 03 | [Watchkeeper Devlog #1: Hold On to the Present, Look to the Future](../osgj-log-1/) | Autumn 2026 · Developing a puzzle game across two eras |
 | 04 | [I Made a Puzzle Game Where You Peek into the Future and Rewrite the Outcome: Watchkeeper Is Playable Now](../osgj-finished/) | Autumn 2026 · The finished game, the jam, and finding a creative style |
@@ -78,7 +78,7 @@ This page is the master directory of public articles on this site, organized int
 | --- | --- | --- |
 | 01 | [List of Free and Useful Software: Remote, Conversion, File Transfer, Notes, Screen Recording, and Pixel Art](../useful-free-software-toolbox/) | Summer 2026 · UU Remote, File Converter, LocalSend, Obsidian, OBS, Aseprite |
 | 02 | [List of Free and Useful Browser Extensions: Scripts, Translation, Passwords, Speed Control, Site Discovery, and Privacy](../useful-browser-extensions-toolbox/) | Summer 2026 · AdGuard, Tampermonkey, Peiduwa, Bitwarden, GlobalSpeed |
-| 03 | [External Resource List for Personal Webmasters](../webmaster-resource-toolbox/) | Summer 2026 · Domains, hosting, comments, monitoring, and self-hosting resources |
+| 03 | [External Resource List for Personal Webmasters](../blog-resource-toolbox/) | Summer 2026 · Domains, hosting, comments, monitoring, and self-hosting resources |
 | 04 | [Useful Godot Plugins](../godot-useful-plugins/) | Summer 2026 · Practical Godot plugins for dialogue, state machines, camera, and save systems |
 | 05 | [My Creative Resource Index](../resource-index/) | Spring 2026 · Bookmark archive for game development, assets, art, music, and study |
 
@@ -116,7 +116,7 @@ This page is the master directory of public articles on this site, organized int
 
 | Order | Article | Core Theme |
 | --- | --- | --- |
-| 01 | [Portraits of Chinese University Students Through My Eyes](../cn-university-studient-portraits/cn-university-student-portaits/) | The stat-sheet illusion, peer comparison, and campus life |
+| 01 | [Portraits of Chinese University Students Through My Eyes](../cn-university-student-portraits/) | The stat-sheet illusion, peer comparison, and campus life |
 
 ## Series 4: Weekly Internet Reading (Own the Slice)
 

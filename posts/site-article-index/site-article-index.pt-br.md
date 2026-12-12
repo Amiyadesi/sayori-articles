@@ -20,7 +20,7 @@ translationKey: "posts/site-article-index/site-article-index"
 Este é o diretório geral de todos os artigos públicos do site, organizados em três grandes categorias: **Registros pessoais**, **Reflexões subjetivas** e **Tutoriais e ensino**, juntamente com suas respectivas séries de longo prazo.
 
 <div class="sayori-link-card-grid">
-  <a class="sayori-link-card no-styling" href="../webmaster-resource-toolbox/">
+  <a class="sayori-link-card no-styling" href="../blog-resource-toolbox/">
     <div class="sayori-link-card-title">Recursos para webmasters externos</div>
     <div class="sayori-link-card-desc">Domínios, hospedagem, monitoramento, comentários, links de parceiros e entradas para comunidades de webmasters</div>
   </a>
@@ -55,7 +55,7 @@ Este é o diretório geral de todos os artigos públicos do site, organizados em
 
 | Ordem | Artigo | Hora do registro e tags |
 | --- | --- | --- |
-| 01 | [Recomeçando, a vida de desenvolvimento de jogos do zero](../re0-game-dev-life/) | Verão de 2026 · Retrospectiva da semana de provas, lutas de desenvolvimento de março a junho e recomeço |
+| 01 | [Recomeçando, a vida de desenvolvimento de jogos do zero](../re0game-dev-life/) | Verão de 2026 · Retrospectiva da semana de provas, lutas de desenvolvimento de março a junho e recomeço |
 | 02 | [Resumo após a GmtkJam](../after-gmtk/) | Verão de 2026 · Corte de funcionalidades em limite de seis horas na GMTK Jam e retrospectiva de conclusão |
 | 03 | [Diário de Desenvolvimento de Watchkeeper 01: Guardando o Presente, Olhando para o Futuro](../osgj-log-1/) | Outono de 2026 · Desenvolvimento de um jogo de quebra-cabeças em duas épocas |
 | 04 | [Fiz um jogo de puzzle chamado "Watchkeeper" onde você pode ver o futuro antes de mudar o resultado, e já está disponível para jogar](../osgj-finished/) | Outono de 2026 · O jogo concluído, a jam e a busca por um estilo próprio |
@@ -77,7 +77,7 @@ Este é o diretório geral de todos os artigos públicos do site, organizados em
 | --- | --- | --- |
 | 01 | [Lista de softwares gratuitos e úteis: acesso remoto, conversão, transferência de arquivos, anotações, gravação de tela e pixel art](../useful-free-software-toolbox/) | Verão de 2026 · UU Remote, File Converter, LocalSend, Obsidian, OBS, Aseprite |
 | 02 | [Lista de extensões de navegador gratuitas e úteis: scripts, tradução, senhas, velocidade de reprodução, consulta de sites e privacidade](../useful-browser-extensions-toolbox/) | Verão de 2026 · AdGuard, Tampermonkey, Peiduwa, Bitwarden, GlobalSpeed |
-| 03 | [Lista de recursos externos para webmasters pessoais](../webmaster-resource-toolbox/) | Verão de 2026 · Domínios, hospedagem, comentários, monitoramento, autohospedagem e entradas para comunidades de webmasters |
+| 03 | [Lista de recursos externos para webmasters pessoais](../blog-resource-toolbox/) | Verão de 2026 · Domínios, hospedagem, comentários, monitoramento, autohospedagem e entradas para comunidades de webmasters |
 | 04 | [Plugins do Godot muito úteis](../godot-useful-plugins/) | Verão de 2026 · Plugins comuns de diálogo, máquina de estados, câmera e salvamento para o Godot |
 | 05 | [Meu índice de recursos de criação](../resource-index/) | Primavera de 2026 · Arquivamento de favoritos de desenvolvimento de jogos, materiais, arte, música e estudos |
 
@@ -115,7 +115,7 @@ Este é o diretório geral de todos os artigos públicos do site, organizados em
 
 | Ordem | Artigo | Tópico principal de reflexão |
 | --- | --- | --- |
-| 01 | [O retrato dos universitários chineses aos meus olhos](../cn-university-studient-portraits/cn-university-student-portaits/) | Ilusão de painel de atributos, pressão dos pares e o panorama da vida na faculdade |
+| 01 | [O retrato dos universitários chineses aos meus olhos](../cn-university-student-portraits/) | Ilusão de painel de atributos, pressão dos pares e o panorama da vida na faculdade |
 
 ## Série 4: Leitura atenta semanal de artigos da internet (Own the Slice)
 

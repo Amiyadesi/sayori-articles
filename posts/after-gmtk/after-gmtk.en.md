@@ -21,7 +21,7 @@ GMTK is done, here's the link: [Last Minute Echo by Amiya_desi](https://amiya-de
 # My Journey
 
 ## At the Beginning
-When I first saw the GMTK theme was 'countdown', I thought it was pretty simple and comfortable. Plus, I already had a previous work that fit the theme quite well: [TimeRewindLinker by Amiya_desi](https://amiya-desi.itch.io/time-rewind-linker). I planned to build on its time-rewind mechanic by adding countdown-limited puzzles. Oh my god, what a brilliant idea! The kind that could get into [Thanks for the Encouragement](/essays/thanks-encourage/) (fog). Thinking I'd come up with such a great idea, victory was simply a given (joy).
+When I first saw the GMTK theme was 'countdown', I thought it was pretty simple and comfortable. Plus, I already had a previous work that fit the theme quite well: [TimeRewindLinker by Amiya_desi](https://amiya-desi.itch.io/time-rewind-linker). I planned to build on its time-rewind mechanic by adding countdown-limited puzzles. Oh my god, what a brilliant idea! The kind that could get into [Thanks for the Encouragement](../../essays/#thanks-encourage) (fog). Thinking I'd come up with such a great idea, victory was simply a given (joy).
 
 ## Development and Fury in Between
 Because I thought of how well it would fit with my previous work, I was super excited. So I just discussed an initial version with AI and started... and then hell broke loose... The AI's changes always felt off to me, and it seems I've been relying on AI 'wheelchairs' too much. I was too lazy to even create a graybox level myself, only knowing how to make the AI 'draw cards' directly, generating everything from skeleton to flesh in one go. Just like Regulus, I've become stupid from using the 'wheelchair' too much QAQ.

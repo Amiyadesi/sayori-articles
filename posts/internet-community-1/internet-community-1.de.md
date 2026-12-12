@@ -34,7 +34,7 @@ Eine große Besonderheit von Linux.do ist, dass dort viele Profis kostenlose KI-
 
 Im Bereich für Gratis-Deals und „Wolle scheren“ gibt es ebenfalls jede Menge abzugreifen. Zwar ist das meiste nur zeitlich begrenzt, aber manchmal tauchen dort auch die allerneuesten Schnäppchen-Infos auf – lohnt sich auf jeden Fall.
 
-„Entwicklung & Optimierung“ ist deutlich technischer: Dort finden sich meistens viele aktuelle Fragen und Technik-Beiträge rund um KI und Programmierung, zum Beispiel diese [Schritt-für-Schritt-Anleitung für einen API-Relay-Server mit VPS + CLI Proxy API (CPA) + NEW API + Docker + Nginx + Cloudflare + SSL + Domain-Konfiguration]([https://linux.do/t/topic/2140889](https://linux.do/t/topic/2140889?u=amiya_desi)), ein wirklich guter Technik-Post.
+„Entwicklung & Optimierung“ ist deutlich technischer: Dort finden sich meistens viele aktuelle Fragen und Technik-Beiträge rund um KI und Programmierung, zum Beispiel diese [Schritt-für-Schritt-Anleitung für einen API-Relay-Server mit VPS + CLI Proxy API (CPA) + NEW API + Docker + Nginx + Cloudflare + SSL + Domain-Konfiguration](https://linux.do/t/topic/2140889?u=amiya_desi), ein wirklich guter Technik-Post.
 
 Unter „Gemeinsame Dokumentation“ gibt es viele ausführliche, spannende Tutorials, etwa diese [Sammlung von Einsteiger-Guides](https://linux.do/t/topic/2434230?u=amiya_desi), die deutlich umfassender ist als mein Geschreibsel hier (haha) – da steht auch das mit der DNS-Änderung drin. Oder auch dieses [[Super-ausführliche Tutorial] Von Null an: Domain & Cloud-Server einrichten und New API + Open WebUI deployen!](https://linux.do/t/topic/188813?u=Amiya_desi), ebenfalls sehr gründlich – so etwas Ähnliches habe ich auch noch vor zu schreiben (haha).
 

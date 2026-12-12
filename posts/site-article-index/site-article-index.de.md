@@ -20,7 +20,7 @@ translationKey: "posts/site-article-index/site-article-index"
 这篇是全站公开文章的总目录，按 **个人记录**、**主观思考**、**教程教学** 三个大类以及各自下面的长期系列排列
 
 <div class="sayori-link-card-grid">
-  <a class="sayori-link-card no-styling" href="../webmaster-resource-toolbox/">
+  <a class="sayori-link-card no-styling" href="../blog-resource-toolbox/">
     <div class="sayori-link-card-title">Externe Webmaster-Ressourcen</div>
     <div class="sayori-link-card-desc">Domains, Hosting, Monitoring, Kommentare, Partner-Links und Webmaster-Community-Eintritte</div>
   </a>
@@ -55,7 +55,7 @@ translationKey: "posts/site-article-index/site-article-index"
 
 | Reihenfolge | Artikel | Aufzeichnungszeit & Tags |
 | --- | --- | --- |
-| 01 | [Neuanfang, das Game-Dev-Leben von Null an](../re0-game-dev-life/) | Sommer 2026 · Resümee der Prüfungsphase: Entwicklungsstruggles von März bis Juni und Neuanfang |
+| 01 | [Neuanfang, das Game-Dev-Leben von Null an](../re0game-dev-life/) | Sommer 2026 · Resümee der Prüfungsphase: Entwicklungsstruggles von März bis Juni und Neuanfang |
 | 02 | [Zusammenfassung nach dem GMTK Jam](../after-gmtk/) | Sommer 2026 · Resümee zum GMTK Jam: Extreme Sechs-Stunden-Feature-Kürzungen und erfolgreicher Abschluss |
 | 03 | ["Watchkeeper" Entwicklertagebuch 01: Die Gegenwart bewahren, in die Zukunft blicken](../osgj-log-1/) | Herbst 2026 · Entwicklung eines Rätselspiels über zwei Zeitebenen |
 | 04 | [Ich habe ein Rätselspiel namens „Watchkeeper“ gemacht, in dem man erst die Zukunft sieht und dann das Ergebnis ändert – jetzt spielbar!](../osgj-finished/) | Herbst 2026 · Das fertige Spiel, der Jam und die Suche nach einem eigenen Stil |
@@ -77,7 +77,7 @@ translationKey: "posts/site-article-index/site-article-index"
 | --- | --- | --- |
 | 01 | [Liste kostenloser, nützlicher Software: Remote, Konvertierung, Dateitransfer, Notizen, Bildschirmaufnahme und Pixel-Art](../useful-free-software-toolbox/) | Sommer 2026 · UU Remote, File Converter, LocalSend, Obsidian, OBS, Aseprite |
 | 02 | [Liste kostenloser, nützlicher Browser-Erweiterungen: Skripte, Übersetzung, Passwörter, Wiedergabegeschwindigkeit, Site-Prüfung und Datenschutz](../useful-browser-extensions-toolbox/) | Sommer 2026 · AdGuard, Tampermonkey, Peidongwa, Bitwarden, GlobalSpeed |
-| 03 | [Ressourcenliste für persönliche Webmaster](../webmaster-resource-toolbox/) | Sommer 2026 · Domains, Hosting, Kommentare, Monitoring, Self-Hosting und Webmaster-Community-Eintritte |
+| 03 | [Ressourcenliste für persönliche Webmaster](../blog-resource-toolbox/) | Sommer 2026 · Domains, Hosting, Kommentare, Monitoring, Self-Hosting und Webmaster-Community-Eintritte |
 | 04 | [Sehr nützliche Godot-Plugins](../godot-useful-plugins/) | Sommer 2026 · Gängige Godot-Plugins für Dialoge, State Machines, Kameras und Save-Game-Entwicklung |
 | 06 | [Mein Index für Kreativressourcen](../resource-index/) | Frühling 2026 · Lesezeichen-Archiv für Game Dev, Assets, Art, Musik und Lernmaterialien |
 
@@ -115,7 +115,7 @@ translationKey: "posts/site-article-index/site-article-index"
 
 | Reihenfolge | Artikel | Kernthemen des Denkens |
 | --- | --- | --- |
-| 01 | [Das Bild chinesischer College-Studenten in meinen Augen](../cn-university-studient-portraits/cn-university-student-portaits/) | Attributs-Panel-Illusion, Peer-Pressure und das bunte Treiben an der Uni |
+| 01 | [Das Bild chinesischer College-Studenten in meinen Augen](../cn-university-student-portraits/) | Attributs-Panel-Illusion, Peer-Pressure und das bunte Treiben an der Uni |
 
 ## Serie 4: Wöchentliche Internet-Artikel im Detail gelesen (Own the Slice)
 

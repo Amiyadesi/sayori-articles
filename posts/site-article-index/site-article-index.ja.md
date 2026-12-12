@@ -20,7 +20,7 @@ translationKey: "posts/site-article-index/site-article-index"
 这篇是全站公开文章的总目录，按 **个人记录**、**主观思考**、**教程教学** 三个大类以及各自下面的长期系列排列
 
 <div class="sayori-link-card-grid">
-  <a class="sayori-link-card no-styling" href="../webmaster-resource-toolbox/">
+  <a class="sayori-link-card no-styling" href="../blog-resource-toolbox/">
     <div class="sayori-link-card-title">外部ウェブマスター向けリソース</div>
     <div class="sayori-link-card-desc">ドメイン、ホスティング、監視、コメント、相互リンク、ウェブマスターコミュニティの入口</div>
   </a>
@@ -55,7 +55,7 @@ translationKey: "posts/site-article-index/site-article-index"
 
 | 順序 | 記事 | 記録日時とタグ |
 | --- | --- | --- |
-| 01 | [再びの出発、ゼロからのゲーム開発生活](../re0-game-dev-life/) | 2026年夏 · 期末週の振り返り：3〜6月の開発の葛藤と再出発 |
+| 01 | [再びの出発、ゼロからのゲーム開発生活](../re0game-dev-life/) | 2026年夏 · 期末週の振り返り：3〜6月の開発の葛藤と再出発 |
 | 02 | [GmtkJamの後のまとめ](../after-gmtk/) | 2026年夏 · GMTK Jam：制限時間6時間での機能削りと完走の振り返り |
 | 03 | [『守望』開発ログ01：現在を守り、未来を望む](../osgj-log-1/) | 2026年秋 · 二つの時代を舞台にしたパズルゲームの開発 |
 | 04 | [まず未来を見て、そこから結果を変えるパズルゲーム『守望』を作りました。試遊できます](../osgj-finished/) | 2026年秋 · 完成したゲーム、Jam、自分の創作スタイルを探す過程 |
@@ -77,7 +77,7 @@ translationKey: "posts/site-article-index/site-article-index"
 | --- | --- | --- |
 | 01 | [無料で使えるおすすめソフト一覧：リモート、変換、ファイル転送、ノート、画面収録、ドット絵](../useful-free-software-toolbox/) | 2026年夏 · UUリモート、File Converter、LocalSend、Obsidian、OBS、Aseprite |
 | 02 | [無料で使えるおすすめブラウザ拡張機能一覧：スクリプト、翻訳、パスワード、倍速、サイト調査、プライバシー](../useful-browser-extensions-toolbox/) | 2026年夏 · AdGuard、Tampermonkey、陪読蛙、Bitwarden、GlobalSpeed |
-| 03 | [個人ウェブマスター向け外部リソース一覧](../webmaster-resource-toolbox/) | 2026年夏 · ドメイン、ホスティング、コメント、監視、セルフホスト、ウェブマスターコミュニティの入口 |
+| 03 | [個人ウェブマスター向け外部リソース一覧](../blog-resource-toolbox/) | 2026年夏 · ドメイン、ホスティング、コメント、監視、セルフホスト、ウェブマスターコミュニティの入口 |
 | 04 | [とても役立つGodotプラグイン](../godot-useful-plugins/) | 2026年夏 · Godotのよく使う会話、ステートマシン、カメラ、セーブ開発用プラグイン |
 | 05 | [私の創作リソースインデックス](../resource-index/) | 2026年春 · ゲーム開発、素材、アセット、美術、音楽、学習用ブックマークのアーカイブ |
 
@@ -115,7 +115,7 @@ translationKey: "posts/site-article-index/site-article-index"
 
 | 順序 | 記事 | 核心的な思考のテーマ |
 | --- | --- | --- |
-| 01 | [私の目に映る中国の大学生像](../cn-university-studient-portraits/cn-university-student-portaits/) | ステータス画面の錯覚、ピアプレッシャー、大学における人々の群像 |
+| 01 | [私の目に映る中国の大学生像](../cn-university-student-portraits/) | ステータス画面の錯覚、ピアプレッシャー、大学における人々の群像 |
 
 ## シリーズ 4：週刊インターネット記事精読（Own the Slice）
 

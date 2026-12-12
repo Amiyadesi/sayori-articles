@@ -30,7 +30,7 @@ One major feature of Linux.do is that many big shots run free AI service sites, 
 And in the 'Deals & Freebies' section, there are tons of benefits. Although most are temporary, some of the latest deal information also appears here, which is quite rewarding.
 
 Development & Optimization is more technical. It usually contains many AI and programming-related question and technical posts, and they're generally quite new.
-[Step-by-step guide to building a relay station VPS+CLI Proxy API (CPA)+NEW API+Docker+Nginx+Cloudflare+SSL+Domain Configuration - A Nanny-level Tutorial]([https://linux.do/t/topic/2140889](https://linux.do/t/topic/2140889?u=amiya_desi)), this is a pretty good technical post.
+[Step-by-step guide to building a relay station VPS+CLI Proxy API (CPA)+NEW API+Docker+Nginx+Cloudflare+SSL+Domain Configuration - A Nanny-level Tutorial](https://linux.do/t/topic/2140889?u=amiya_desi), this is a pretty good technical post.
 
 The 'Collaborative Documentation' section has many interesting long-form tutorials, like this [Newbie Tutorial Collection](https://linux.do/t/topic/2434230?u=amiya_desi), which is much more comprehensive than what I'm explaining (haha). The part about changing DNS for direct connection is also there. And then there's this [[Super Detailed Tutorial] Teach You From Scratch to Get Started with Domains, Cloud Servers, and Deploy New API + Open WebUI!](https://linux.do/t/topic/188813?u=Amiya_desi), which is also a pretty comprehensive piece of knowledge. I'm planning to make something similar (haha).
 

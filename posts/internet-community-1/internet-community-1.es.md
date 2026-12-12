@@ -35,7 +35,7 @@ Una de las grandes ventajas de Linux do es que hay muchos cracks que montan siti
 Luego, en la sección de ofertas y chollos también hay un montón de cosas buenas. Aunque la mayoría son temporales, a veces salen por ahí los últimos trucos y promociones, así que se saca bastante provecho.
 
 La sección de desarrollo y optimización es bastante más técnica; suele haber muchos hilos de dudas y artículos técnicos sobre IA y programación, y por lo general son muy recientes.
-[Guía paso a paso para montar tu propio proxy: VPS + CLI Proxy API (CPA) + NEW API + Docker + Nginx + Cloudflare + SSL + configuración de dominio, tutorial a prueba de novatos]([https://linux.do/t/topic/2140889](https://linux.do/t/topic/2140889?u=amiya_desi)), este es un muy buen post técnico.
+[Guía paso a paso para montar tu propio proxy: VPS + CLI Proxy API (CPA) + NEW API + Docker + Nginx + Cloudflare + SSL + configuración de dominio, tutorial a prueba de novatos](https://linux.do/t/topic/2140889?u=amiya_desi), este es un muy buen post técnico.
 
 En la sección de documentación colaborativa hay muchos tutoriales largos e interesantes, como este [recopilatorio de tutoriales para novatos](https://linux.do/t/topic/2434230?u=amiya_desi), que lo explica mucho más completo que yo (risas), ahí mismo viene también lo de cambiar los DNS para conexión directa. Y también está este [[Tutorial súper detallado] Te enseño desde cero a meterte en dominios, servidores en la nube y desplegar New API + Open WebUI](https://linux.do/t/topic/188813?u=Amiya_desi), que también tiene información muy completa; yo también pienso hacer uno parecido (risas).
 

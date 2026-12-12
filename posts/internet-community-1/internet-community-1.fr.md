@@ -35,7 +35,7 @@ L'une des grandes particularités de Linux do, c'est qu'il y a plein de vétéra
 Ensuite, dans la section des bons plans, il y a vraiment de quoi faire : même si la majorité sont temporaires, les dernières astuces gratuites y apparaissent parfois, c'est toujours bon à prendre.
 
 La section Développement & Optimisation est plus technique : on y trouve généralement beaucoup de questions et de tutoriels liés à l'IA et à la programmation, et c'est souvent très récent.
-[Tutoriel pas à pas pour monter un relais : VPS + CLI Proxy API (CPA) + NEW API + Docker + Nginx + Cloudflare + SSL + configuration de domaine, guide complet]([https://linux.do/t/topic/2140889](https://linux.do/t/topic/2140889?u=amiya_desi)), voilà un assez bon post technique.
+[Tutoriel pas à pas pour monter un relais : VPS + CLI Proxy API (CPA) + NEW API + Docker + Nginx + Cloudflare + SSL + configuration de domaine, guide complet](https://linux.do/t/topic/2140889?u=amiya_desi), voilà un assez bon post technique.
 
 La section Co-construction de documentation regorge de longs tutoriels intéressants, comme ce [récapitulatif de guides pour débutants](https://linux.do/t/topic/2434230?u=amiya_desi), bien plus complet que mes explications (rires) — l'astuce pour se connecter directement en changeant les DNS s'y trouve aussi. Et puis il y a ce [[Tutoriel ultra-détaillé] Apprendre de zéro à se lancer dans les noms de domaine, les serveurs cloud et déployer New API + Open WebUI !](https://linux.do/t/topic/188813?u=Amiya_desi), qui est également une ressource très complète ; je compte d'ailleurs faire quelque chose de similaire (rires).
 

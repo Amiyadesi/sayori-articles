@@ -22,7 +22,7 @@ translationKey: posts/site-article-index/site-article-index
 這篇是全站公開文章的總目錄，按 **個人記錄**、**主觀思考**、**教程教學** 三個大類以及各自下面的長期系列排列
 
 <div class="sayori-link-card-grid">
-  <a class="sayori-link-card no-styling" href="../webmaster-resource-toolbox/">
+  <a class="sayori-link-card no-styling" href="../blog-resource-toolbox/">
     <div class="sayori-link-card-title">外部站長資源</div>
     <div class="sayori-link-card-desc">域名、託管、監控、評論、友鏈、站長社區入口</div>
   </a>
@@ -57,7 +57,7 @@ translationKey: posts/site-article-index/site-article-index
 
 | 順序 | 文章 | 記錄時間與標籤 |
 | --- | --- | --- |
-| 01 | [再次啟程，從零開始的遊戲開發生活](../re0-game-dev-life/) | 2026 夏 · 期末周復盤 3–6 月開發掙扎與重新出發 |
+| 01 | [再次啟程，從零開始的遊戲開發生活](../re0game-dev-life/) | 2026 夏 · 期末周復盤 3–6 月開發掙扎與重新出發 |
 | 02 | [GmtkJam之後的總結](../after-gmtk/) | 2026 夏 · GMTK Jam 極限六小時砍功能與完賽復盤 |
 | 03 | [《守望》開發日誌01：守住現在，望向未來](../osgj-log-1/) | 2026 秋 · 雙時代解謎遊戲的開發記錄 |
 | 04 | [我做了個能先看未來、再改變結果的解謎遊戲〈守望〉，現在可以試玩了](../osgj-finished/) | 2026 秋 · 成品介紹、Jam 復盤與創作風格思考 |
@@ -79,7 +79,7 @@ translationKey: posts/site-article-index/site-article-index
 | --- | --- | --- |
 | 01 | [免費好用軟件清單：遠程、轉換、傳文件、筆記、錄屏和像素畫](../useful-free-software-toolbox/) | 2026 夏 · UU 遠程、File Converter、LocalSend、Obsidian、OBS、Aseprite |
 | 02 | [免費好用瀏覽器插件清單：腳本、翻譯、密碼、倍速、查站和隱私](../useful-browser-extensions-toolbox/) | 2026 夏 · AdGuard、油猴、陪讀蛙、Bitwarden、GlobalSpeed |
-| 03 | [個人站長外部資源清單](../webmaster-resource-toolbox/) | 2026 夏 · 域名、託管、評論、監控、自託管與站長社區入口 |
+| 03 | [個人站長外部資源清單](../blog-resource-toolbox/) | 2026 夏 · 域名、託管、評論、監控、自託管與站長社區入口 |
 | 04 | [很有用的Godot插件](../godot-useful-plugins/) | 2026 夏 · Godot 常用對話、狀態機、鏡頭與存檔開發插件 |
 | 05 | [我的創作資源索引](../resource-index/) | 2026 春 · 遊戲開發、素材、美術、音樂與學習書籤歸檔 |
 
@@ -117,7 +117,7 @@ translationKey: posts/site-article-index/site-article-index
 
 | 順序 | 文章 | 核心思考議題 |
 | --- | --- | --- |
-| 01 | [我眼中的中國大學生畫像](../cn-university-studient-portraits/cn-university-student-portaits/) | 屬性面板錯覺、同輩壓力與大學裡的眾生相 |
+| 01 | [我眼中的中國大學生畫像](../cn-university-student-portraits/) | 屬性面板錯覺、同輩壓力與大學裡的眾生相 |
 
 ## 系列 4：每週互聯網文章精讀（Own the Slice）
 

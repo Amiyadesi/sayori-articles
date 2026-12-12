@@ -20,7 +20,7 @@ alias: ""
 这篇是全站公开文章的总目录，按 **个人记录**、**主观思考**、**教程教学** 三个大类以及各自下面的长期系列排列
 
 <div class="sayori-link-card-grid">
-  <a class="sayori-link-card no-styling" href="../webmaster-resource-toolbox/">
+  <a class="sayori-link-card no-styling" href="../blog-resource-toolbox/">
     <div class="sayori-link-card-title">外部站长资源</div>
     <div class="sayori-link-card-desc">域名、托管、监控、评论、友链、站长社区入口</div>
   </a>
@@ -55,7 +55,7 @@ alias: ""
 
 | 顺序 | 文章 | 记录时间与标签 |
 | --- | --- | --- |
-| 01 | [再次启程，从零开始的游戏开发生活](../re0-game-dev-life/) | 2026 夏 · 期末周复盘 3–6 月开发挣扎与重新出发 |
+| 01 | [再次启程，从零开始的游戏开发生活](../re0game-dev-life/) | 2026 夏 · 期末周复盘 3–6 月开发挣扎与重新出发 |
 | 02 | [GmtkJam之后的总结](../after-gmtk/) | 2026 夏 · GMTK Jam 极限六小时砍功能与完赛复盘 |
 | 03 | [《守望》开发日志01：守住现在，望向未来](../osgj-log-1/) | 2026 秋 · 双时代解谜游戏的开发记录 |
 | 04 | [我做了个能先看未来、再改变结果的解谜游戏〈守望〉，现在可以试玩了](../osgj-finished/) | 2026 秋 · 成品介绍、Jam 复盘与创作风格思考 |
@@ -77,7 +77,7 @@ alias: ""
 | --- | --- | --- |
 | 01 | [免费好用软件清单：远程、转换、传文件、笔记、录屏和像素画](../useful-free-software-toolbox/) | 2026 夏 · UU 远程、File Converter、LocalSend、Obsidian、OBS、Aseprite |
 | 02 | [免费好用浏览器插件清单：脚本、翻译、密码、倍速、查站和隐私](../useful-browser-extensions-toolbox/) | 2026 夏 · AdGuard、油猴、陪读蛙、Bitwarden、GlobalSpeed |
-| 03 | [个人站长外部资源清单](../webmaster-resource-toolbox/) | 2026 夏 · 域名、托管、评论、监控、自托管与站长社区入口 |
+| 03 | [个人站长外部资源清单](../blog-resource-toolbox/) | 2026 夏 · 域名、托管、评论、监控、自托管与站长社区入口 |
 | 04 | [很有用的Godot插件](../godot-useful-plugins/) | 2026 夏 · Godot 常用对话、状态机、镜头与存档开发插件 |
 | 05 | [我的创作资源索引](../resource-index/) | 2026 春 · 游戏开发、素材、美术、音乐与学习书签归档 |
 
@@ -115,7 +115,7 @@ alias: ""
 
 | 顺序 | 文章 | 核心思考议题 |
 | --- | --- | --- |
-| 01 | [我眼中的中国大学生画像](../cn-university-studient-portraits/cn-university-student-portaits/) | 属性面板错觉、同辈压力与大学里的众生相 |
+| 01 | [我眼中的中国大学生画像](../cn-university-student-portraits/) | 属性面板错觉、同辈压力与大学里的众生相 |
 
 ## 系列 4：每周互联网文章精读（Own the Slice）
 
