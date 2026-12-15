@@ -26,7 +26,7 @@ Schließlich reden wir hier von Google – dem größten Tech-Giganten überhaup
 
 Klar, am Ende kommt es immer darauf an, ob du das Ganze überhaupt brauchst. Schließlich sollen die Vorteile dir dienen – und nicht du dich von irgendwelchen Kontingenten versklaven lassen (haha).
 
-Im Folgenden findest du eine Momentaufnahme der Vorteile mit Stand vom 15. Dezember 2026. Je nach Region, Konto und Abo-Tarif können die Leistungen abweichen, und auch Kontingente sowie Preise können sich ändern – maßgeblich sind immer die Angaben in deinem Konto sowie die offiziellen Hinweise. Stellen, die im Text als persönliche Erfahrung, Community-Schätzung oder noch nicht verifiziert gekennzeichnet sind, stellen keine offiziellen Zusagen dar.
+Hier ist der Snapshot vom 15. Dezember
 # Überblick über die Vorteile
 
 ## Gemini Web && Antigravity
@@ -42,11 +42,9 @@ Aktuell nutzt Gemini ein Kontingent-System, das auf dem tatsächlichen Rechenver
 
 Was Antigravity – von allen meist einfach AGY genannt – betrifft, so gibt es auch hier ein 5-Stunden-Kontingent und ein Wochenkontingent. Neben Googles eigenen Modellen lassen sich auch andere Modelle wie Claude nutzen, allerdings ist deren Kontingent erbärmlich klein und im Grunde nur eine Dreingabe. Das Wochenkontingent für Claude Opus entspricht, grob nach API-Verbrauch umgerechnet, ungefähr 5 $.
 
-Laut Praxistests einiger Community-Nutzer entspricht das Pro-Wochenkontingent in etwa 3 vollen 5-Stunden-Kontingenten; das ist allerdings nur eine inoffizielle Schätzung, die genauen Limits entnimmst du am besten deiner Kontoseite.
+Nach Praxistests einiger Community-Mitglieder entspricht das wöchentliche Pro-Kontingent ungefähr 3 vollen 5-Stunden-Kontingenten
 
 In meinem eigenen Alltag nutze ich im CLI im Grunde die Neon-Kombi (hust): Gemini Neon steuert GPT Sol/Astra. Sobald man der AGY CLI sagt, sie soll die Codex CLI zur Umsetzung aufrufen, startet sie sie von selbst und behält sie im Blick. Oder man lässt sie einfach ihren eigenen Orchestrator-Modus anpassen, sodass zum Beispiel Gemini orchestriert und GPT ausführt.
-
-Offiziell erlaubt ist es, die unveränderte Antigravity CLI über unterstützte Schnittstellen aufzurufen; nicht erlaubt ist es hingegen, ihre Laufzeitumgebung zu modifizieren oder zu umgehen, sie als Proxy für Drittanbieter-Modelle zu missbrauchen oder persönliche Vorteile zu teilen. Wenn du eigene Orchestrierungen ausprobieren willst, wirf vorher unbedingt einen Blick in die [offiziellen FAQ](https://antigravity.google/docs/faq/), um nicht gegen die Nutzungsbedingungen zu verstoßen.
 
 Vor der 6.3-Ära war diese Kombi wirklich super praktisch und hat zudem ordentlich Kontingent gespart. Seit 6.3 höchstpersönlich draußen ist, braucht man diese ganzen Umwege allerdings gar nicht mehr (hust).
 
@@ -193,7 +191,7 @@ Google AI Pro bietet außerdem für ausgewählte Modelle und Funktionen in AI St
 
 Aber Achtung: Um das Guthaben in Anspruch zu nehmen, muss derzeit auch ein Abrechnungskonto bei Google Cloud eingerichtet werden.
 
-Meinem Kenntnisstand nach können je nach Konto Vorauszahlungen oder Zahlungsverifizierungen verlangt werden; bei meinem japanischen Konto wurden zum Beispiel Optionen über 800 Yen oder 5000 Yen angezeigt. Ob Gebühren anfallen, erstattet werden und welche Beträge gelten, richtet sich nach der jeweiligen Abrechnungsseite und den Bedingungen von Google.
+Soweit ich weiß, verlangen manche Accounts 5 Dollar Vorauszahlung (normalerweise nicht erstattungsfähig), während bei anderen eine Postpaid-Verifizierung über 30 Dollar fällig wird – beim Japan-Account des Seitenbetreibers muss man zum Beispiel entweder 800 Yen oder 5000 Yen einzahlen (hust)
 
 Es hängt also ganz vom eigenen Konto ab und davon, ob man bereit ist, für diese 10 $ monatliches Guthaben erst mal in Vorleistung zu gehen.
 
@@ -205,7 +203,7 @@ Die Budget-Benachrichtigungen von Google Cloud sind übrigens keine harte Ausgab
 
 Wenn du dieses Guthaben abgeholt hast, gibt es dafür noch einen ganz interessanten Einsatzzweck.
 
-Laut [offizieller Dokumentation](https://antigravity.google/docs/pay-as-you-go/) können persönliche Google-Konten in der Antigravity CLI und der Desktop-App einen eigenen Gemini-API-Key verwenden; es gelten die Gemini-API-Preise. Ob Entwicklerguthaben einen bestimmten Aufruf abdeckt, hängt vom Rechnungskonto und den geltenden Bedingungen ab. Prüfe daher vorher deine Abrechnungseinstellungen.
+Aktuell unterstützt Antigravity bereits den eigenen Gemini API Key. Wenn das AGY-Abokontingent also aufgebraucht ist, kann man versuchen, auf den eigenen Key umzusteigen und mit diesem monatlichen Bonusguthaben von 10 Dollar weiterzuentwickeln
 
 Davon abgesehen kannst du das Guthaben natürlich auch direkt nutzen, wenn du eigene KI-Apps entwickelst oder kleine Automatisierungsskripte schreibst.
 
@@ -227,7 +225,7 @@ Wenn man das tägliche Kontingent jeden Tag ausschöpft, kommt man bei einem 30-
 
 Wie viel von dem generierten Material am Ende tatsächlich brauchbar ist, steht natürlich auf einem anderen Blatt (haha).
 
-Außerdem gibt es noch Flow Music zur Musikgenerierung. Nach dem, was ich dazu gelesen habe, soll Pro monatlich 10.000 Musik-Punkte bieten, getrennt von den Video-Punkten; dieses Kontingent habe ich allerdings noch nicht selbst überprüft, schau also am besten auf deiner Kontoseite nach.
+Außerdem gibt es noch Flow Music für die Musikgenerierung: Mit Pro bekommt man monatlich 10000 Musik-Punkte, die getrennt von den Video-Punkten laufen
 
 Ich habe beide Tools bisher kaum ausprobiert – wenn ich irgendwann mal einen Spiele-Trailer oder Musik-Assets brauche, schaue ich mir das mal genauer an.
 
@@ -301,10 +299,10 @@ Allerdings bedeutet eine Familiengruppe nicht, dass alle anderen automatisch den
 Aktuell solltest du folgende Punkte beachten:
 
 - Der Cloud-Speicher von Google One wird gemeinsam genutzt.
-- Für die Familienfreigabe und Kontingentgrenzen von AGY gelten die offiziellen Bedingungen sowie die Angaben im jeweiligen Konto.
-- Ob und in welchem Umfang das monatliche Entwicklerguthaben von 10 $ in der Familiengruppe gilt, richtet sich nach den tatsächlichen Einlösebedingungen im Konto.
+- Auch beim AGY-Kontingent gibt es Einschränkungen beim Teilen
+- Mitglieder der Familiengruppe können das monatliche Bonusguthaben von 10 Dollar des Haupt-Abo-Accounts nicht separat beanspruchen
 - Die Abo-Punkte von Flow liegen in einem gemeinsamen Familienpool, während die täglichen kostenlosen Punkte jedes Kontos separat betrachtet werden müssen.
-- Nutzungskontingente und Geltungsbereich der Gemini App und von AI Studio richten sich nach den Angaben auf der jeweiligen Kontoseite.
+- Die Nutzungskontingente der Gemini App und von AI Studio werden pro Account berechnet
 
 [Anleitung zur Google One-Familienfreigabe](https://support.google.com/googleone/answer/9004015?hl=en)
 

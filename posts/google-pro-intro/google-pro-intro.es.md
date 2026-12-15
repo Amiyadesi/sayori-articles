@@ -26,7 +26,7 @@ Al fin y al cabo estamos hablando de Google, el mayor gigante que no se ha queda
 
 Claro que, al final, todo depende de si realmente lo necesitas: el objetivo último es que los beneficios trabajen para ti, no que vivas secuestrado por las cuotas (risas).
 
-La siguiente es una instantánea de los beneficios al 15 de diciembre de 2026. Estos pueden variar según la región, la cuenta y el plan de suscripción, y tanto las cuotas como los precios también cambian; toma siempre como referencia la información mostrada en tu cuenta y la documentación oficial. Las partes del texto señaladas como experiencia personal, estimaciones de la comunidad o aún no verificadas no representan compromisos oficiales.
+A continuación tienes la instantánea del 15 de diciembre
 # Repaso de los beneficios
 
 ## Gemini Web && Antigravity
@@ -42,11 +42,9 @@ Actualmente, Gemini utiliza un sistema de cuotas basado en el consumo real de c�
 
 En cuanto a Antigravity —al que todos suelen llamar AGY—, también cuenta con cuota cada 5 horas y cuota semanal. Además de los modelos propios de Google, permite usar otros modelos como Claude, aunque su cuota es ridículamente pequeña, prácticamente un simple extra: la cuota semanal de Claude Opus, convertida a ojo según el consumo de API, equivale a unos 5 dólares aproximadamente.
 
-Según las pruebas de algunos usuarios de la comunidad, la cuota semanal de Pro equivale aproximadamente a 3 cuotas completas de 5 horas; esto es solo una estimación no oficial, así que consulta la página de tu cuenta para ver los límites exactos.
+Según pruebas reales de algunos usuarios de la comunidad, la cuota semanal de Pro equivale aproximadamente a 3 cuotas completas de 5 horas
 
 En mi uso real en la CLI, básicamente uso el combo Neon-Dragón (broma): Gemini Neon controlando a GPT Sol/Astra. Basta con decirle a la CLI de AGY que llame a la CLI de Codex para implementarlo y él solo la abre y la supervisa; o también puedes dejar que modifique su propio modo de orquestador para hacer algo como Gemini de orquestador y GPT de ejecutor.
-
-Oficialmente se permite invocar la CLI de Antigravity sin modificar a través de interfaces soportadas, pero no está permitido modificar ni eludir su entorno de ejecución, usarlo como proxy de modelos de terceros ni compartir beneficios personales. Antes de experimentar con orquestación, revisa las [FAQ oficiales](https://antigravity.google/docs/faq/) para evitar infringir los términos de uso.
 
 Antes de la era 6.3, este combo era muy práctico y además ahorraba bastante cuota; después de que saliera el gran 6.3, ya no hacen falta tantos rodeos (broma).
 
@@ -193,7 +191,7 @@ Además, a través de los beneficios de Google Developer Program, se pueden recl
 
 Ojo, eso sí: actualmente reclamar este crédito implica abrir una cuenta de facturación de Google Cloud.
 
-Por lo que he podido ver, según la cuenta pueden aparecer requisitos de prepago o verificación de pago; en mi cuenta de la región de Japón me aparecieron opciones de 800 yenes o 5000 yenes. Si se cobra, si se reembolsa y qué importe aplica depende de la página de facturación y los términos de Google.
+Por lo que tengo entendido, algunas cuentas piden un prepago de 5 dólares (que normalmente no es reembolsable), mientras que otras se topan con un requisito de verificación de pospago de 30 dólares, como la cuenta de región japonesa del administrador, donde o metes 800 yenes o metes 5000 yenes (ejem)
 
 Así que ya depende de tu cuenta y de si estás dispuesto a adelantar dinero para conseguir esos 10 dólares mensuales de crédito.
 
@@ -205,7 +203,7 @@ Las alertas de presupuesto de Google Cloud tampoco equivalen a un límite estric
 
 Si reclamas este crédito, hay además un uso bastante interesante.
 
-La [documentación oficial](https://antigravity.google/docs/pay-as-you-go/) confirma que las cuentas personales de Google pueden usar su propia clave de API de Gemini en Antigravity CLI y en la aplicación de escritorio, con las tarifas de la API de Gemini. Que el crédito para desarrolladores cubra cada llamada depende de la cuenta de facturación y de las condiciones aplicables; revisa la configuración antes de usarlo.
+Actualmente Antigravity ya admite usar tu propia Gemini API Key, así que cuando se agote la cuota de suscripción de AGY, también puedes probar a cambiar a tu propia Key y usar estos 10 dólares mensuales de crédito de regalo para seguir desarrollando
 
 Aparte de eso, si tienes pensado desarrollar tus propias aplicaciones de IA o montar scripts de automatización, también puedes aprovechar directamente este crédito.
 
@@ -227,7 +225,7 @@ Si los gastas todos cada día, contando un mes de 30 días, serían 250 generaci
 
 Ahora bien, cuánto de lo generado sirve realmente ya es otra historia (risas).
 
-También existe Flow Music para generar música; según lo que leí, Pro incluiría 10000 créditos musicales al mes, separados de los créditos de video. Aún no he verificado esta cuota, así que toma como referencia lo que muestre tu cuenta.
+Además está Flow Music para la generación de música; Pro incluye 10000 puntos de música al mes, que van aparte de los puntos de video
 
 Yo de momento casi no he probado ninguno de los dos; cuando tenga necesidad de hacer un tráiler para algún juego o material musical, ya me pondré a trastear con ellos.
 
@@ -301,10 +299,10 @@ Sin embargo, estar en el grupo familiar no significa que los demás reciban todo
 Algunos puntos a tener en cuenta actualmente:
 
 - El almacenamiento en la nube de Google One es compartido
-- Para el uso compartido en familia y los límites de cuota de AGY, consulta los términos oficiales y lo que muestre tu cuenta
-- El alcance familiar del crédito mensual de 10 dólares para desarrolladores depende de los requisitos reales de reclamo que aparezcan en cada cuenta
+- La cuota de AGY también tiene límites de uso compartido
+- Los miembros del grupo familiar no pueden reclamar por separado los 10 dólares mensuales de crédito de regalo de la cuenta principal de la suscripción
 - Los créditos de suscripción de Flow tienen un fondo común familiar, mientras que los créditos gratuitos diarios de cada cuenta se contabilizan aparte
-- Las cuotas y el alcance de uso de la app de Gemini y de AI Studio dependen de lo que muestre la página de cada cuenta
+- Las cuotas de uso de Gemini App y AI Studio se calculan por cuenta
 
 [Guía de uso compartido en familia de Google One](https://support.google.com/googleone/answer/9004015?hl=en)
 

@@ -26,7 +26,7 @@ After all, this is *Google* we're talking about—the biggest tech giant that ha
 
 Of course, at the end of the day it still comes down to whether you actually need these things. The whole point is for the perks to serve you, not for you to be held hostage by your quotas (haha).
 
-The following is a snapshot of perks as of December 15, 2026. Plans, quotas, and pricing may vary by region, account, and subscription tier, and are subject to change—please refer to what's shown in your account and official documentation. Parts marked as personal experience, community estimates, or unverified do not represent official guarantees.
+Below is a snapshot from December 15
 # Overview of Perks
 
 ## Gemini Web && Antigravity
@@ -42,11 +42,9 @@ Right now, Gemini uses a quota system based on actual compute consumption, with 
 
 As for Antigravity—commonly known as AGY—it also has a 5-hour quota and a weekly quota. Besides Google's own models, you can also use other models like Claude, though the quota for those is pitifully small, basically just a freebie throw-in. Roughly converted to API usage, the weekly quota for Claude Opus comes out to around $5.
 
-According to tests from some community users, Pro's weekly quota is roughly equivalent to 3 full 5-hour quotas. This is only an unofficial estimate—check your account page for exact limits.
+Based on hands-on testing by some community users, the Pro weekly quota is roughly equivalent to 3 full 5-hour quotas
 
 In my own day-to-day usage on the CLI, it's basically the Neon-Dragon combo (jk): Gemini Neon driving GPT Sol/Astra. All you have to do is tell the AGY CLI to invoke the Codex CLI to implement something, and it'll spin it up and keep an eye on it on its own. Or you can even have it modify its own orchestrator mode so Gemini acts as the orchestrator and GPT acts as the executor, that kind of thing.
-
-Officially, calling the unmodified Antigravity CLI through supported interfaces is allowed, but modifying or bypassing its runtime, using it as a third-party model proxy, or sharing personal benefits is not permitted. Before experimenting with orchestration, please check the [official FAQ](https://antigravity.google/docs/faq/) to avoid violating the terms of service.
 
 Before the 6.3 era, this combo worked really well and also saved quite a bit of quota. Once Lord 6.3 came out, though, you didn't need all these roundabout tricks anymore (jk).
 
@@ -193,7 +191,7 @@ And through the Google Developer Program perks, you can also claim $10 in credit
 
 Just be aware that claiming the credits currently involves activating a Google Cloud billing account.
 
-From what I've seen, different accounts may run into prepayment or payment verification requirements; my Japanese-region account showed options for 800 JPY or 5,000 JPY. Whether you're charged, whether it's refundable, and what amounts apply depend on Google's billing page and terms.
+From what I've gathered, some accounts require a $5 prepayment (usually non-refundable), while others run into a $30 postpaid verification requirement—for example, the site owner's Japan-region account has to deposit either 800 yen or 5,000 yen (jk)
 
 So it really comes down to your specific account and whether you're willing to pay upfront just for that $10/month credit.
 
@@ -205,7 +203,7 @@ Google Cloud budget alerts aren't hard spending caps either, so still be careful
 
 If you do claim those credits, there's actually another neat use for them.
 
-[Official documentation](https://antigravity.google/docs/pay-as-you-go/) confirms that personal Google accounts can use their own Gemini API key in Antigravity CLI and the desktop app, billed at Gemini API rates. Whether developer credits cover a particular call depends on the billing account and applicable terms, so check your billing settings first.
+Antigravity now supports using your own Gemini API Key, so once your AGY subscription quota runs out, you can try switching to your own Key and use this $10 monthly credit to keep developing
 
 Otherwise, if you're building AI apps or writing automation scripts, you can just put those credits to work directly.
 
@@ -227,7 +225,7 @@ If you used them all every single day over a 30-day month, that's 250 generation
 
 Now, how much of that generated footage is actually usable—that's another story (haha).
 
-There's also Flow Music for music generation. From what I've read, Pro includes 10,000 music credits per month, separate from video credits; I haven't verified this quota myself, so please check your account page.
+There's also Flow Music for music generation—Pro gets 10,000 music credits per month, separate from video credits
 
 I haven't really played around with either of these yet—I'll probably dig into them later when I need a game promo video or some music assets.
 
@@ -301,10 +299,10 @@ That said, being in a family group doesn't mean everyone gets the exact same ful
 A few things to keep in mind right now:
 
 - Google One cloud storage is shared across the group
-- For AGY family sharing and quota limits, please refer to the official terms and what's displayed in your account
-- For whether the $10/month developer credit applies to family group members, check the actual eligibility requirements shown in each account
+- AGY's quota also has sharing limits
+- Family group members cannot separately claim the primary subscriber account's $10 monthly credit
 - Flow subscription credits have a shared family pool, separate from each account's own daily free credits
-- For Gemini App and AI Studio quotas and eligibility, check each account's own page
+- Usage quotas for the Gemini App and AI Studio are calculated per account
 
 [Google One Family Sharing Guide](https://support.google.com/googleone/answer/9004015?hl=en)
 

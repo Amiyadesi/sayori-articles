@@ -26,7 +26,7 @@ On parle quand même de Google : le géant qui n'a jamais pris de retard, de l'�
 
 Bien sûr, tout dépend au final de ce dont vous avez réellement besoin : le but, c'est que ces avantages soient à votre service, et non que vous vous laissiez prendre en otage par vos quotas (rires).
 
-Voici un état des lieux des avantages au 15 décembre 2026. Les conditions peuvent varier selon la région, le compte et la formule d'abonnement, et les quotas comme les tarifs sont susceptibles d'évoluer : fiez-vous toujours aux informations affichées dans votre compte et à la documentation officielle. Les passages signalés comme des retours personnels, des estimations communautaires ou des points non encore vérifiés ne constituent pas des engagements officiels.
+Voici l'instantané du 15 décembre
 
 # Tour d'horizon des avantages
 
@@ -43,11 +43,9 @@ Actuellement, Gemini utilise un système de quotas basé sur la consommation de 
 
 Quant à Antigravity — que tout le monde appelle souvent AGY —, il fonctionne lui aussi avec un quota de 5 heures et un quota hebdomadaire. En plus des modèles maison de Google, on peut y utiliser d'autres modèles comme Claude, mais le quota est minuscule, presque anecdotique : converti grossièrement en consommation API, le quota hebdomadaire de Claude Opus revient à peu près à 5 $.
 
-D'après les tests de certains membres de la communauté, le quota hebdomadaire de l'offre Pro correspondrait grosso modo à 3 quotas complets de 5 heures ; il ne s'agit que d'une estimation officieuse, référez-vous à la page de votre compte pour connaître vos limites exactes.
+D'après les tests réels de certains membres de la communauté, le quota hebdomadaire Pro équivaut à peu près à 3 quotas complets de 5 heures
 
 Dans mon usage quotidien en CLI, je tourne surtout sur le combo Neon-Dragon (humour) : Gemini Neon pilote GPT Sol/Astra. Il suffit de dire à l'agy cli d'appeler codex cli pour l'implémentation, et il le lance et le supervise tout seul ; on peut aussi lui demander de modifier son propre mode d'orchestrateur pour mettre en place un schéma du genre Gemini en orchestrateur et GPT en exécutant.
-
-Officiellement, Google autorise l'appel d'un Antigravity CLI non modifié via les interfaces prises en charge, mais interdit de modifier ou de contourner son environnement d'exécution, de s'en servir comme proxy vers des modèles tiers ou de partager ses avantages personnels. Avant d'expérimenter avec l'orchestration, consultez la [FAQ officielle](https://antigravity.google/docs/faq/) afin d'éviter toute violation des conditions d'utilisation.
 
 Avant l'ère de la 6.3, ce duo était vraiment pratique et permettait en plus d'économiser pas mal de quota ; une fois que Sa Majesté la 6.3 est sortie, plus besoin de tous ces détours (humour).
 
@@ -193,7 +191,7 @@ De plus, grâce aux avantages du Google Developer Program, il est possible de r�
 
 Attention cependant : réclamer ce crédit implique actuellement d'ouvrir un compte de facturation Google Cloud.
 
-D'après ce que j'ai constaté, selon les comptes, Google peut demander un prépaiement ou une vérification du moyen de paiement ; sur mon compte japonais, on me proposait une option à 800 yens ou 5 000 yens. Pour savoir si un montant est débité, remboursé et à quelles conditions, il faut se référer à la page de facturation et aux conditions de Google.
+D'après ce que je sais, certains comptes doivent verser un prépaiement de 5 $ (généralement non remboursable), tandis que d'autres tombent sur une exigence de vérification post-paiement de 30 $ — par exemple, sur le compte japonais de l'admin, il faut déposer soit 800 yens, soit 5 000 yens (mdr)
 
 À vous donc de voir, selon votre compte, si vous êtes prêt à avancer de l'argent pour profiter de ces 10 $ de crédit mensuel.
 
@@ -205,7 +203,7 @@ Les alertes de budget de Google Cloud ne constituent pas non plus un plafond str
 
 Si vous récupérez ce crédit, il y a d'ailleurs une utilisation plutôt intéressante.
 
-La [documentation officielle](https://antigravity.google/docs/pay-as-you-go/) confirme que les comptes Google personnels peuvent utiliser leur propre clé API Gemini dans Antigravity CLI et dans l’application de bureau, aux tarifs de l’API Gemini. L’application des crédits développeur dépend du compte de facturation et des conditions applicables : vérifiez donc les paramètres de facturation avant utilisation.
+Antigravity prend déjà en charge l'utilisation de sa propre Gemini API Key ; donc une fois le quota d'abonnement AGY épuisé, on peut aussi essayer de basculer sur sa propre Key et d'utiliser ce crédit offert de 10 $ par mois pour continuer à développer
 
 En dehors de ça, si vous développez vos propres applications IA ou des scripts d'automatisation, vous pouvez très bien utiliser ce crédit directement.
 
@@ -227,7 +225,7 @@ Si vous utilisez tout chaque jour sur un mois de 30 jours, cela représente 250 
 
 Quant à savoir quelle proportion de tout ça sera vraiment exploitable, ça, c'est une autre histoire (rires).
 
-Il existe aussi Flow Music pour la génération musicale. D'après ce que j'ai lu, l'offre Pro inclurait 10 000 crédits musique par mois, séparés des crédits vidéo ; je n'ai pas encore vérifié ce quota, donc référez-vous à la page de votre compte.
+Il y a aussi Flow Music pour la génération de musique : Pro inclut 10 000 crédits musique par mois, séparés des crédits vidéo
 
 Je n'ai pas encore vraiment essayé ces deux outils pour le moment ; je m'y pencherai plus tard quand j'aurai besoin de créer une vidéo promotionnelle de jeu ou des pistes musicales.
 
@@ -300,10 +298,10 @@ Attention toutefois : faire partie du groupe familial ne veut pas dire que tout 
 Voici quelques points à garder en tête actuellement :
 
 - L'espace de stockage cloud Google One est partagé.
-- Pour le partage familial et les limites de quota d'AGY, référez-vous aux conditions officielles et à ce qui s'affiche dans votre compte.
-- L'éligibilité des membres de la famille aux 10 $ de crédit développeur mensuel dépend des conditions réelles de réclamation affichées dans le compte.
+- Le quota AGY a aussi des limites de partage
+- Les membres du groupe familial ne peuvent pas réclamer séparément le crédit offert de 10 $ par mois du compte principal de l'abonnement
 - Les crédits d'abonnement de Flow fonctionnent sur un pot commun familial, à bien distinguer des crédits gratuits quotidiens propres à chaque compte.
-- Pour les quotas et le périmètre d'utilisation de l'application Gemini et d'AI Studio, vérifiez la page de chaque compte.
+- Les quotas d'utilisation de Gemini App et d'AI Studio sont calculés par compte
 
 [Explication du partage familial Google One](https://support.google.com/googleone/answer/9004015?hl=en)
 

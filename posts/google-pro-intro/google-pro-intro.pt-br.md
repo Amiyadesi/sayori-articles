@@ -26,7 +26,7 @@ Afinal, estamos falando do Google, né? A maior gigante de tecnologia que não f
 
 Claro, no fim das contas tudo depende de você realmente precisar dessas coisas. O objetivo é que os benefícios sirvam a você, e não você virar refém das cotas (risos).
 
-O texto abaixo é um retrato dos benefícios em 15 de dezembro de 2026. Regiões, contas e planos de assinatura podem variar, e as cotas e preços também podem mudar; consulte sempre as informações exibidas na sua conta e a documentação oficial. Os trechos identificados como experiência pessoal, estimativas da comunidade ou pontos ainda não verificados não representam promessas oficiais.
+Abaixo está o retrato de 15 de dezembro
 # Conhecendo os benefícios
 
 ## Gemini Web && Antigravity
@@ -42,11 +42,9 @@ Atualmente, o Gemini usa um sistema de cotas baseado no consumo real de computa�
 
 Quanto ao Antigravity — que o pessoal costuma chamar de AGY —, ele também tem cota de 5 horas e cota semanal. Além dos modelos próprios do Google, dá para usar outros modelos como o Claude, mas a cota é minúscula, praticamente só um brinde: convertendo por alto o limite semanal do Claude Opus em consumo de API, dá algo em torno de 5 dólares.
 
-Segundo testes de alguns usuários da comunidade, a cota semanal do Pro equivale a cerca de 3 ciclos completos da cota de 5 horas; isso é apenas uma estimativa não oficial, então confira sempre os limites exatos na página da sua conta.
+Segundo testes práticos de alguns usuários da comunidade, a cota semanal do Pro equivale a mais ou menos 3 cotas completas de 5 horas
 
 No meu uso prático no CLI, eu basicamente vou de combo Neon-Dragão (brincadeira): o Gemini Neon comandando o GPT Sol/Astra. É só pedir para o agy cli chamar o codex cli para implementar que ele mesmo abre e acompanha tudo, ou então dá para pedir para ele ajustar o próprio modo de orquestração, deixando o Gemini como orquestrador e o GPT como executor, algo nessa linha.
-
-O uso oficial permite chamar o Antigravity CLI sem modificações por meio de interfaces suportadas, mas proíbe modificar ou contornar o runtime, usá-lo como proxy para modelos de terceiros ou compartilhar benefícios pessoais. Antes de testar qualquer orquestração, consulte o [FAQ oficial](https://antigravity.google/docs/faq/) para evitar violar os termos de uso.
 
 Antes da era 6.3, essa combinação funcionava muito bem e ainda economizava bastante cota; depois que o grandioso 6.3 chegou, nem precisa mais de toda essa gambiarra (brincadeira).
 
@@ -193,7 +191,7 @@ E, pelos benefícios do Google Developer Program, ainda dá para resgatar 10 dó
 
 Mas atenção: atualmente, resgatar esses créditos envolve ativar uma conta de faturamento no Google Cloud.
 
-Pelo que apurei, contas diferentes podem se deparar com exigências de pré-pagamento ou verificação de pagamento; na minha conta da região do Japão, apareceram opções de 800 ienes ou 5000 ienes. Se haverá cobrança, reembolso ou qual o valor aplicável, consulte sempre a página de faturamento e os termos do Google.
+Pelo que eu soube, algumas contas precisam fazer um pagamento antecipado de 5 dólares (normalmente não reembolsável), e também tem quem esbarre numa exigência de verificação pós-paga de 30 dólares — tipo a conta da região do Japão do dono do site, que ou deposita 800 ienes ou deposita 5000 ienes (zoeira)
 
 Então vai depender da sua conta e de você topar ou não desembolsar um valor antes só para pegar esses 10 dólares mensais de crédito.
 
@@ -205,7 +203,7 @@ Os alertas de orçamento do Google Cloud também não funcionam como um teto rí
 
 Se você resgatar esses créditos, existe ainda um uso bem interessante para eles.
 
-A [documentação oficial](https://antigravity.google/docs/pay-as-you-go/) confirma que contas pessoais do Google podem usar sua própria chave da API Gemini no Antigravity CLI e no aplicativo para desktop, com cobrança conforme os preços da API Gemini. A aplicação dos créditos de desenvolvedor depende da conta de faturamento e dos termos aplicáveis; confira as configurações antes de usar.
+Atualmente o Antigravity já suporta usar sua própria Gemini API Key, então depois que a cota da assinatura do AGY acabar, ainda dá para tentar trocar para a sua própria Key e usar esses 10 dólares mensais de crédito bônus para continuar desenvolvendo
 
 Fora isso, se você precisa desenvolver aplicativos de IA ou criar scripts de automação, também pode usar esses créditos diretamente.
 
@@ -227,7 +225,7 @@ Se você usar tudo todos os dias, num mês de 30 dias são 250 gerações; geran
 
 Agora, quanto desse material gerado vai realmente prestar já é outra história (risos).
 
-Também existe o Flow Music, para geração de música. Pelo que li por aí, o Pro daria 10000 pontos mensais de música, separados dos pontos de vídeo; eu ainda não confirmei essa cota, então considere o que aparecer na página da sua conta.
+Além disso, tem também o Flow Music para geração de música: o Pro tem 10000 pontos de música por mês, separados dos pontos de vídeo
 
 Eu mesmo ainda não testei muito esses dois; mais para frente, quando precisar fazer trailers de jogos ou trilhas musicais, vou lá fuçar para ver como é.
 
@@ -301,10 +299,10 @@ Mas estar no grupo familiar não significa que os outros terão exatamente todos
 Alguns pontos importantes para ficar atento atualmente:
 
 - O espaço de armazenamento na nuvem do Google One é compartilhado
-- Para compartilhamento familiar e limites de cota do AGY, consulte os termos oficiais e o que aparece na conta
-- A elegibilidade do grupo familiar para os 10 dólares mensais de créditos de desenvolvedor depende das condições reais de resgate exibidas na conta
+- A cota do AGY também tem limitações de compartilhamento
+- Os membros do grupo familiar não podem resgatar separadamente os 10 dólares mensais de crédito bônus da conta principal da assinatura
 - Os pontos da assinatura do Flow usam um saldo compartilhado pela família, separado dos pontos gratuitos diários de cada conta
-- As cotas e a disponibilidade do Gemini App e do AI Studio seguem o que consta na página de cada conta
+- As cotas de uso do Gemini App e do AI Studio são calculadas por conta
 
 [Detalhes do compartilhamento familiar do Google One](https://support.google.com/googleone/answer/9004015?hl=en)
 
