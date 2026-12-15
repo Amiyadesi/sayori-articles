@@ -162,3 +162,9 @@ If you want to buy ECS, Light Application Server, Baolian API, or Wuying, add th
 My actual pitfalls and several optional directions are written in [[aliyun-student-300-voucher-guide|What You Can Buy with Aliyun Student's 300 RMB Voucher]].
 
 If your website is just for course projects, documentation, or portfolios, start with [GitHub Pages](https://pages.github.com/) or [Cloudflare Pages](https://pages.cloudflare.com/). Only touch servers when those aren't enough.
+
+## OSCA Alliance Cloud: storage for universities and research institutions
+
+Alongside student packs, take a look at [OSCA Alliance Cloud](https://user-ocloud.ihep.ac.cn/). This public-interest cloud storage project from the Open Science Computing Alliance is operated and maintained by the computing centre of the Chinese Academy of Sciences' Institute of High Energy Physics. It offers cross-site data storage and access for universities and research institutions. It is S3-compatible, so you can manage files on the web or connect with S3 tools for coursework and research data.
+
+Register through the [user portal](https://user-ocloud.ihep.ac.cn/) and submit your account for review. If your institution supports CARSI, you can also sign in through it. Once approved, you can view and use the resources allocated to your account. The [official quick-start guide](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fquick-start%2Fquick-start.html) covers registration, sign-in and usage; check your account and the platform for available capacity and terms.

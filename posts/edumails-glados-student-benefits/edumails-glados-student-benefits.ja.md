@@ -155,3 +155,9 @@ ECS、軽量アプリケーションサーバー、百煉 API、無影などを�
 自分が実際にハマったポイントと現実的な選択肢は [[aliyun-student-300-voucher-guide|Alibaba Cloud 学生向け 300 元クーポンの使い道]] に書いてある。
 
 Web サイトで授業課題やドキュメント、ポートフォリオを置くだけなら、まず [GitHub Pages](https://pages.github.com/) か [Cloudflare Pages](https://pages.cloudflare.com/) を使い、それで足りなくなってからサーバーに手を出すのがいい。
+
+## OSCA Alliance Cloud：大学・研究機関向けクラウドストレージ
+
+学生向けパックのほかに、[OSCA Alliance Cloud](https://user-ocloud.ihep.ac.cn/)もあります。Open Science Computing Alliance による公益性のあるクラウドストレージ事業で、中国科学院高エネルギー物理研究所の計算センターが運用・保守し、大学や研究機関に拠点をまたぐデータの保存・アクセスを提供しています。S3 互換なので、Web 画面でファイルを管理でき、S3 対応ツールからも接続できます。授業のプロジェクトや研究データの保存に使えるサービスです。
+
+[ユーザーポータル](https://user-ocloud.ihep.ac.cn/)で登録し、審査を申請します。所属機関が CARSI に対応していれば、CARSI でのログインも可能です。承認後にアカウントへ割り当てられた資源を確認・利用できます。登録やログイン、使い方は[公式クイックスタート](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fquick-start%2Fquick-start.html)を参照し、利用可能な容量と条件はアカウントとプラットフォームの案内で確認してください。

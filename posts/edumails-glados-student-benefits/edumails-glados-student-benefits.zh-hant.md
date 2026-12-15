@@ -156,4 +156,8 @@ GLaDOS Education提供：
 
 網頁只是放課程項目、文檔或作品集的話，先用 [GitHub Pages](https://pages.github.com/) 或 [Cloudflare Pages](https://pages.cloudflare.com/)，夠用再碰服務器
 
+## OSCA 聯盟雲：面向高校與研究機構的雲端儲存
 
+除了學生包，也可以看看 [OSCA 聯盟雲](https://user-ocloud.ihep.ac.cn/)。這是開放科學計算聯盟的公益性雲端儲存專案，由中國科學院高能物理研究所計算中心營運維護，為高校與研究機構提供跨站點資料儲存與存取。它相容 S3，既能在網頁管理檔案，也能透過 S3 工具連接，適合課程專案和研究資料的儲存需求。
+
+在[使用者入口](https://user-ocloud.ihep.ac.cn/)註冊並提交審核；如果學校支援 CARSI 統一認證，也可以透過 CARSI 登入。審核通過後，就能查看並使用帳號獲配的資源。註冊、登入和使用示範可參考[官方快速入門](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fquick-start%2Fquick-start.html)，可用容量和具體使用條件以帳號及平台公布的資訊為準。

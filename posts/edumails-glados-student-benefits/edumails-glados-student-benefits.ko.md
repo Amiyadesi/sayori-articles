@@ -155,3 +155,9 @@ ECS, 경량 애플리케이션 서버(轻量服务器), 바이롄(百炼) API, �
 내가 직접 겪은 시행착오와 선택 가능한 몇 가지 방향은 [[aliyun-student-300-voucher-guide|알리바바 클라우드 학생 300위안 바우처로 뭘 살 수 있을까]]에 적어 두었다
 
 웹페이지에 수업 프로젝트나 문서, 포트폴리오만 올려둘 생각이라면 먼저 [GitHub Pages](https://pages.github.com/)나 [Cloudflare Pages](https://pages.cloudflare.com/)부터 써 보고, 그걸로 부족할 때 서버를 건드려도 늦지 않다
+
+## OSCA Alliance Cloud: 대학과 연구기관을 위한 클라우드 저장소
+
+학생 혜택과 함께 [OSCA Alliance Cloud](https://user-ocloud.ihep.ac.cn/)도 살펴볼 만합니다. Open Science Computing Alliance의 공익 목적 클라우드 저장소 프로젝트로, 중국과학원 고에너지물리연구소 컴퓨팅센터가 운영·관리하며 대학과 연구기관에 여러 사이트를 통한 데이터 저장과 접근을 제공합니다. S3와 호환되어 웹에서 파일을 관리하거나 S3 도구로 연결할 수 있어 수업 프로젝트와 연구 데이터 저장에 활용할 수 있습니다.
+
+[사용자 포털](https://user-ocloud.ihep.ac.cn/)에서 가입하고 심사를 신청하세요. 소속 기관이 CARSI를 지원한다면 CARSI로 로그인할 수도 있습니다. 승인 후 계정에 할당된 자원을 확인하고 사용할 수 있습니다. 가입과 로그인, 사용 방법은 [공식 빠른 시작 안내](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fquick-start%2Fquick-start.html)를 참고하고, 사용 가능한 용량과 조건은 계정과 플랫폼 안내에서 확인하세요.

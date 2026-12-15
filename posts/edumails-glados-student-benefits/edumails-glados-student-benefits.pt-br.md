@@ -155,3 +155,9 @@ Se quiser pegar ECS, servidor leve (Lightweight Application Server), API do Bail
 Os perrengues que passei e algumas opções de compra estão em [[aliyun-student-300-voucher-guide|O que dá para comprar com o voucher estudantil de 300 yuans da Alibaba Cloud]]
 
 Se o site for apenas para hospedar um trabalho da faculdade, documentação ou portfólio, use primeiro o [GitHub Pages](https://pages.github.com/) ou o [Cloudflare Pages](https://pages.cloudflare.com/) — só mexa com servidor quando isso não for mais suficiente
+
+## OSCA Alliance Cloud: armazenamento para universidades e pesquisa
+
+Além dos pacotes para estudantes, vale conhecer o [OSCA Alliance Cloud](https://user-ocloud.ihep.ac.cn/). Esse projeto de armazenamento em nuvem de interesse público da Open Science Computing Alliance é operado e mantido pelo centro de computação do Instituto de Física de Altas Energias da Academia Chinesa de Ciências. Ele oferece armazenamento e acesso a dados entre diferentes locais para universidades e instituições de pesquisa. É compatível com S3: dá para gerenciar arquivos pela web ou conectar ferramentas S3, inclusive para projetos de disciplinas e dados de pesquisa.
+
+Cadastre-se no [portal de usuários](https://user-ocloud.ihep.ac.cn/) e envie a conta para análise. Se sua instituição oferecer suporte ao CARSI, você também pode entrar por ele. Após a aprovação, é possível consultar e usar os recursos atribuídos à conta. O [guia oficial de início rápido](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fquick-start%2Fquick-start.html) mostra como se cadastrar, entrar e usar o serviço; confira a capacidade disponível e as condições na sua conta e na plataforma.
