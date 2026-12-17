@@ -52,19 +52,26 @@
 			},
 			{
 				"num": "04",
+				"title": "Games",
+				"desc": "— Steam games, browser games, and game jam entries",
+				"href": "https://game.sayori.org/",
+				"external": true
+			},
+			{
+				"num": "05",
 				"title": "Software & Services",
 				"desc": "— GeoScore, tools, and development plans",
 				"action": "services"
 			},
 			{
-				"num": "05",
+				"num": "06",
 				"title": "Resource Links",
 				"desc": "— categorized tools, references, and communities",
 				"href": "https://nav.sayori.org/",
 				"external": true
 			},
 			{
-				"num": "06",
+				"num": "07",
 				"title": "XY-Amiya Studio",
 				"desc": "— studio works and collaboration",
 				"href": "https://studio.sayori.org/",
@@ -244,16 +251,10 @@
 		"ariaLabel": "Software & Services",
 		"backLabel": "← Back",
 		"backAriaLabel": "Back to main page",
-		"kicker": "04 / Software & Services",
+		"kicker": "05 / Software & Services",
 		"title": "Software & Services",
 		"intro": "Software, projects, and public entries developed or maintained by Amiya_desi. GeoScore is the main SaaS project and is currently free, with no paid subscription or on-site checkout. Games and other software are shown at their actual development stage",
 		"items": [
-			{
-				"index": "TAP",
-				"title": "Subaru Tap",
-				"desc": "Tap the screen to play Subaru's original cries with death-return effects in rhythm",
-				"href": "/tools/subarutap/"
-			},
 			{
 				"index": "SERVICES",
 				"title": "Public Services",
@@ -286,5 +287,57 @@
 			}
 		],
 		"footnote": "Other entries stay private until they are actually worth showing"
+	},
+	"amiya": {
+		"clip": "Window hairpin",
+		"tape": "Mint tape",
+		"star": "Pencil star",
+		"close": "Close",
+		"watch": "The hands move. Outside, the light changes shifts.",
+		"pen": "She pockets the full stop.",
+		"drop": "Good thing she had both hands free.",
+		"window": "It’s today on the other side, too.",
+		"stars": "Three lights. A constellation of our own.",
+		"revisions": [
+			[
+				"Cheer up",
+				"Take it easy"
+			],
+			[
+				"water",
+				"cocoa"
+			],
+			[
+				"here",
+				"back"
+			],
+			[
+				"safe",
+				"secret"
+			],
+			[
+				"sometimes",
+				"right now"
+			],
+			[
+				"Someone",
+				"A star"
+			],
+			[
+				"walk",
+				"cloud hunt"
+			],
+			[
+				"breakfast",
+				"the pancakes"
+			]
+		],
+		"times": {
+			"morning": "Morning",
+			"day": "Daytime",
+			"dusk": "Dusk",
+			"night": "Night",
+			"late": "Late night"
+		}
 	}
 }

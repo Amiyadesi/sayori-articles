@@ -344,5 +344,43 @@
 			}
 		}
 	},
-	"greeting": "sayori.exe a démarré. Tape /help pour voir les commandes."
+	"greeting": "sayori.exe a démarré. Tape /help pour voir les commandes.",
+	"amiya": {
+		"chr": "Ce fichier n’est pas verrouillé. Il est toujours en cours de révision.",
+		"profile": [
+			"Nom : Amiya",
+			"Titre : Éditrice du monde V3.4",
+			"Signes distinctifs : mèche en forme de curseur, barrette fenêtre, montre, stylo dans la poche de poitrine",
+			"Site : Amiya_desi · développeur de jeux indépendants, étudiant, créateur",
+			"Aime : le temps, l’espace, les fenêtres multiples, le méta"
+		],
+		"edits": [
+			"Il y avait une fenêtre ici.",
+			"Écrivons jusqu’à la première étoile.",
+			"Il y a de la place pour deux sur cette ligne."
+		],
+		"reaction": "Sayori : Hein ? C’est ce que j’ai dit ?",
+		"undo": "Retour à l’étape précédente.",
+		"empty": "Première page. Rien à rembobiner.",
+		"times": {
+			"morning": "Matin",
+			"day": "Journée",
+			"dusk": "Crépuscule",
+			"night": "Nuit",
+			"late": "Pleine nuit"
+		},
+		"mirror": "Miroir en lecture seule",
+		"sudo": "Amiya_desi figure sur la liste editors. Pas toi. …Mais je peux te prêter un stylo.",
+		"delete": "L’Éditrice du monde ne peut pas se supprimer. Au mieux… refaire un brouillon.",
+		"meet": [
+			"Sayori : Amiya, tu as encore la clé de la page que tu m’as prêtée ?",
+			"Amiya : Oui. J’ai verrouillé ton fichier, pas la porte."
+		],
+		"version": [
+			"Amiya V3.4 · Éditrice du monde",
+			"La barrette ouvre une deuxième fenêtre.",
+			"Correction : hier t’oubliait quand tu réglais la montre."
+		],
+		"photo": "Badge d’Amiya"
+	}
 }

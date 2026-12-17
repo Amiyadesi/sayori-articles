@@ -52,19 +52,26 @@
 			},
 			{
 				"num": "04",
+				"title": "Juegos",
+				"desc": "— juegos de Steam, de navegador y de game jams",
+				"href": "https://game.sayori.org/",
+				"external": true
+			},
+			{
+				"num": "05",
 				"title": "Software y servicios",
 				"desc": "— GeoScore, herramientas y planes de desarrollo",
 				"action": "services"
 			},
 			{
-				"num": "05",
+				"num": "06",
 				"title": "Recursos",
 				"desc": "— herramientas, referencias y comunidades por tema",
 				"href": "https://nav.sayori.org/",
 				"external": true
 			},
 			{
-				"num": "06",
+				"num": "07",
 				"title": "XY-Amiya Studio",
 				"desc": "— obras del estudio y colaboraciones",
 				"href": "https://studio.sayori.org/",
@@ -244,16 +251,10 @@
 		"ariaLabel": "Software y servicios",
 		"backLabel": "← Volver",
 		"backAriaLabel": "Volver al inicio",
-		"kicker": "04 / Software y servicios",
+		"kicker": "05 / Software y servicios",
 		"title": "Software y servicios",
 		"intro": "Software y proyectos que desarrollo o mantengo. GeoScore, mi principal SaaS, es gratuito por ahora, sin suscripciones de pago ni cobros en el sitio. Los demás programas y juegos se muestran en su estado real.",
 		"items": [
-			{
-				"index": "TAP",
-				"title": "Subaru Tap",
-				"desc": "Toca la pantalla al ritmo para oír los gritos originales de Subaru y activar los efectos de regreso tras la muerte.",
-				"href": "/tools/subarutap/"
-			},
 			{
 				"index": "SERVICES",
 				"title": "Servicios públicos",
@@ -286,5 +287,57 @@
 			}
 		],
 		"footnote": "Los demás enlaces seguirán siendo privados hasta que merezca la pena mostrarlos."
+	},
+	"amiya": {
+		"clip": "Horquilla de ventana",
+		"tape": "Cinta de color menta",
+		"star": "Estrella a lápiz",
+		"close": "Cerrar",
+		"watch": "Un clic y la luz cambia de turno.",
+		"pen": "Se guarda el punto final en el bolsillo.",
+		"drop": "Menos mal que tenía las dos manos libres.",
+		"window": "Al otro lado también es hoy.",
+		"stars": "Tres luces. Ya tenemos una constelación.",
+		"revisions": [
+			[
+				"Ánimo",
+				"Calma"
+			],
+			[
+				"agua",
+				"chocolate"
+			],
+			[
+				"aquí",
+				"de vuelta"
+			],
+			[
+				"a salvo",
+				"en casa"
+			],
+			[
+				"parar",
+				"soñar"
+			],
+			[
+				"Alguien",
+				"Una estrella"
+			],
+			[
+				"pasear",
+				"buscar nubes"
+			],
+			[
+				"el desayuno",
+				"las tostadas"
+			]
+		],
+		"times": {
+			"morning": "Mañana",
+			"day": "Día",
+			"dusk": "Atardecer",
+			"night": "Noche",
+			"late": "Madrugada"
+		}
 	}
 }

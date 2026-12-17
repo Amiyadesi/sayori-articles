@@ -52,19 +52,26 @@
 			},
 			{
 				"num": "04",
+				"title": "게임",
+				"desc": "— Steam 게임, 웹 게임과 게임 잼 출품작",
+				"href": "https://game.sayori.org/",
+				"external": true
+			},
+			{
+				"num": "05",
 				"title": "소프트웨어와 서비스",
 				"desc": "— GeoScore, 도구, 개발 계획",
 				"action": "services"
 			},
 			{
-				"num": "05",
+				"num": "06",
 				"title": "자료 모음",
 				"desc": "— 주제별 도구, 자료, 커뮤니티",
 				"href": "https://nav.sayori.org/",
 				"external": true
 			},
 			{
-				"num": "06",
+				"num": "07",
 				"title": "XY-Amiya Studio",
 				"desc": "— 스튜디오 작품과 협업",
 				"href": "https://studio.sayori.org/",
@@ -244,16 +251,10 @@
 		"ariaLabel": "소프트웨어와 서비스",
 		"backLabel": "← 뒤로",
 		"backAriaLabel": "첫 화면으로",
-		"kicker": "04 / 소프트웨어와 서비스",
+		"kicker": "05 / 소프트웨어와 서비스",
 		"title": "소프트웨어와 서비스",
 		"intro": "Amiya_desi가 개발하거나 관리하는 소프트웨어와 프로젝트입니다. 주력 SaaS인 GeoScore는 현재 무료이며 유료 구독이나 사이트 내 결제가 없습니다. 게임과 다른 소프트웨어는 실제 개발 단계대로 소개합니다.",
 		"items": [
-			{
-				"index": "TAP",
-				"title": "Subaru Tap",
-				"desc": "화면을 리듬에 맞춰 두드리면 스바루의 원래 비명과 사망귀환 효과가 나옵니다.",
-				"href": "/tools/subarutap/"
-			},
 			{
 				"index": "SERVICES",
 				"title": "공개 서비스",
@@ -286,5 +287,57 @@
 			}
 		],
 		"footnote": "다른 항목은 보여 줄 만해질 때까지 비공개로 둡니다."
+	},
+	"amiya": {
+		"clip": "창문 머리핀",
+		"tape": "민트색 테이프",
+		"star": "연필로 그린 별",
+		"close": "닫기",
+		"watch": "바늘이 한 칸 움직이자 창밖의 빛이 교대했다.",
+		"pen": "마침표는 가슴 주머니에 쏙.",
+		"drop": "두 손이 비어 있어서 다행이야.",
+		"window": "저쪽 종이도 오늘이네.",
+		"stars": "셋 다 켜졌다. 여기에도 별자리가 있었네.",
+		"revisions": [
+			[
+				"힘내",
+				"푹 쉬어"
+			],
+			[
+				"물",
+				"코코아"
+			],
+			[
+				"왔구나",
+				"돌아왔구나"
+			],
+			[
+				"안심해도",
+				"낙서해도"
+			],
+			[
+				"가끔은",
+				"지금은"
+			],
+			[
+				"누군가",
+				"별 하나가"
+			],
+			[
+				"산책하러",
+				"구름 보러"
+			],
+			[
+				"아침밥",
+				"달걀프라이"
+			]
+		],
+		"times": {
+			"morning": "아침",
+			"day": "낮",
+			"dusk": "해질녘",
+			"night": "밤",
+			"late": "새벽"
+		}
 	}
 }

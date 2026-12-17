@@ -344,5 +344,43 @@
 			}
 		}
 	},
-	"greeting": "sayori.exe iniciado. Escribe /help para ver los comandos."
+	"greeting": "sayori.exe iniciado. Escribe /help para ver los comandos.",
+	"amiya": {
+		"chr": "Este archivo no está bloqueado. Siempre está en edición.",
+		"profile": [
+			"Nombre: Amiya",
+			"Título: Editora del mundo V3.4",
+			"Rasgos: mechón en forma de cursor, horquilla de ventana, reloj, bolígrafo en el bolsillo del pecho",
+			"Responsable del sitio: Amiya_desi · desarrollador de videojuegos indie, estudiante y creador",
+			"Le gustan el tiempo, el espacio, las ventanas múltiples y lo meta"
+		],
+		"edits": [
+			"Aquí había una ventana.",
+			"Escribamos hasta que salgan las estrellas.",
+			"En esta línea cabemos dos."
+		],
+		"reaction": "Sayori: ¿Eh? ¿Eso dije?",
+		"undo": "Has vuelto al paso anterior.",
+		"empty": "Primera página. Aún no hay nada que rebobinar.",
+		"times": {
+			"morning": "Mañana",
+			"day": "Día",
+			"dusk": "Atardecer",
+			"night": "Noche",
+			"late": "Madrugada"
+		},
+		"mirror": "Espejo de solo lectura",
+		"sudo": "Amiya_desi está en la lista editors. Tú no. …Pero te puedo prestar un bolígrafo.",
+		"delete": "La Editora del mundo no puede borrarse a sí misma. Como mucho… hacer otro borrador.",
+		"meet": [
+			"Sayori: Amiya, ¿aún tienes la llave de la hoja que me prestaste para vivir?",
+			"Amiya: Sí. Solo cerré tu archivo con llave, no la puerta."
+		],
+		"version": [
+			"Amiya V3.4 · Editora del mundo",
+			"La horquilla ahora abre una segunda ventana.",
+			"Corrección: al ajustar el reloj, el día de ayer se olvidaba de ti."
+		],
+		"photo": "Credencial de Amiya"
+	}
 }
