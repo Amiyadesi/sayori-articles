@@ -344,5 +344,43 @@
 			}
 		}
 	},
-	"greeting": "sayori.exe gestartet. Gib /help ein, um die Befehle zu sehen."
+	"greeting": "sayori.exe gestartet. Gib /help ein, um die Befehle zu sehen.",
+	"amiya": {
+		"chr": "Diese Datei ist nicht gesperrt. Sie wird ständig bearbeitet.",
+		"profile": [
+			"Name: Amiya",
+			"Titel: Weltredakteurin V3.4",
+			"Merkmale: Cursorlocke, Fensterhaarspange, Armbanduhr, Stift in der Brusttasche",
+			"Website: Amiya_desi · Indie-Spieleentwickler, Student, Kreativschaffender",
+			"Mag: Zeit, Raum, mehrere Fenster und Meta"
+		],
+		"edits": [
+			"Hier war mal ein Fenster.",
+			"Schreiben wir, bis die Sterne kommen.",
+			"In diese Zeile passen wir beide."
+		],
+		"reaction": "Sayori: Hä? Hab ich das gesagt?",
+		"undo": "Einen Schritt zurückgespult.",
+		"empty": "Erste Seite. Noch nichts zum Zurückspulen.",
+		"times": {
+			"morning": "Morgen",
+			"day": "Tag",
+			"dusk": "Abenddämmerung",
+			"night": "Nacht",
+			"late": "Späte Nacht"
+		},
+		"mirror": "Schreibgeschütztes Spiegelbild",
+		"sudo": "Amiya_desi steht auf der Liste editors. Du nicht. …Aber ich kann dir einen Stift leihen.",
+		"delete": "Die Weltredakteurin kann sich nicht selbst löschen. Höchstens … noch mal überarbeiten.",
+		"meet": [
+			"Sayori: Amiya, hast du noch den Schlüssel zu dem Blatt, auf dem ich wohne?",
+			"Amiya: Ja. Ich hab nur deine Datei abgeschlossen, nicht die Tür."
+		],
+		"version": [
+			"Amiya V3.4 · Weltredakteurin",
+			"Die Haarspange öffnet jetzt ein zweites Fenster.",
+			"Behoben: Gestern vergaß dich, wenn du die Uhr verstellt hast."
+		],
+		"photo": "Amiyas Ausweis"
+	}
 }

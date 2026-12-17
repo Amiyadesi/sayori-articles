@@ -52,19 +52,26 @@
 			},
 			{
 				"num": "04",
+				"title": "Jogos",
+				"desc": "— jogos para Steam, navegador e game jams",
+				"href": "https://game.sayori.org/",
+				"external": true
+			},
+			{
+				"num": "05",
 				"title": "Software e serviços",
 				"desc": "— GeoScore, ferramentas e planos de desenvolvimento",
 				"action": "services"
 			},
 			{
-				"num": "05",
+				"num": "06",
 				"title": "Recursos",
 				"desc": "— ferramentas, referências e comunidades por tema",
 				"href": "https://nav.sayori.org/",
 				"external": true
 			},
 			{
-				"num": "06",
+				"num": "07",
 				"title": "XY-Amiya Studio",
 				"desc": "— trabalhos do estúdio e colaborações",
 				"href": "https://studio.sayori.org/",
@@ -244,16 +251,10 @@
 		"ariaLabel": "Software e serviços",
 		"backLabel": "← Voltar",
 		"backAriaLabel": "Voltar ao início",
-		"kicker": "04 / Software e serviços",
+		"kicker": "05 / Software e serviços",
 		"title": "Software e serviços",
 		"intro": "Software e projetos que desenvolvo ou mantenho. Meu principal SaaS, GeoScore, é gratuito no momento, sem assinatura paga nem cobrança pelo site. Os demais programas e jogos aparecem no estágio real de desenvolvimento.",
 		"items": [
-			{
-				"index": "TAP",
-				"title": "Subaru Tap",
-				"desc": "Toque na tela no ritmo para ouvir os gritos originais de Subaru e ativar os efeitos de retorno após a morte.",
-				"href": "/tools/subarutap/"
-			},
 			{
 				"index": "SERVICES",
 				"title": "Serviços públicos",
@@ -286,5 +287,57 @@
 			}
 		],
 		"footnote": "Os outros links ficam privados até valer a pena mostrá-los."
+	},
+	"amiya": {
+		"clip": "Presilha de janela",
+		"tape": "Fita verde-menta",
+		"star": "Estrela a lápis",
+		"close": "Fechar",
+		"watch": "Um tique e a luz lá fora troca de turno.",
+		"pen": "Ela guarda o ponto final no bolso.",
+		"drop": "Que bom que as duas mãos estavam livres.",
+		"window": "Do outro lado também é hoje.",
+		"stars": "Três luzes. Temos uma constelação.",
+		"revisions": [
+			[
+				"Força",
+				"Calma"
+			],
+			[
+				"água",
+				"chocolate quente"
+			],
+			[
+				"veio",
+				"voltou"
+			],
+			[
+				"em segurança",
+				"em casa"
+			],
+			[
+				"às vezes",
+				"agora"
+			],
+			[
+				"Alguém",
+				"Uma estrela"
+			],
+			[
+				"passear",
+				"ver as nuvens"
+			],
+			[
+				"o café da manhã",
+				"as panquecas"
+			]
+		],
+		"times": {
+			"morning": "Manhã",
+			"day": "Dia",
+			"dusk": "Entardecer",
+			"night": "Noite",
+			"late": "Madrugada"
+		}
 	}
 }

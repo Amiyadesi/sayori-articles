@@ -298,5 +298,43 @@
 			}
 		}
 	},
-	"greeting": "sayori.exe started. Type /help for available commands."
+	"greeting": "sayori.exe started. Type /help for available commands.",
+	"amiya": {
+		"chr": "This file isn’t locked. It’s always being edited.",
+		"profile": [
+			"Name: Amiya",
+			"Title: World Editor V3.4",
+			"Features: cursor-shaped cowlick, window hairpin, watch, pen in the chest pocket",
+			"Site owner: Amiya_desi · indie game developer, student, creator",
+			"Likes: time, space, multiple windows, Meta"
+		],
+		"edits": [
+			"There used to be a window here.",
+			"Write until the stars come out.",
+			"There’s room for two on this line."
+		],
+		"reaction": "Sayori: Huh? Is that what I said?",
+		"undo": "Rewound one step.",
+		"empty": "First page. Nothing to rewind yet.",
+		"times": {
+			"morning": "Morning",
+			"day": "Daytime",
+			"dusk": "Dusk",
+			"night": "Night",
+			"late": "Late night"
+		},
+		"mirror": "Read-only mirror",
+		"sudo": "Amiya_desi is on the editors list. You’re not. …But you can borrow a pen.",
+		"delete": "The World Editor can’t delete herself. At most… one more draft.",
+		"meet": [
+			"Sayori: Amiya, do you still have the key to the page you lent me?",
+			"Amiya: I do. I locked your file, not the door."
+		],
+		"version": [
+			"Amiya V3.4 · World Editor",
+			"The hairpin now opens a second window.",
+			"Fixed: yesterday forgot you when you turned the watch."
+		],
+		"photo": "Amiya’s ID badge"
+	}
 }

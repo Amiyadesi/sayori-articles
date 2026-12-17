@@ -52,19 +52,26 @@
 			},
 			{
 				"num": "04",
+				"title": "Spiele",
+				"desc": "— Steam- und Browserspiele sowie Game-Jam-Beiträge",
+				"href": "https://game.sayori.org/",
+				"external": true
+			},
+			{
+				"num": "05",
 				"title": "Software und Dienste",
 				"desc": "— GeoScore, Werkzeuge und Entwicklungspläne",
 				"action": "services"
 			},
 			{
-				"num": "05",
+				"num": "06",
 				"title": "Linksammlung",
 				"desc": "— Werkzeuge, Quellen und Communitys nach Thema",
 				"href": "https://nav.sayori.org/",
 				"external": true
 			},
 			{
-				"num": "06",
+				"num": "07",
 				"title": "XY-Amiya Studio",
 				"desc": "— Studioarbeiten und Zusammenarbeit",
 				"href": "https://studio.sayori.org/",
@@ -244,16 +251,10 @@
 		"ariaLabel": "Software und Dienste",
 		"backLabel": "← Zurück",
 		"backAriaLabel": "Zur Startseite",
-		"kicker": "04 / Software und Dienste",
+		"kicker": "05 / Software und Dienste",
 		"title": "Software und Dienste",
 		"intro": "Software und Projekte, die ich entwickle oder pflege. Mein wichtigster SaaS-Dienst GeoScore ist derzeit kostenlos, ohne Bezahlabo oder Kasse auf der Website. Spiele und andere Software zeige ich mit ihrem tatsächlichen Entwicklungsstand.",
 		"items": [
-			{
-				"index": "TAP",
-				"title": "Subaru Tap",
-				"desc": "Tippe im Takt für Subarus Originalschreie und die Rückkehr-Effekte nach dem Tod.",
-				"href": "/tools/subarutap/"
-			},
 			{
 				"index": "SERVICES",
 				"title": "Öffentliche Dienste",
@@ -286,5 +287,57 @@
 			}
 		],
 		"footnote": "Weitere Einträge bleiben privat, bis es wirklich etwas zu zeigen gibt."
+	},
+	"amiya": {
+		"clip": "Fensterhaarspange",
+		"tape": "Mintgrünes Klebeband",
+		"star": "Bleistiftstern",
+		"close": "Schließen",
+		"watch": "Ein Ticken, und draußen wechselt das Licht die Schicht.",
+		"pen": "Der Punkt wandert in die Brusttasche.",
+		"drop": "Gut, dass sie beide Hände frei hatte.",
+		"window": "Auf der anderen Seite ist auch heute.",
+		"stars": "Drei Lichter. Unser eigenes Sternbild.",
+		"revisions": [
+			[
+				"Kopf hoch",
+				"Viel Glück"
+			],
+			[
+				"Wassertrinken",
+				"Teetrinken"
+			],
+			[
+				"ja",
+				"wieder"
+			],
+			[
+				"sicher",
+				"zu Hause"
+			],
+			[
+				"Pause machen",
+				"träumen"
+			],
+			[
+				"Jemand",
+				"Ein Stern"
+			],
+			[
+				"geh mal raus",
+				"such Wolken"
+			],
+			[
+				"das Frühstück",
+				"die Pfannkuchen"
+			]
+		],
+		"times": {
+			"morning": "Morgen",
+			"day": "Tag",
+			"dusk": "Abenddämmerung",
+			"night": "Nacht",
+			"late": "Späte Nacht"
+		}
 	}
 }

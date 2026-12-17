@@ -52,19 +52,26 @@
 			},
 			{
 				"num": "04",
+				"title": "Jeux",
+				"desc": "— jeux Steam, jeux par navigateur et créations de game jam",
+				"href": "https://game.sayori.org/",
+				"external": true
+			},
+			{
+				"num": "05",
 				"title": "Logiciels et services",
 				"desc": "— GeoScore, outils et projets à venir",
 				"action": "services"
 			},
 			{
-				"num": "05",
+				"num": "06",
 				"title": "Ressources",
 				"desc": "— outils, références et communautés par thème",
 				"href": "https://nav.sayori.org/",
 				"external": true
 			},
 			{
-				"num": "06",
+				"num": "07",
 				"title": "XY-Amiya Studio",
 				"desc": "— créations du studio et collaborations",
 				"href": "https://studio.sayori.org/",
@@ -244,16 +251,10 @@
 		"ariaLabel": "Logiciels et services",
 		"backLabel": "← Retour",
 		"backAriaLabel": "Retour à l’accueil",
-		"kicker": "04 / Logiciels et services",
+		"kicker": "05 / Logiciels et services",
 		"title": "Logiciels et services",
 		"intro": "Les logiciels et projets que je développe ou entretiens. GeoScore, mon principal SaaS, est gratuit pour le moment, sans abonnement payant ni paiement sur le site. Les autres logiciels et jeux sont présentés à leur stade réel.",
 		"items": [
-			{
-				"index": "TAP",
-				"title": "Subaru Tap",
-				"desc": "Touchez l’écran en rythme pour entendre les cris originaux de Subaru et déclencher les effets de retour après la mort.",
-				"href": "/tools/subarutap/"
-			},
 			{
 				"index": "SERVICES",
 				"title": "Services publics",
@@ -286,5 +287,57 @@
 			}
 		],
 		"footnote": "Les autres liens restent privés tant qu’ils ne valent pas la visite."
+	},
+	"amiya": {
+		"clip": "Barrette fenêtre",
+		"tape": "Ruban menthe",
+		"star": "Étoile au crayon",
+		"close": "Fermer",
+		"watch": "Un cran, et la lumière change de service.",
+		"pen": "Elle glisse le point final dans sa poche.",
+		"drop": "Heureusement qu’elle avait les mains libres.",
+		"window": "De l’autre côté aussi, c’est aujourd’hui.",
+		"stars": "Trois étoiles allumées. On a notre constellation.",
+		"revisions": [
+			[
+				"Courage",
+				"Du calme"
+			],
+			[
+				"l’eau",
+				"un chocolat chaud"
+			],
+			[
+				"voilà",
+				"revoilà"
+			],
+			[
+				"en sécurité",
+				"chez toi"
+			],
+			[
+				"souffler",
+				"rêver"
+			],
+			[
+				"Quelqu’un",
+				"Une étoile"
+			],
+			[
+				"te promener",
+				"voir les nuages"
+			],
+			[
+				"le petit déjeuner",
+				"les crêpes"
+			]
+		],
+		"times": {
+			"morning": "Matin",
+			"day": "Journée",
+			"dusk": "Crépuscule",
+			"night": "Nuit",
+			"late": "Pleine nuit"
+		}
 	}
 }
