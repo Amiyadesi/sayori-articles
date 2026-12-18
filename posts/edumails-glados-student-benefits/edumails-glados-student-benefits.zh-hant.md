@@ -2,9 +2,9 @@
 title: 高校教育郵箱官方權益指南：GitHub 學生包、JetBrains、Azure 與阿里雲
 published: 2026-06-27
 created: 2026-06-27
-updated: 2026-10-17
-lastEdited: 2026-10-17
-updateCount: 10
+updated: 2026-12-18
+lastEdited: 2026-12-18
+updateCount: 11
 description: 梳理高校教育郵箱可申請的官方權益：GitHub 學生包、JetBrains、Zed、Azure 每年 100 美元、阿里雲 300 元券、Heroku、MongoDB、Codespaces、Camber 與 GLaDOS 教育計劃
 image: ""
 tags:
@@ -161,3 +161,38 @@ GLaDOS Education提供：
 除了學生包，也可以看看 [OSCA 聯盟雲](https://user-ocloud.ihep.ac.cn/)。這是開放科學計算聯盟的公益性雲端儲存專案，由中國科學院高能物理研究所計算中心營運維護，為高校與研究機構提供跨站點資料儲存與存取。它相容 S3，既能在網頁管理檔案，也能透過 S3 工具連接，適合課程專案和研究資料的儲存需求。
 
 在[使用者入口](https://user-ocloud.ihep.ac.cn/)註冊並提交審核；如果學校支援 CARSI 統一認證，也可以透過 CARSI 登入。審核通過後，就能查看並使用帳號獲配的資源。註冊、登入和使用示範可參考[官方快速入門](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fquick-start%2Fquick-start.html)，可用容量和具體使用條件以帳號及平台公布的資訊為準。
+
+### 1 TB 怎麼用：分成兩個 512 GB 的桶
+
+我這邊實際拿到的是 **1 TB 總配額**，每個儲存桶分配 512 GB，建兩個桶就能把空間分開用。建立時在網頁控制台進入「桶列表」，點選「創建桶」，填寫桶名稱並將配額設為 512 GB；再按同樣的方法建立第二個桶。
+
+桶建立後名稱不能修改，名稱只能使用小寫字母、數字和短橫線，系統還會加上使用者 ID 前綴。後面掛載時記得複製控制台顯示的**完整桶名**。
+
+我把兩個桶分別掛載成 Windows 的 `X:` 和 `Y:`，在「本機」裡看起來就是兩個分開的磁碟：
+
+![OSCA 的兩個 512 GB 儲存桶掛載為 Windows 的 X 槽和 Y 槽](osca-windows-drives.png)
+
+這兩個磁碟對應的是雲端的兩個桶，不是替電腦硬碟擴充容量。帳號的總配額和可分配容量可以在控制台查看。
+
+### 掛載到 Windows，當成本機磁碟存取
+
+我用的是 OSCA 的命令列用戶端 JCli，配合 WinFsp 掛載。下面以兩個空閒磁碟機代號 `X:` 和 `Y:` 為例：
+
+1. 先安裝 [WinFsp](https://winfsp.dev/rel/)，再從 [JCli 官方下載說明](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Finstall.html)下載適合自己電腦的 Windows 版本，把 `jcli.exe` 放在方便找到的位置。
+2. 登入 OSCA 控制台，在「密鑰管理」查看存取金鑰 AK 和 SK，在「網關列表」查看 S3 閘道位址。金鑰是帳號憑證，請自己妥善保管，不要發給別人。
+3. 在 `jcli.exe` 所在資料夾開啟 PowerShell，執行下面的命令，按提示填寫 AK、SK、閘道位址和桶名，完成認證：
+
+```powershell
+.\jcli.exe auth
+```
+
+4. 用控制台裡的兩個完整桶名，分別執行以下命令，把它們掛到兩個**尚未使用**的磁碟機代號。把 `第一个桶的完整名称` 和 `第二个桶的完整名称` 換成自己的桶名：
+
+```powershell
+.\jcli.exe mount -bucket "第一个桶的完整名称" -f X:
+.\jcli.exe mount -bucket "第二个桶的完整名称" -f Y:
+```
+
+完成後開啟「本機」，就能像存取磁碟一樣瀏覽和管理兩個桶裡的檔案了。更多參數和其他系統的操作可以看 [JCli 官方掛載說明](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Fmount.html)。
+
+掛載磁碟的讀寫依賴網路，JCli 也會使用本機快取並在背景寫回；重要檔案複製後可以到網頁控制台確認上傳完成，再保留一份獨立備份。它和真正的本機硬碟還是有區別的。

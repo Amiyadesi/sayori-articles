@@ -2,9 +2,9 @@
 title: "Offizielle Vorteile mit der Uni-Mail-Adresse: GitHub Student Pack, JetBrains, Azure und Alibaba Cloud"
 published: 2026-06-27
 created: 2026-06-27
-updated: 2026-10-17
-lastEdited: 2026-10-17
-updateCount: 10
+updated: 2026-12-18
+lastEdited: 2026-12-18
+updateCount: 11
 description: Ein Überblick über offizielle Studentenrabatte und Guthaben für Hochschul-E-Mails – von GitHub Student Pack, JetBrains und Zed über 100 USD jährlich bei Azure und den 300-RMB-Gutschein von Alibaba Cloud bis hin zu Heroku, MongoDB, Codespaces, Camber und dem GLaDOS-Bildungsprogramm
 image: ""
 tags:
@@ -161,3 +161,38 @@ Wenn auf eurer Seite ohnehin nur ein Studienprojekt, Dokumentation oder ein Port
 Neben Studentenpaketen lohnt sich ein Blick auf [OSCA Alliance Cloud](https://user-ocloud.ihep.ac.cn/). Das gemeinnützige Cloud-Speicherprojekt der Open Science Computing Alliance wird vom Rechenzentrum des Instituts für Hochenergiephysik der Chinesischen Akademie der Wissenschaften betrieben und gewartet. Es bietet Hochschulen und Forschungseinrichtungen standortübergreifende Datenspeicherung und Zugriff. Der Dienst ist S3-kompatibel: Dateien lassen sich im Web verwalten oder mit S3-Werkzeugen anbinden, etwa für Studienprojekte und Forschungsdaten.
 
 Registriere dich im [Nutzerportal](https://user-ocloud.ihep.ac.cn/) und reiche dein Konto zur Prüfung ein. Unterstützt deine Hochschule CARSI, kannst du dich auch darüber anmelden. Nach der Freigabe kannst du die deinem Konto zugewiesenen Ressourcen einsehen und nutzen. Die [offizielle Schnellstartanleitung](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fquick-start%2Fquick-start.html) zeigt Registrierung, Anmeldung und Nutzung; verfügbare Kapazität und Bedingungen stehen im Konto und auf der Plattform.
+
+### 1 TB nutzen: zwei Buckets mit je 512 GB
+
+Ich habe insgesamt ein **Kontingent von 1 TB** bekommen, und jedem Bucket lassen sich 512 GB zuweisen – mit zwei Buckets kann man den Platz also getrennt nutzen. Öffne in der Webkonsole 桶列表 (Bucket-Liste), klicke auf 创建桶 (Bucket erstellen), gib einen Bucket-Namen ein und setze das Kontingent auf 512 GB; den zweiten Bucket legst du genauso an.
+
+Der Name eines Buckets lässt sich nach dem Anlegen nicht mehr ändern. Erlaubt sind nur Kleinbuchstaben, Ziffern und Bindestriche, und das System stellt deine Benutzer-ID voran. Kopiere fürs spätere Einbinden den **vollständigen Bucket-Namen** aus der Konsole.
+
+Ich habe die beiden Buckets unter Windows als `X:` und `Y:` eingebunden, sodass sie unter „Dieser PC“ als zwei getrennte Laufwerke erscheinen:
+
+![Zwei OSCA-Buckets mit je 512 GB, unter Windows als Laufwerke X und Y eingebunden](osca-windows-drives.png)
+
+Die beiden Laufwerke sind die zwei Buckets in der Cloud – die Festplatte deines Rechners wird dadurch nicht größer. Gesamtkontingent und zuweisbare Kapazität deines Kontos siehst du in der Konsole.
+
+### Unter Windows einbinden und wie ein lokales Laufwerk nutzen
+
+Ich nutze den Kommandozeilen-Client JCli von OSCA zusammen mit WinFsp. Das Beispiel verwendet die freien Laufwerksbuchstaben `X:` und `Y:`:
+
+1. Installiere zuerst [WinFsp](https://winfsp.dev/rel/), lade dann über die [offizielle JCli-Downloadanleitung](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Finstall.html) die passende Windows-Version herunter und lege `jcli.exe` an einem leicht auffindbaren Ort ab.
+2. Melde dich in der OSCA-Konsole an. Die Zugriffsschlüssel AK und SK findest du unter 密钥管理 (Schlüsselverwaltung), die Adresse des S3-Gateways unter 网关列表 (Gateway-Liste). Die Schlüssel sind deine Zugangsdaten: Bewahre sie sicher auf und gib sie niemandem weiter.
+3. Öffne PowerShell im Ordner mit `jcli.exe`, führe den folgenden Befehl aus und gib AK, SK, Gateway-Adresse und Bucket-Namen ein, wenn du dazu aufgefordert wirst, um dich zu authentifizieren:
+
+```powershell
+.\jcli.exe auth
+```
+
+4. Führe mit den beiden vollständigen Bucket-Namen aus der Konsole die folgenden Befehle aus, um sie auf zwei **noch nicht belegte** Laufwerksbuchstaben einzubinden. Ersetze `vollstaendiger-name-des-ersten-buckets` und `vollstaendiger-name-des-zweiten-buckets` durch deine eigenen Bucket-Namen:
+
+```powershell
+.\jcli.exe mount -bucket "vollstaendiger-name-des-ersten-buckets" -f X:
+.\jcli.exe mount -bucket "vollstaendiger-name-des-zweiten-buckets" -f Y:
+```
+
+Danach kannst du unter „Dieser PC“ die Dateien in beiden Buckets wie auf einer Festplatte durchsuchen und verwalten. Weitere Optionen und andere Betriebssysteme beschreibt die [offizielle JCli-Anleitung zum Einbinden](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Fmount.html).
+
+Lesen und Schreiben auf dem eingebundenen Laufwerk hängen vom Netzwerk ab, und JCli nutzt außerdem einen lokalen Cache, den es im Hintergrund zurückschreibt. Prüfe nach dem Kopieren wichtiger Dateien in der Webkonsole, ob der Upload abgeschlossen ist, und behalte eine separate Sicherung. Eine echte lokale Festplatte ist es eben doch nicht.

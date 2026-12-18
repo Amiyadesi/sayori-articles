@@ -2,9 +2,9 @@
 title: "대학 교육용 이메일 공식 혜택 가이드: GitHub 학생 팩, JetBrains, Azure, 알리바바 클라우드"
 published: 2026-06-27
 created: 2026-06-27
-updated: 2026-10-17
-lastEdited: 2026-10-17
-updateCount: 10
+updated: 2026-12-18
+lastEdited: 2026-12-18
+updateCount: 11
 description: "대학 교육용 이메일로 신청할 수 있는 공식 혜택 정리: GitHub 학생 팩, JetBrains, Zed, Azure 연간 100달러, 알리바바 클라우드 300위안 쿠폰, Heroku, MongoDB, Codespaces, Camber, GLaDOS 교육 플랜"
 image: ""
 tags:
@@ -161,3 +161,38 @@ ECS, 경량 애플리케이션 서버(轻量服务器), 바이롄(百炼) API, �
 학생 혜택과 함께 [OSCA Alliance Cloud](https://user-ocloud.ihep.ac.cn/)도 살펴볼 만합니다. Open Science Computing Alliance의 공익 목적 클라우드 저장소 프로젝트로, 중국과학원 고에너지물리연구소 컴퓨팅센터가 운영·관리하며 대학과 연구기관에 여러 사이트를 통한 데이터 저장과 접근을 제공합니다. S3와 호환되어 웹에서 파일을 관리하거나 S3 도구로 연결할 수 있어 수업 프로젝트와 연구 데이터 저장에 활용할 수 있습니다.
 
 [사용자 포털](https://user-ocloud.ihep.ac.cn/)에서 가입하고 심사를 신청하세요. 소속 기관이 CARSI를 지원한다면 CARSI로 로그인할 수도 있습니다. 승인 후 계정에 할당된 자원을 확인하고 사용할 수 있습니다. 가입과 로그인, 사용 방법은 [공식 빠른 시작 안내](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fquick-start%2Fquick-start.html)를 참고하고, 사용 가능한 용량과 조건은 계정과 플랫폼 안내에서 확인하세요.
+
+### 1TB 활용법: 512GB 버킷 두 개로 나누기
+
+제가 실제로 받은 것은 **총 1TB 할당량**이고 버킷 하나에 512GB까지 배정할 수 있어서, 버킷을 두 개 만들면 공간을 나눠 쓸 수 있습니다. 웹 콘솔에서 '桶列表'(버킷 목록)를 열고 '创建桶'(버킷 만들기)을 눌러 버킷 이름을 입력한 뒤 할당량을 512GB로 설정합니다. 같은 방법으로 두 번째 버킷도 만듭니다.
+
+버킷 이름은 만든 뒤에 바꿀 수 없습니다. 영문 소문자, 숫자, 하이픈만 쓸 수 있고, 시스템이 앞에 사용자 ID를 붙입니다. 나중에 마운트할 때는 콘솔에 표시된 **전체 버킷 이름**을 복사하세요.
+
+저는 두 버킷을 Windows의 `X:`와 `Y:`로 마운트해서, '내 PC'에서는 서로 다른 두 드라이브로 보입니다.
+
+![OSCA의 512GB 버킷 두 개를 Windows의 X 드라이브와 Y 드라이브로 마운트한 화면](osca-windows-drives.png)
+
+이 두 드라이브는 클라우드에 있는 두 버킷이며, 컴퓨터 디스크 용량이 늘어나는 것은 아닙니다. 계정의 총 할당량과 배정 가능한 용량은 콘솔에서 확인할 수 있습니다.
+
+### Windows에 마운트해 로컬 드라이브처럼 쓰기
+
+저는 OSCA의 명령줄 클라이언트 JCli를 WinFsp와 함께 써서 마운트합니다. 아래는 비어 있는 드라이브 문자 `X:`와 `Y:`를 예로 든 것입니다.
+
+1. 먼저 [WinFsp](https://winfsp.dev/rel/)를 설치하고, [JCli 공식 다운로드 안내](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Finstall.html)에서 자기 컴퓨터에 맞는 Windows 버전을 내려받아 `jcli.exe`를 찾기 쉬운 곳에 둡니다.
+2. OSCA 콘솔에 로그인해 '密钥管理'(키 관리)에서 액세스 키 AK와 SK를, '网关列表'(게이트웨이 목록)에서 S3 게이트웨이 주소를 확인합니다. 키는 계정 자격 증명이니 잘 보관하고 다른 사람에게 절대 보내지 마세요.
+3. `jcli.exe`가 있는 폴더에서 PowerShell을 열고 아래 명령을 실행한 뒤, 안내에 따라 AK, SK, 게이트웨이 주소, 버킷 이름을 입력해 인증을 마칩니다.
+
+```powershell
+.\jcli.exe auth
+```
+
+4. 콘솔에 표시된 두 전체 버킷 이름으로 다음 명령을 각각 실행해 **아직 쓰지 않는** 드라이브 문자 두 개에 마운트합니다. `첫번째-버킷의-전체-이름`과 `두번째-버킷의-전체-이름`은 자신의 버킷 이름으로 바꾸세요.
+
+```powershell
+.\jcli.exe mount -bucket "첫번째-버킷의-전체-이름" -f X:
+.\jcli.exe mount -bucket "두번째-버킷의-전체-이름" -f Y:
+```
+
+완료한 뒤 '내 PC'를 열면 디스크처럼 두 버킷의 파일을 탐색하고 관리할 수 있습니다. 더 많은 옵션과 다른 운영체제에서의 사용법은 [JCli 공식 마운트 안내](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Fmount.html)를 참고하세요.
+
+마운트한 드라이브의 읽기와 쓰기는 네트워크에 의존하고, JCli는 로컬 캐시도 쓰면서 백그라운드에서 다시 기록합니다. 중요한 파일은 복사한 뒤 웹 콘솔에서 업로드가 끝났는지 확인하고, 따로 백업도 남겨 두세요. 진짜 로컬 디스크와는 역시 다릅니다.

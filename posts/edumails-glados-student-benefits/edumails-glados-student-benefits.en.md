@@ -2,9 +2,9 @@
 title: "Official Student Benefits Guide: GitHub Student Pack, JetBrains, Azure, and Aliyun"
 published: 2026-06-27
 created: 2026-06-27
-updated: 2026-10-17
-lastEdited: 2026-10-17
-updateCount: 10
+updated: 2026-12-18
+lastEdited: 2026-12-18
+updateCount: 11
 description: "Official student benefits for university emails: GitHub Student Developer Pack, JetBrains, Zed, Azure $100 annual credit, Aliyun 300 RMB voucher, Heroku, MongoDB, Codespaces, and Camber."
 image: ""
 tags:
@@ -168,3 +168,38 @@ If your website is just for course projects, documentation, or portfolios, start
 Alongside student packs, take a look at [OSCA Alliance Cloud](https://user-ocloud.ihep.ac.cn/). This public-interest cloud storage project from the Open Science Computing Alliance is operated and maintained by the computing centre of the Chinese Academy of Sciences' Institute of High Energy Physics. It offers cross-site data storage and access for universities and research institutions. It is S3-compatible, so you can manage files on the web or connect with S3 tools for coursework and research data.
 
 Register through the [user portal](https://user-ocloud.ihep.ac.cn/) and submit your account for review. If your institution supports CARSI, you can also sign in through it. Once approved, you can view and use the resources allocated to your account. The [official quick-start guide](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fquick-start%2Fquick-start.html) covers registration, sign-in and usage; check your account and the platform for available capacity and terms.
+
+### Using 1 TB: split it into two 512 GB buckets
+
+What I actually got is a **1 TB total quota**, and each bucket can be given 512 GB, so two buckets let you use the space separately. In the web console, open 桶列表 (Bucket list), click 创建桶 (Create bucket), enter a bucket name and set its quota to 512 GB; then create the second bucket the same way.
+
+A bucket name can't be changed after the bucket is created. Names may only use lowercase letters, digits and hyphens, and the system adds your user ID as a prefix. When you mount the buckets later, copy the **full bucket name** shown in the console.
+
+I mounted the two buckets as the Windows drives `X:` and `Y:`, so in This PC they show up as two separate drives:
+
+![Two 512 GB OSCA buckets mounted as the X and Y drives in Windows](osca-windows-drives.png)
+
+These two drives are the two buckets in the cloud; they don't add space to your computer's disk. You can check your account's total quota and allocatable capacity in the console.
+
+### Mount it on Windows and use it like a local drive
+
+I use OSCA's command-line client JCli together with WinFsp. The example below uses two free drive letters, `X:` and `Y:`:
+
+1. Install [WinFsp](https://winfsp.dev/rel/) first, then download the Windows build that fits your computer from the [official JCli download guide](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Finstall.html) and put `jcli.exe` somewhere easy to find.
+2. Sign in to the OSCA console. Your access keys AK and SK are under 密钥管理 (Key management), and the S3 gateway address is under 网关列表 (Gateway list). The keys are your account credentials: keep them safe and never send them to anyone.
+3. Open PowerShell in the folder that contains `jcli.exe`, run the command below, and enter the AK, SK, gateway address and bucket name when prompted to authenticate:
+
+```powershell
+.\jcli.exe auth
+```
+
+4. Using the two full bucket names from the console, run the following commands to mount them on two drive letters that are **not in use yet**. Replace `full-name-of-the-first-bucket` and `full-name-of-the-second-bucket` with your own bucket names:
+
+```powershell
+.\jcli.exe mount -bucket "full-name-of-the-first-bucket" -f X:
+.\jcli.exe mount -bucket "full-name-of-the-second-bucket" -f Y:
+```
+
+When that's done, open This PC and you can browse and manage the files in both buckets just like a disk. For more options and other operating systems, see the [official JCli mount guide](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Fmount.html).
+
+Reading and writing on a mounted drive depend on the network, and JCli also keeps a local cache that it writes back in the background. After copying important files, check in the web console that the upload has finished, and keep a separate backup as well. It is still not the same as a real local disk.

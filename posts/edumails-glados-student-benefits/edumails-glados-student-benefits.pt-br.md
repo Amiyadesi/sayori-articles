@@ -2,9 +2,9 @@
 title: "Guia oficial de benefícios de e-mail educacional: GitHub Student Pack, JetBrains, Azure e Alibaba Cloud"
 published: 2026-06-27
 created: 2026-06-27
-updated: 2026-10-17
-lastEdited: 2026-10-17
-updateCount: 10
+updated: 2026-12-18
+lastEdited: 2026-12-18
+updateCount: 11
 description: "Um apanhado dos benefícios oficiais que você pode pedir com e-mail universitário: GitHub Student Pack, JetBrains, Zed, US$ 100 por ano no Azure, cupom de 300 yuans da Alibaba Cloud, Heroku, MongoDB, Codespaces, Camber e o plano educacional da GLaDOS"
 image: ""
 tags:
@@ -161,3 +161,38 @@ Se o site for apenas para hospedar um trabalho da faculdade, documentação ou p
 Além dos pacotes para estudantes, vale conhecer o [OSCA Alliance Cloud](https://user-ocloud.ihep.ac.cn/). Esse projeto de armazenamento em nuvem de interesse público da Open Science Computing Alliance é operado e mantido pelo centro de computação do Instituto de Física de Altas Energias da Academia Chinesa de Ciências. Ele oferece armazenamento e acesso a dados entre diferentes locais para universidades e instituições de pesquisa. É compatível com S3: dá para gerenciar arquivos pela web ou conectar ferramentas S3, inclusive para projetos de disciplinas e dados de pesquisa.
 
 Cadastre-se no [portal de usuários](https://user-ocloud.ihep.ac.cn/) e envie a conta para análise. Se sua instituição oferecer suporte ao CARSI, você também pode entrar por ele. Após a aprovação, é possível consultar e usar os recursos atribuídos à conta. O [guia oficial de início rápido](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fquick-start%2Fquick-start.html) mostra como se cadastrar, entrar e usar o serviço; confira a capacidade disponível e as condições na sua conta e na plataforma.
+
+### Como usar 1 TB: dois buckets de 512 GB
+
+O que recebi foi uma **cota total de 1 TB**, e cada bucket pode receber 512 GB; com dois buckets, dá para usar o espaço separadamente. No console web, abra 桶列表 (lista de buckets), clique em 创建桶 (criar bucket), informe o nome do bucket e defina a cota como 512 GB; depois crie o segundo bucket do mesmo jeito.
+
+O nome de um bucket não pode ser alterado depois de criado. Ele só aceita letras minúsculas, números e hifens, e o sistema adiciona seu ID de usuário como prefixo. Na hora de montar, copie o **nome completo do bucket** mostrado no console.
+
+Montei os dois buckets como as unidades `X:` e `Y:` do Windows, então em Este Computador eles aparecem como duas unidades separadas:
+
+![Os dois buckets de 512 GB da OSCA montados como as unidades X e Y no Windows](osca-windows-drives.png)
+
+Essas duas unidades são os dois buckets na nuvem; elas não aumentam o disco do seu computador. A cota total da conta e a capacidade que ainda pode ser alocada aparecem no console.
+
+### Montar no Windows e usar como uma unidade local
+
+Uso o JCli, cliente de linha de comando da OSCA, junto com o WinFsp. O exemplo abaixo usa duas letras de unidade livres, `X:` e `Y:`:
+
+1. Instale primeiro o [WinFsp](https://winfsp.dev/rel/) e baixe a versão para Windows adequada ao seu computador no [guia oficial de download do JCli](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Finstall.html); deixe o `jcli.exe` em um lugar fácil de achar.
+2. Entre no console da OSCA. As chaves de acesso AK e SK ficam em 密钥管理 (gerenciamento de chaves), e o endereço do gateway S3, em 网关列表 (lista de gateways). As chaves são as credenciais da sua conta: guarde-as bem e não envie para ninguém.
+3. Abra o PowerShell na pasta onde está o `jcli.exe`, execute o comando abaixo e informe a AK, a SK, o endereço do gateway e o nome do bucket quando solicitado para concluir a autenticação:
+
+```powershell
+.\jcli.exe auth
+```
+
+4. Com os dois nomes completos de bucket do console, execute os comandos a seguir para montá-los em duas letras de unidade **ainda não usadas**. Substitua `nome-completo-do-primeiro-bucket` e `nome-completo-do-segundo-bucket` pelos nomes dos seus buckets:
+
+```powershell
+.\jcli.exe mount -bucket "nome-completo-do-primeiro-bucket" -f X:
+.\jcli.exe mount -bucket "nome-completo-do-segundo-bucket" -f Y:
+```
+
+Quando terminar, abra Este Computador e você poderá navegar e gerenciar os arquivos dos dois buckets como se fossem um disco. Para mais opções e outros sistemas, veja o [guia oficial de montagem do JCli](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Fmount.html).
+
+A leitura e a gravação na unidade montada dependem da rede, e o JCli também usa um cache local que é gravado em segundo plano. Depois de copiar arquivos importantes, confira no console web se o envio terminou e mantenha um backup separado. Ainda assim, não é a mesma coisa que um disco local de verdade.

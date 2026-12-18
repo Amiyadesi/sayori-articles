@@ -2,9 +2,9 @@
 title: 高校教育邮箱官方权益指南：GitHub 学生包、JetBrains、Azure 与阿里云
 published: 2026-06-27
 created: 2026-06-27
-updated: 2026-10-17
-lastEdited: 2026-10-17
-updateCount: 10
+updated: 2026-12-18
+lastEdited: 2026-12-18
+updateCount: 11
 description: 梳理高校教育邮箱可申请的官方权益：GitHub 学生包、JetBrains、Zed、Azure 每年 100 美元、阿里云 300 元券、Heroku、MongoDB、Codespaces、Camber 与 GLaDOS 教育计划
 image: ""
 tags:
@@ -161,3 +161,38 @@ GLaDOS Education提供：
 除了学生包，还可以看看 [OSCA 联盟云](https://user-ocloud.ihep.ac.cn/)。这是开放科学计算联盟的公益性云存储项目，由中科院高能物理研究所计算中心运营维护，面向高校和科研机构提供跨站点的数据存储和访问。它兼容 S3，可以在网页管理文件，也可以用 S3 工具接入，适合课程项目和科研数据的存储需求。
 
 在[用户入口](https://user-ocloud.ihep.ac.cn/)注册并提交审核；学校支持 CARSI 统一认证的话，也可以通过 CARSI 登录。审核通过后就可以查看和使用账号获分配的资源。注册、登录和使用演示见[官方快速入门](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fquick-start%2Fquick-start.html)，可用容量和具体使用条件以账号及平台公布的信息为准。
+
+### 1 TB 怎么用：分成两个 512 GB 的桶
+
+我这边实际拿到的是 **1 TB 总配额**，每个存储桶分配 512 GB，建两个桶就能把空间分开用。创建时在网页控制台进入「桶列表」，点击「创建桶」，填写桶名称并将配额设为 512 GB；再按同样的方法创建第二个桶。
+
+桶创建后名称不能修改，名称只能使用小写字母、数字和短横线，系统还会加上用户 ID 前缀。后面挂载时记得复制控制台显示的**完整桶名**。
+
+我把两个桶分别挂载成 Windows 的 `X:` 和 `Y:`，在「此电脑」里看起来就是两个分开的盘：
+
+![OSCA 的两个 512 GB 存储桶挂载为 Windows 的 X 盘和 Y 盘](osca-windows-drives.png)
+
+这两个盘对应的是云端的两个桶，不是把电脑硬盘扩容了。账号的总配额和可分配容量可以在控制台查看。
+
+### 挂载到 Windows，当成本地盘访问
+
+我用的是 OSCA 的命令行客户端 JCli，配合 WinFsp 挂载。下面以两个空闲盘符 `X:` 和 `Y:` 为例：
+
+1. 先安装 [WinFsp](https://winfsp.dev/rel/)，再从 [JCli 官方下载说明](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Finstall.html)下载适合自己电脑的 Windows 版本，把 `jcli.exe` 放在方便找到的位置。
+2. 登录 OSCA 控制台，在「密钥管理」查看访问密钥 AK 和 SK，在「网关列表」查看 S3 网关地址。密钥是账号凭证，自己保存好，不要发给别人。
+3. 在 `jcli.exe` 所在目录打开 PowerShell，运行下面的命令，按提示填写 AK、SK、网关地址和桶名，完成认证：
+
+```powershell
+.\jcli.exe auth
+```
+
+4. 用控制台里的两个完整桶名，分别执行以下命令，把它们挂到两个**尚未使用**的盘符。把 `第一个桶的完整名称` 和 `第二个桶的完整名称` 换成自己的桶名：
+
+```powershell
+.\jcli.exe mount -bucket "第一个桶的完整名称" -f X:
+.\jcli.exe mount -bucket "第二个桶的完整名称" -f Y:
+```
+
+完成后打开「此电脑」，就能像访问磁盘一样浏览和管理两个桶里的文件了。更多参数和其他系统的操作可以看 [JCli 官方挂载说明](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Fmount.html)。
+
+挂载盘的读写依赖网络，JCli 也会使用本地缓存并在后台写回；重要文件复制后可以到网页控制台确认上传完成，再保留一份独立备份。它和真正的本地硬盘还是有区别的。
