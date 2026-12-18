@@ -291,8 +291,9 @@ function contentSlug(directory, filePath) {
 }
 
 function validateTraditionalTranslation(sourcePath, translationPath, sourceFields) {
-	const source = fs.readFileSync(sourcePath, "utf8");
-	const translation = fs.readFileSync(translationPath, "utf8");
+	// Git stores LF, but a Windows checkout can hold CRLF and LF copies side by side.
+	const source = fs.readFileSync(sourcePath, "utf8").replaceAll("\r\n", "\n");
+	const translation = fs.readFileSync(translationPath, "utf8").replaceAll("\r\n", "\n");
 	const fields = parseFrontmatter(frontmatter(translation));
 	if (fields.lang?.toLowerCase() !== "zh-hant") {
 		violations.push(`Traditional Chinese translation missing lang: zh-Hant: ${relative(translationPath)}`);

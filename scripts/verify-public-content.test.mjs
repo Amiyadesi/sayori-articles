@@ -32,6 +32,18 @@ try {
 	const valid = run(scriptPath);
 	assert.equal(valid.status, 0, valid.stderr || valid.stdout);
 
+	// A Windows checkout mixes CRLF files with LF files copied from Obsidian.
+	const eolSource = "---\ntitle: EOL\ndraft: false\n---\n\n```sh\necho hi\n```\n";
+	write(path.join(root, "posts", "eol-post", "eol-post.md"), eolSource);
+	write(path.join(root, "posts", "eol-post", "eol-post.en.md"), "---\ntitle: EOL\ndraft: false\nlang: en\n---\n\nPublished.\n");
+	write(
+		path.join(root, "posts", "eol-post", "eol-post.zh-hant.md"),
+		eolSource.replace("draft: false\n", "draft: false\nlang: zh-Hant\n").replaceAll("\n", "\r\n"),
+	);
+	const mixedLineEndings = run(scriptPath);
+	assert.equal(mixedLineEndings.status, 0, mixedLineEndings.stderr || mixedLineEndings.stdout);
+	fs.rmSync(path.join(root, "posts", "eol-post"), { recursive: true });
+
 	fs.rmSync(path.join(root, "anime", "assets", "watching", "cover.webp"));
 	const missingCover = run(scriptPath);
 	assert.equal(missingCover.status, 1);
