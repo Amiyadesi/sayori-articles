@@ -1,21 +1,21 @@
 {
-  "id": "2026-10-16-series-overhaul",
-  "updated": "2026-10-16",
-  "title": "站点文章分类与系列整理",
-  "content": "最近把站内文章按「个人记录」「主观思考」「教程教学」三大类重新整理了，每个大类下面都规划了对应的阅读系列\n\n欢迎从下面的入口浏览本站文章与系列索引，或者阅读最近的新文章",
+  "id": "2026-12-18-amiya-ip",
+  "updated": "2026-12-18",
+  "title": "全站换成了 Amiya 的手账",
+  "content": "这几天把 sayori.org、博客和新开的游戏站 game.sayori.org 换成了同一套手账风格，各处的头像和插画也统一成了我自设的虚拟形象 Amiya\n\n为什么要折腾个人 IP，写在了新文章《AI时代新生存方法论：PIP理论》里，欢迎从下面的入口去看看",
   "closable": true,
   "links": [
     {
       "enable": true,
-      "text": "浏览本站文章与系列索引",
-      "url": "/posts/site-article-index/",
+      "text": "新文章：PIP理论",
+      "url": "/posts/why-i-choose-personal-ip/",
       "external": false
     },
     {
       "enable": true,
-      "text": "从 90%+ 到 66.7%",
-      "url": "/posts/from-90-to-667/",
-      "external": false
+      "text": "游戏站 game.sayori.org",
+      "url": "https://game.sayori.org/",
+      "external": true
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "id": "2026-10-16-series-overhaul",
-  "updated": "2026-10-16",
-  "title": "Article Categories & Series Overhaul",
-  "content": "Articles on this blog are now organized into three core categories: Personal Records, Subjective Thoughts, and Tutorials & Guides, each with its own reading series.\n\nUse the links below to browse the site article index or read my recent essays.",
+  "id": "2026-12-18-amiya-ip",
+  "updated": "2026-12-18",
+  "title": "Amiya's notebook, everywhere",
+  "content": "sayori.org, this blog and the new games site game.sayori.org now share one notebook style, and the avatars and illustrations across them are now Amiya, the virtual persona I designed for myself.\n\nWhy I'm building a personal IP is in my new essay, \"A New Way to Survive the Age of AI: PIP Theory\". The links below take you there.",
   "closable": true,
   "links": [
-    { "enable": true, "text": "Browse Site Article Index", "url": "/en/posts/site-article-index/", "external": false },
-    { "enable": true, "text": "From 90%+ to 66.7%", "url": "/en/posts/from-90-to-667/", "external": false }
+    { "enable": true, "text": "New essay: PIP Theory", "url": "/en/posts/why-i-choose-personal-ip/", "external": false },
+    { "enable": true, "text": "Games: game.sayori.org", "url": "https://game.sayori.org/en/", "external": true }
   ]
 }
