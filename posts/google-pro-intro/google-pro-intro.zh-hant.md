@@ -4,8 +4,8 @@ published: 2026-12-15
 created: 2026-12-15
 updated: 2026-12-15
 lastEdited: 2026-12-15
-updateCount: 0
-description: "黑五圓滿上車，從氖龍組合、免費 GPU、每月 10 美元 API 贈金，到讓 AI 自己申請雲端伺服器，看看黑五買下來的 Google AI Pro 究竟還有多少沒用過的權益"
+updateCount: 1
+description: 黑五上車 Google AI Pro，除了 Gemini 和氖龍組合，還有 Colab 每月 200 CU、開發者贈金和 Flow。聽了評論區的建議，拿下一期影片試了試動畫和配樂，順便弄清了那 10 刀到底怎麼用。
 image: ""
 tags:
   - Google
@@ -26,7 +26,14 @@ translationKey: posts/google-pro-intro/google-pro-intro
 
 當然了，最後還是看你用不用得到，畢竟最終目標是讓權益為你服務，而不是讓你被額度綁架嘛（笑
 
-以下是12月15日的快照
+第一版寫於 12 月 15 日，[第一期影片](https://www.bilibili.com/video/BV11pmoz6E2A)發出去之後，評論區有位佬說，谷歌全家桶的額度你用不完，甚至找不全
+
+我本來還想說我找得挺全的啊，連 Flow Music 都寫了！
+
+然後回來看了一眼，嗯，寫了兩行
+
+正好下一期影片也要做動畫和配樂，就照著大家的推薦折騰了一下。試出來的東西，還有評論區問得比較多的幾個問題，都補在這篇裡了
+
 # 權益介紹
 
 ## Gemini Web && Antigravity
@@ -38,13 +45,13 @@ translationKey: posts/google-pro-intro/google-pro-intro
 
 簡單講講額度吧
 
-目前 Gemini 採用的是基於實際運算消耗的額度機制，有每 5 小時重新整理的額度，同時也有每週的總額度限制，這個額度其實還挺多的，所以也有人嘗試透過 MCP 和本機工具連接網頁版，拿來當備用開發工具（誤
+[Gemini 網頁端和 App](https://support.google.com/gemini/answer/16275805?hl=zh-Hans) 的消耗跟模型、任務複雜度和對話長度都有關係。每 5 小時刷新一次，還有每週總量限制，具體可以在設置裡的「使用限額」看
 
-至於 Antigravity，也就是大家常說的 AGY，同樣有 5 小時額度和每週額度，除了 Google 自家的模型之外，還可以使用 Claude 等其他模型，不過額度少得可憐，基本上算是附贈的點綴了，Claude Opus 的每週額度按照 API 消耗粗略換算，大約也就 5 美元左右
+[Antigravity](https://antigravity.google/docs/plans) 也就是大家經常說的 AGY，付費 Pro 也是 5 小時加周額度。除了谷歌自家的模型之外，還可以用 Claude 等其他模型，不過 Claude 的額度少得可憐，基本是添頭了，大概5刀的樣子，就算是ultra20x也基本只有50刀（霧
 
-根據部分社群使用者的實測，Pro 的週額度大概相當於 3 次完整的 5 小時額度
+之前看到有社區用戶把 Pro 一週的量估成大約 3 管完整的 5 小時額度的樣子，120刀
 
-我自己實際用下來，CLI 上基本上是氖龍組合（誤，Gemini Neon 操縱 GPT Sol/Astra，只要跟 AGY CLI 說呼叫 Codex CLI 來實作，它就會自己開啟、自己盯著跑了，或者也可以讓它自己修改自己的編排器模式，實現編排者 Gemini、執行者 GPT 之類的配置
+我自己在終端裡常用的還是氖龍組合，Gemini Neon 操縱 GPT Sol/Astra。直接跟 AGY CLI 說「這個交給 Codex CLI 實現」，它就會自己開起來，自己盯著了；也可以乾脆讓它改改agy自帶的編排模式，Gemini 負責安排，GPT 負責幹活
 
 在 6.3 時代之前，這套組合還是很好用的，而且也比較省額度，6.3 大人出來後就不需要這些彎彎繞繞了（誤
 
@@ -52,13 +59,27 @@ translationKey: posts/google-pro-intro/google-pro-intro
 
 所以還是更喜歡拿它來實現一些發散性的東西，當作創意和審美的搭檔了
 
-### Ultra 的第三方用戶端權益
+### 還有哪些地方藏了個 Gemini
 
-順帶一提，目前 Google 也終於給 Ultra 使用者開放了第三方用戶端呼叫訂閱權益的途徑，可以在 Hermes、OpenClaw、OpenCode 之類的受支援用戶端裡面直接登入 Google 使用 Gemini 了
+先說好，下面有些入口沒開 Pro 也能用，具體功能還得看地區和帳號
 
-相比以前用反向代理很容易被封鎖 AGY 使用權限——當然第一次可以透過認錯來恢復，第二次再犯就是永久封鎖了
+比如我現在想做一個遊戲的宣傳頁，搜別人是怎麼做的，可以在 [Google 搜索的 AI 模式](https://support.google.com/websearch/answer/16011537?hl=zh-Hans)裡問。開了一堆參考網頁，又懶得挨個複製給 Gemini，就把想對比的幾個標籤頁選給 [Chrome 裡的 Gemini](https://support.google.com/chrome/answer/16283624?hl=zh-Hans) 看
 
-這次官方終於開放了還是很不錯的，而且 AGY 本身也一直在優化，可惡，什麼時候能下放到 Pro 啊（誤
+想看看自己的頁面大概長什麼樣，可以去玩玩 Google Labs 的 [Stitch](https://stitch.google.com/)。這個估計比讓 Neon 直接上來給我寫前端有意思多了
+
+[Gmail、文檔、表格、幻燈片](https://support.google.com/drive/answer/13952129?hl=zh-Hans)裡也可以直接叫出 Gemini。至於手機上的 [Gemini Live](https://support.google.com/gemini/answer/15274899?hl=zh-Hans)，我覺得最方便的地方在於，有些東西你根本不知道叫什麼，打開攝像頭指給它看就好了
+
+至於評論裡提到的 Gemini Agent，我這邊還沒灰度到，等哪天能讓它幹活了再來補
+
+有位佬說這些地方各有一份額度。我去翻了一下，能查到各個產品的用量限制，沒找到一張把它們之間怎麼扣都寫明白的表，谷谷歌歌還是家大業大到處分散啊（霧
+
+倒是有一個可以確定：[老的 Gemini CLI](https://github.com/google-gemini/gemini-cli/discussions/28017) 從 2026 年 6 月 18 日起就不再給個人免費版、Pro 和 Ultra 訂閱提供服務了。現在想在終端用個人訂閱，走的是 Antigravity CLI。自己填 API Key 又是另一回事
+
+### Ultra 的第三方客戶端權益
+
+順帶一提，Ultra 用戶可以在 Hermes、OpenClaw、OpenCode 等受支持的客戶端裡用 Google 登錄，調用 Gemini 了。這個入口跟拿 AGY 的登錄憑據去做反代是兩回事，後者可能會被暫停使用 AGY
+
+可惡，什麼時候能把第三方登錄下放到 Pro 啊
 
 [Antigravity 官方 FAQ](https://antigravity.google/docs/faq/)
 
@@ -75,19 +96,25 @@ translationKey: posts/google-pro-intro/google-pro-intro
 
 ### Google Colab
 
-Google 在 2026 年 9 月將 Colab 的付費權益整合進了 Google AI 訂閱中，目前各檔位的額度如下
+Google 在 2026 年 9 月把 Colab 的付費權益陸續整合進了 Google AI 訂閱。目前各檔位每月送的算力如下
 
 |訂閱|每月運算單元|
 |---|---|
-|Google AI Plus|50 CU|
-|Google AI Pro|200 CU|
-|Google AI Ultra|2000 CU|
+|[Google AI Plus](https://support.google.com/googleone/answer/16882689?hl=en)|50 CU|
+|[Google AI Pro](https://support.google.com/googleone/answer/14534406?hl=en)|200 CU|
+|[Google AI Ultra](https://support.google.com/googleone/answer/16286513?hl=en)|按套餐分 1000 或 2000 CU|
 
 CU 即 Compute Unit，也就是運算單元，不同的 GPU 每小時消耗的 CU 不同，所以這裡的 200 CU 並不代表 200 小時
 
 具體可以在連接執行階段之後查看每小時的消耗速度
 
 比方說假設某個執行環境每小時消耗 2 CU，那麼 200 CU 就相當於 100 小時的執行時間
+
+評論區有人問，怎麼我說每個月送，Gemini 卻告訴他是 90 天？
+
+**每個月發一次，90 天說的是有效期。** [Colab 的說明](https://research.google.com/colaboratory/faq.html)裡寫的是按權益生效的時間每月發放，[付費方案頁](https://colab.research.google.com/signup)則把過期時間單獨列了出來。上個月沒用完的不用趕在月底清掉，也不用等三個月才領下一次
+
+還有人明明開了 Pro，進去卻是 0 CU。先看看 Colab 右上角登的是哪個號，再到「設置 → 訂閱」看看有沒有識別到。Google One 免費試用期不送這份算力，家庭組要看管理員的帳號，所在地區也得支持 Colab 付費服務。能用 Gemini，確實不代表能領到 Colab
 
 至於拿來做什麼，那玩法就多了
 
@@ -99,7 +126,6 @@ CU 即 Compute Unit，也就是運算單元，不同的 GPU 每小時消耗的 C
 - 使用 MinerU 解析複雜的 PDF 文件
 - 使用 ComfyUI 進行雲端生圖
 - 進行機器學習相關的實驗
-    
 
 我最近也在折騰 TTS 和 RVC 相關的東西，所以這些算力對我來說還是挺有用的
 
@@ -111,28 +137,22 @@ CU 即 Compute Unit，也就是運算單元，不同的 GPU 每小時消耗的 C
 
 當然了，如果每次都要自己開網頁、寫程式、設定環境、再下載結果，其實還是挺麻煩的
 
-所以這裡還有一個我覺得很有意思的玩法，就是在 Linux 上部署 Colab CLI 或連接 MCP，讓自己的 AI Agent 去操縱 Colab，如果是 Windows 的話，也可以試著在自己的 WSL 裡面下載
+所以我想的是，既然已經有了 [Colab CLI](https://github.com/googlecolab/google-colab-cli)，那幹嘛不讓本地的 Agent 自己去開機器呢？官方 CLI 目前支持 Linux 和 macOS，我在 Windows 上用的是 WSL
 
-- [Google Colab CLI](https://github.com/googlecolab/google-colab-cli)
-- [Google Colab MCP](https://github.com/googlecolab/colab-mcp)
+裝好之後可以先跑一句 `colab usage`，看看還剩多少 CU、現在每小時在扣多少。真有東西要跑，再申請機器
 
-目前官方 CLI 已經支援建立執行環境了
-
-```
-colab new
+```bash
+colab new -s demo --gpu T4
+colab status -s demo
 ```
 
-也可以指定 GPU
+這裡的 T4 是申請的型號，能不能分到還得看當時有沒有卡。跑完記得先把結果下載回來，再用 `colab stop -s demo` 釋放機器
 
-```
-colab new --gpu T4
-```
+評論區有位佬推薦了個[社區版 Colab MCP](https://github.com/amgallego8/Colab-MCP)。想在 Notebook 裡跟著 AI 一格一格改程式碼，可以試試[官方版](https://github.com/googlecolab/colab-mcp)。我想要的是在本地寫完腳本，丟上去跑，跑完把文件拿回來。社區版直接調上面那個 CLI，正好合適
 
-這樣理論上你就可以讓本機的 AGY 或 Codex 自己申請雲端機器、設定環境、執行模型、取回結果，然後釋放機器了
+這次做動畫，本來打算把畫面裡握筆的手單獨摳出來，好讓畫上去的線能被手擋住。MCP 都接好了，餘額也查到了，結果換了一條鏡頭就用不上這套方案了
 
-甚至不一定非得是 AI 相關的任務，一般的資料處理、臨時測試環境之類的也可以考慮丟過去
-
-這套完整的自動化流程我還沒全部跑通，不過感覺比自己每次去網頁上折騰有趣多了（笑
+於是這次我讓 AI 連上 Colab 做的事情就是，看了一眼我還有多少算力，然後一張卡都沒開
 
 當然，Colab 終究不是 VPS，別指望拿它來長期託管網站、代理或各種需要 24 小時在線的服務，執行環境本身也是有生命週期的，重要資料記得及時保存
 
@@ -140,7 +160,7 @@ colab new --gpu T4
 
 這個就更有意思了，因為就算你沒有購買 Google AI Pro，也可以使用 Kaggle 提供的免費算力
 
-目前常見的免費資源如下
+以前在 Kaggle 上常見的有這些，實際能選到哪幾種，看自己 Notebook 裡的 Accelerator 列表
 
 |硬體|規格|
 |---|---|
@@ -163,10 +183,10 @@ GPU 的免費額度通常為每週 30 小時，TPU 也有單獨的免費額度�
 
 可以在 Kaggle Notebook 中透過 File → Link to Colab 來綁定自己的 Colab 訂閱，額外贈送的時數也不會消耗 Colab 的 CU
 
-不過這是之前針對 Colab Pro 和 Pro+ 推出的活動，現在 Google AI Pro 附帶的 Colab 權益是否也能享有這個福利，我還沒有確認
+評論區有人提到，登上 Kaggle 識別到 Google AI Pro 以後，一週的 GPU 額度好像就從 30 小時變成了 45 小時
 
-[官方活動介紹](https://www.kaggle.com/blog/level-up-your-compute-more-gpu-hours-on-kaggle-wit/)
-
+多出來的 15 小時倒是剛好對得上。不過 [Kaggle 的活動說明](https://www.kaggle.com/blog/level-up-your-compute-more-gpu-hours-on-kaggle-wit)點名的是單獨訂閱的 Colab Pro 和 Pro+。如果你只買了 Google AI Pro，我實測驗證並不會加，下面就是我的谷歌pro管理員賬戶登錄後的額度
+![[Pasted image 20261219165753.png]]
 對於不想花錢的朋友來說，其實完全可以先去折騰 Kaggle，實在不夠用了再考慮 Colab 的付費算力
 
 ## Google AI Studio && Google Cloud
@@ -180,59 +200,91 @@ GPU 的免費額度通常為每週 30 小時，TPU 也有單獨的免費額度�
 
 除此之外，還可以取得 Gemini API Key，將 Gemini 接入自己的程式中，不過免費方案的 Key 額度少得可憐，開通付費計費之後可用的額度會好一些
 
-而 Google AI Pro 也提供了 AI Studio 中部分模型和功能的更高免費使用額度，最起碼用來聊天綽綽有餘，也會有些人拿去反向代理用來開發，而且這個不容易被封鎖
+這裡也要區分一下，[Pro 在 AI Studio 的 Playground 裡有更高的模型日限額](https://discuss.ai.google.dev/t/daily-usage-limits-for-models-in-ai-studio/185935)主要是免費的額度，如果你的聊天綁定了你的API KEY，或者你自己寫了個程序，把 API Key 填進去，走的就是那個 Key 所屬項目的額度和計費了
 
-### 每個月 10 美元的 API 贈金
+評論裡還有朋友問到港區。我查了下，[AI Studio 和 Gemini API 的地區列表](https://ai.google.dev/gemini-api/docs/available-regions)裡目前沒有香港，雖然目前agy放開了，要是衝著 API 來的，建議先看這個，免得會員都開好了才發現想用的東西用不了
 
-並且透過 Google Developer Program 的權益，還可以領取每個月 10 美元的贈金
+### 每個月送的 10 刀到底能不能跑模型
 
-- [Google Developer Program](https://developers.google.com/program)
-- [開發者權益說明](https://developers.google.com/profile/help/benefits)
+能，我自己在評論區都回過一句「贈金不能跑模型」，結果下面馬上有人提醒我，得看你領的是哪一筆
 
-不過要注意，目前領取贈金還涉及開通 Google Cloud 的計費帳戶
+- Google Cloud 新用戶的 [300 刀試用贈金](https://ai.google.dev/gemini-api/docs/billing#cloud-credits)，現在不能拿來抵扣 Gemini API 和 AI Studio 的費用
+- Google AI Pro 通過 **Google Developer Program 每月領的 10 刀**，可以抵扣符合條件的 Gemini API 用量，其他符合條件的 Google Cloud 服務也能用
 
-我了解到的情況是，有的帳號需要付 5 美金的預付款（通常無法退），也有遇到 30 美金的後付款驗證要求的，像是站長的日區要嘛存800日圓要嘛存5000日圓（誤
+領的時候去[開發者權益頁](https://me.developers.google.com/benefits)，選一個 Cloud Billing 結算帳號。比如你 15 號第一次激活權益，下個月就看 15 號，不用 1 號一大早爬起來看谷歌怎麼還沒發錢
 
-所以具體就看自己的帳號，以及願不願意為了這每個月 10 美元的贈金先掏錢了
+按[開發者權益說明](https://developers.google.com/profile/help/benefits)，每筆錢從發放起一年內有效。勾選 `Always use this billing account` 之後，以後每個月的贈金會自動進這個結算帳號。沒勾的話就得自己去領，已經領到的不能再換帳號
 
-尤其是已經綁定信用卡或金融卡的朋友，記得看看自己的計費方式，不要最後為了薅羊毛反而被羊薅了（誤
+### 既然是送我的，怎麼還要我先掏錢
 
-Google Cloud 的預算提醒也不等於硬性的消費上限，呼叫 API 的時候還是需要注意的
+我當時用的日區帳號，兩個選項一個要我付 800 日元，一個要 5000 日元。評論區有人只要 5 美元，也有人碰到了 50 美元。所以先別急著照著別人的金額往裡充，看看頁面上寫的是什麼
 
-### 幫 AGY 續命
+**Prepay，預付費。** 調付費的 Gemini API 得先充錢，預付餘額大於 0 時，符合條件的用量會先扣贈金。要是預付餘額為 0，就算還躺著那 10 刀也用不了。自己充進去的錢一般不能退，符合條件轉成後付費時剩餘預付款會退回。[Gemini API 計費說明](https://ai.google.dev/gemini-api/docs/billing#cloud-credits-prepay)
 
-如果你領取了這份贈金，其實還有一個挺有意思的用途
+**Postpay，後付費。** 有些結算帳號激活時也要先付一筆驗證款，金額跟國家和幣種有關。按 [Cloud Billing 的說明](https://docs.cloud.google.com/billing/docs/how-to/payment-methods)，關掉結算帳號時沒用完的這筆驗證款可以退。別看銀行卡上寫著凍結，就當這筆錢一定會在幾天後自動退回來，之前的10$時代，我就退過一次
 
-目前 Antigravity 已經支援使用自己的 Gemini API Key 了，所以 AGY 的訂閱額度消耗完之後，還可以嘗試切換到自己的 Key，使用這每個月 10 美金的贈金來繼續開發
+至於辦哪張卡，國內目前招行比較容易開visa/mastercard，最近中行也有2233免費申領，如果想要更快的拿到就只能搞U卡了，雖然這種一般都不穩定而且需要你的身份證以及護照kyc，如果有條件去香港，可以參考我的這篇文章[[first-hong-kong|香港開卡記錄]]
 
-除此之外，如果自己有開發 AI 應用、寫一些自動化腳本之類的需求，也可以考慮直接用這份贈金
+### 那還能不能給 AGY 續命
 
-每個月 10 美元說多不多，說少其實也不少了，特別是使用比較便宜的模型來做一些簡單任務的時候
+可以，不過先看看你的 Key 屬於哪個項目，項目綁的是不是剛才領到贈金的那個結算帳號
 
-[Gemini API 定價](https://ai.google.dev/gemini-api/docs/pricing)
+[AGY 支持用自己的 Gemini API Key](https://antigravity.google/docs/plans) 跑本地對話。這時按 [Gemini API 價格](https://ai.google.dev/gemini-api/docs/pricing)計費，贈金用完了就可能花到自己的錢。別把這 10 刀當成 AGY 每個月多送的一管血
+
+第一次用我建議就發一句話，等用量和抵扣都在帳單裡看明白了，再讓 Agent 自己幹活。光設個[預算提醒](https://docs.cloud.google.com/billing/docs/how-to/budgets)，花到 10 刀的時候谷歌只會提醒你，不會自動幫你停下來
+
+另外，評論區提到 Google Cloud 本身也能用 [gcloud](https://cloud.google.com/sdk/docs/overview) 或 API 開機器。這個走的是雲項目的帳單，跟上面 Colab 那 200 CU 分開算，有 [GPU 配額](https://docs.cloud.google.com/compute/resource-usage)也得看機房當時有沒有卡
 
 ## Google Flow && Flow Music
 
 - [Google Flow](https://labs.google/fx/tools/flow)
+- [Google Flow Music](https://www.flowmusic.app/)
 
-這個我其實沒怎麼用過（誤，所以就簡單介紹一下額度好了
+### 先把圖畫對了，再花錢讓它動
 
-目前 Flow 每天有 50 點免費額度，Pro 還有每個月 1000 點的額外額度
+評論區有個我很喜歡的用法，讓 AGY 幫你把畫面裡該有什麼、人物在幹什麼寫清楚，拿著這份提示詞去 Gemini 網頁端或者 Flow 出圖
 
-以 Veo 3.1 Lite 的 720p 影片為例，一次生成消耗 10 點，也就是每天可以免費生成 5 次，Pro 每個月額外的點數還能生成 100 次
+樓裡有兩條回覆，一條說 Flow 裡生圖是免費的，另一條說自己用下來明明有每日限制
 
-如果每天都用完，按照一個月 30 天來算，就是 250 次，全部生成 8 秒的影片的話，理論上能有 33 分鐘左右的原始素材
+我去看了下，還真都對
 
-至於生成出來的東西究竟有多少能用，那就是另一個故事了（笑
+[Flow 目前生圖和放大圖片都扣 0 點](https://support.google.com/flow/answer/16729550?hl=en)，但按模型限量。比如 Pro 用 Nano Banana 3，原生 1K 每天最多 150 張，原生 2K 最多 75 張。從第一次使用對應模型或共享額度組開始算 24 小時，不用等零點
 
-另外還有用於音樂生成的 Flow Music，Pro 每月有 10000 點音樂點數，和影片點數是分開的
+影片用的是另一套[Flow 積分](https://support.google.com/flow/answer/16526234?hl=en)。每天有 50 點，Pro 每月額外 1000 點。我這次用 Veo 3.1 Lite 生成一條 720p、8 秒的動畫花了 10 點
 
-我自己目前還沒有怎麼嘗試這兩個東西，之後有製作遊戲宣傳影片或音樂素材的需求再去折騰看看吧
+按這個價格，每天都用完，一個月算 30 天，理論上可以生成 250 條，加起來有 33 分 20 秒！
+
+然後我目前正在製作下一期博客動畫影片，讓6.3astra幫我寫提示詞
+
+做整片的這一輪，餘額從 1040 變成了 850。有一條沒下載回來，拿到手的 18 條裡還包括很多中途廢棄的那條，所以用AI做好影片也不容易啊（悲
+
+### 能不能讓 AI 自己批量生成影片
+
+推薦 Colab MCP 的那位佬還順手推薦了 [gflow-cli](https://github.com/ffroliva/gflow-cli)，有命令行也有 MCP，可以把同一個工程裡的鏡頭排好，一個個提交，再把素材下載回來
+
+這是社區項目，跟前面谷歌自己出的 Colab CLI 不一樣。我這邊查額度沒問題，提交影片的時候遇到了異常活動提示，就停了。後面的角色動畫是回到 Flow 網頁裡生成的
+
+倒是音樂那邊，裝了支持 Flow Music 的版本之後，[用命令行生成配樂](https://ffroliva.github.io/gflow-cli/docs/USAGE/#gflow-audio-generate)跑通了。這個方式生成的音樂拿到連結就能聽，別把不打算給別人聽到的東西傳進去
+
+### Flow Music 這次終於不止兩行了
+
+Google AI Pro 包含 [Flow Music 的 Plus 套餐](https://www.flowmusic.app/pricing)，每月 10000 點音樂積分，跟剛才生成影片用的不是一筆
+
+評論裡提到的 [Lyria 4](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/) 正在陸續開放，領到 Plus 積分和能選到 Lyria 4 是兩回事，先看看自己帳號的模型菜單
+
+我第一次給試片配樂，深夜坐在電腦前寫東西一首，切到遊戲裡解謎一首，忽然想明白了再來一首。每種生成兩版，六條一共花了 30 點
+
+單獨聽感覺都還行，放回去一看，短短幾十秒，光顧著聽我換歌了
+
+而且提示詞裡明明白白寫了 `no vocals, no lyrics`，還是有一首給我唱起來了。可惡，連我自己的旁白都還沒錄呢
+
+後來重做長曲，還是讓它圍著原先提示詞裡的三個音轉，D、E、A。深夜寫東西的時候讓鋼琴來彈，到了遊戲裡換成八音盒，再讓它給說話的地方多留點空
+
+現在這版八分多鐘的粗剪一共用了三首。中間想通之前，先讓音樂停一下。到最後又回到那張桌子的時候，開頭的曲子也跟著回來了
 
 ## Gemini Notebook（NotebookLM）
 
 - [Gemini Notebook](https://notebook.google/)
-    
 
 這個東西對學生來說可能比前面的很多東西能用更久（誤
 
@@ -249,7 +301,7 @@ Pro 支援的筆記本數量和每個筆記本能夠匯入的資料數量也更�
 
 最後別忘了，Google AI Pro 本身也是 Google One 的訂閱
 
-目前官網展示的標準 Pro 方案包含 5TB 的雲端儲存空間，這些空間可以用於 Google Drive、Google Photos 和 Gmail，具體還是以自己帳號顯示的容量為準
+拿 5TB 這檔來說，空間可以用在 Google Drive、Google Photos 和 Gmail 上。[Google AI Pro 權益頁](https://support.google.com/googleone/answer/14534406?hl=en)現在列了 5TB 和 10TB 兩種，具體看你買的是哪個套餐
 
 其實相比於單純拿來存照片和檔案，這 5TB 空間對有自己伺服器和各種開發專案的人來說，還有一些比較有意思的玩法
 
@@ -282,29 +334,19 @@ Restic 可以進行加密、增量備份以及資料去重，Rclone 則可以用
 
 ### 其他權益
 
-此外還有一些我暫時沒有的權益，例如部分方案和地區提供的 YouTube Premium Lite、Google Home Premium、Google Health Premium，以及 Gmail 和 Google Docs 裡面的 Gemini 功能，還有美區 Google 帳號的 Google Voice 虛擬門號
+評論裡有人說 YouTube Premium Lite 也很好用。我又去看了一下，[部分付費 Pro 套餐](https://support.google.com/googleone/answer/14534406?hl=en)確實會自動附帶個人版 Lite。大部分普通影片能少看廣告，音樂、Shorts 和搜索瀏覽時還可能有廣告，也不包含 YouTube Music Premium
 
-這些就不展開講了，有需求的朋友可以自己去 Google One 的權益頁面看看，畢竟不同地區能領取的東西也不太一樣
+Google Home Premium、Google Health Premium 這些就看你所在的地區和手上有沒有對應的設備了。至於之前提到的美區 [Google Voice 免費號碼](https://support.google.com/voice/answer/9249103?hl=en)，這個單獨就有免費版，不用為了它開 Pro
 
 [Google AI 訂閱權益比較](https://gemini.google/subscriptions/)
 
 ## 家庭群組
 
-如果你有好朋友、符合家庭群組條件的其他帳號，或者真正的家人（誤，你的主帳號開啟了 Pro 及以上的會員後，可以看看家庭共享功能
+同一國家或地區符合條件的家庭成員，最多可以再加 5 個人。這裡我覺得最容易誤會的地方就是，六個人能用和每個人都發一份，差得可有點遠
 
-最多可以和另外 5 名家庭群組成員共享符合條件的訂閱權益
-
-不過家庭群組並不代表其他人享受的也是完整權益
-
-目前需要注意的幾個地方：
-
-- Google One 的雲端儲存空間是共享的
-- AGY 的額度也有共享限制
-- 家庭群組成員無法單獨領取訂閱主帳號的每月 10 美金贈金
-- Flow 的訂閱點數存在家庭共享池，帳號自己的每日免費點數需要另外區分
-- Gemini App 和 AI Studio 的使用額度是按照帳號計算的
-
-[Google One 家庭共享說明](https://support.google.com/googleone/answer/9004015?hl=en)
+- Google One 的存儲空間一起用，文件不會因此自動給家裡人看
+- [家庭共享說明](https://support.google.com/googleone/answer/9004015?hl=en)專門點了 Flow 和 Antigravity 的名，有些用量限制是全家一起算的，別直接拿上面那 1000 點乘以六
+- [Colab 的訂閱算力](https://support.google.com/googleone/answer/14534406?hl=en)給家庭組管理員。Google Developer Program 的付費權益也不共享，另外五個人不能各領 10 刀
 
 # 最後
 

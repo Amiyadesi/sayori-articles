@@ -531,3 +531,5 @@ After all, exercise is only part of the whole process — what you eat, how you 
 - [NHS: strength and flexibility training](https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/)
     
 - [American Heart Association: strength and resistance training](https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/strength-and-resistance-training-exercise)
+
+Next up: [[beginner-fitness-04|A beginner's guide to exercise — healthy eating]]

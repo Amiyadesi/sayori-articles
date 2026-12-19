@@ -4,8 +4,8 @@ published: 2026-12-15
 created: 2026-12-15
 updated: 2026-12-15
 lastEdited: 2026-12-15
-updateCount: 0
-description: "Scored a Black Friday deal—from the Neon-Dragon combo, free GPUs, and $10/month in API credits to having AI spin up its own cloud servers, let's see how many unused perks are still sitting inside that Black Friday Google AI Pro subscription"
+updateCount: 1
+description: "I bought Google AI Pro on Black Friday. Beyond Gemini and the Neon-Dragon combo, there are 200 Colab compute units a month, developer credits and Flow. I tried animating and scoring my next video on readers’ advice, and figured out how to use that $10."
 image: ""
 tags:
   - Google
@@ -26,7 +26,14 @@ After all, this is *Google* we're talking about—the biggest tech giant that ha
 
 Of course, at the end of the day it still comes down to whether you actually need these things. The whole point is for the perks to serve you, not for you to be held hostage by your quotas (haha).
 
-Below is a snapshot from December 15
+I wrote the first version on December 15. After [my first video](https://www.bilibili.com/video/BV11pmoz6E2A) went up, someone in the comments said that with all the stuff Google bundles in, you'd never use up your quotas. You might not even *find* them all.
+
+I was about to say I'd done a pretty thorough job. I'd even covered Flow Music!
+
+Then I went back and looked. Right. Two lines.
+
+I needed animation and music for the next video anyway, so I tried a few of your suggestions. I've folded what I found, along with a few questions that kept coming up, into this post.
+
 # Overview of Perks
 
 ## Gemini Web && Antigravity
@@ -38,13 +45,13 @@ Everyone already knows about these two (haha). On the web you can generate image
 
 Let's briefly talk about quotas.
 
-Right now, Gemini uses a quota system based on actual compute consumption, with a quota that refreshes every 5 hours alongside a weekly total limit. The allowance is actually pretty generous, which is why some people even try connecting the web interface to local tools via MCP as a backup dev setup (jk).
+On [Gemini's website and in the app](https://support.google.com/gemini/answer/16275805?hl=zh-Hans), usage depends on the model, the complexity of the task and how long the conversation gets. Your allowance refreshes every five hours until you hit the weekly limit. Check Settings → Usage limits for details.
 
-As for Antigravity—commonly known as AGY—it also has a 5-hour quota and a weekly quota. Besides Google's own models, you can also use other models like Claude, though the quota for those is pitifully small, basically just a freebie throw-in. Roughly converted to API usage, the weekly quota for Claude Opus comes out to around $5.
+The paid Pro plan for [Antigravity](https://antigravity.google/docs/plans), or AGY, also has five-hour and weekly limits. You get Claude and a few other models alongside Google's own, but the Claude allowance is tiny. I'd put it at about $5 worth. Even Ultra 20x gets you only about $50.
 
-Based on hands-on testing by some community users, the Pro weekly quota is roughly equivalent to 3 full 5-hour quotas
+I've seen people in the community estimate that a week's worth of Pro is roughly three full five-hour allowances, or about $120.
 
-In my own day-to-day usage on the CLI, it's basically the Neon-Dragon combo (jk): Gemini Neon driving GPT Sol/Astra. All you have to do is tell the AGY CLI to invoke the Codex CLI to implement something, and it'll spin it up and keep an eye on it on its own. Or you can even have it modify its own orchestrator mode so Gemini acts as the orchestrator and GPT acts as the executor, that kind of thing.
+In the terminal, I usually go with the Neon-Dragon combo: Gemini Neon directing GPT Sol/Astra. I just tell AGY CLI, “Have Codex CLI implement this,” and it starts Codex and keeps an eye on it. Or I can have it tweak AGY's own orchestration mode so Gemini plans and GPT does the work.
 
 Before the 6.3 era, this combo worked really well and also saved quite a bit of quota. Once Lord 6.3 came out, though, you didn't need all these roundabout tricks anymore (jk).
 
@@ -52,13 +59,27 @@ As for letting Neon make edits itself, its frontend code actually isn't very goo
 
 So I still prefer using it for more divergent tasks—more as a creative and aesthetic partner.
 
-### Ultra's Third-Party Client Perks
+### Where Else Is Gemini Hiding?
 
-On a side note, Google has finally opened up a way for Ultra subscribers to use their subscription perks inside third-party clients—you can now log in directly with Google to use Gemini in supported clients like Hermes, OpenClaw, and OpenCode.
+You can use some of these without Pro, too. What you actually get depends on your region and account.
 
-Compare that to the old reverse-proxy days, where it was super easy to get your AGY access banned. Sure, the first time you could apologize and get it restored, but a second offense meant a permanent ban.
+Say I'm putting together a landing page for a game. I can ask [AI Mode in Google Search](https://support.google.com/websearch/answer/16011537?hl=zh-Hans) how other people do it. Once I've got a ridiculous number of tabs open, I can pick a few for [Gemini in Chrome](https://support.google.com/chrome/answer/16283624?hl=zh-Hans) to compare instead of copying them over one by one.
 
-It's great that they finally opened this up officially, and AGY itself has been getting steady improvements too. Ugh, when will they trickle this down to Pro (jk).
+To see what my own page might look like, I can play with [Stitch](https://stitch.google.com/) from Google Labs. That sounds a lot more fun than asking Neon to go straight to writing the frontend.
+
+You can also bring up Gemini right inside [Gmail, Docs, Sheets and Slides](https://support.google.com/drive/answer/13952129?hl=zh-Hans). My favorite thing about [Gemini Live](https://support.google.com/gemini/answer/15274899?hl=zh-Hans) on a phone is that when you don't even know what something's called, you can just turn on the camera and point.
+
+Someone also mentioned Gemini Agent. It hasn't rolled out to me yet. I'll come back to it when I can put it to work.
+
+One commenter reckoned each of these has its own quota. I found usage limits for individual products, but no table showing exactly what draws from what. Google really does have enough stuff to scatter it all over the place.
+
+One thing I could pin down: the [old Gemini CLI](https://github.com/google-gemini/gemini-cli/discussions/28017) stopped serving individual free, Pro and Ultra accounts on June 18, 2026. To use a personal subscription in the terminal now, use Antigravity CLI. Bringing your own API key is a different story.
+
+### Third-Party Apps on Ultra
+
+Ultra subscribers can sign in with Google to use Gemini in supported clients like Hermes, OpenClaw and OpenCode. That's different from putting AGY credentials into a reverse proxy, which can get your AGY access suspended.
+
+Come on, Google. When do we get third-party sign-in on Pro?
 
 [Antigravity Official FAQ](https://antigravity.google/docs/faq/)
 
@@ -75,19 +96,25 @@ Put simply, if your own computer's graphics card isn't up to snuff, or you don't
 
 ### Google Colab
 
-In September 2026, Google folded Colab's paid perks into Google AI subscriptions. Here's the current monthly allowance by tier:
+In September 2026, Google started rolling out paid Colab benefits to Google AI subscribers. Here's the monthly allowance for each tier:
 
 |Subscription|Monthly Compute Units|
 |---|---|
-|Google AI Plus|50 CU|
-|Google AI Pro|200 CU|
-|Google AI Ultra|2000 CU|
+|[Google AI Plus](https://support.google.com/googleone/answer/16882689?hl=en)|50 CU|
+|[Google AI Pro](https://support.google.com/googleone/answer/14534406?hl=en)|200 CU|
+|[Google AI Ultra](https://support.google.com/googleone/answer/16286513?hl=en)|1,000 or 2,000 CU, depending on the plan|
 
 CU stands for Compute Unit. Different GPUs burn through CUs at different rates per hour, so 200 CU does not mean 200 hours.
 
 You can check the exact hourly burn rate once you connect to a runtime.
 
 For example, if a runtime consumes 2 CU per hour, then 200 CU works out to 100 hours of runtime.
+
+Someone asked why I said you get more units every month when Gemini told them it was 90 days.
+
+**You get a new batch every month. The 90 days are how long the units last.** [Colab's FAQ](https://research.google.com/colaboratory/faq.html) ties the monthly grant to when your benefit started. The [pricing page](https://colab.research.google.com/signup) lists the expiration period separately. No need to burn through last month's units before the end of this month, or wait three months for the next batch.
+
+A few Pro subscribers saw 0 CU. Check which account you're signed into in the top right of Colab, then look under Settings → Subscription. Google One free trials don't include these units. In a family group, check the manager's account. Paid Colab also has to be available in your region. Being able to use Gemini doesn't settle that one.
 
 As for what you can do with it, there are tons of fun uses:
 
@@ -99,7 +126,6 @@ As for what you can do with it, there are tons of fun uses:
 - Use MinerU to parse complex PDF documents
 - Run ComfyUI for cloud image generation
 - Run machine learning experiments
-    
 
 I've been tinkering with TTS and RVC stuff lately myself, so this compute has actually been pretty handy for me.
 
@@ -111,28 +137,22 @@ And for people who only need GPU compute occasionally, using the compute bundled
 
 Of course, opening the web page, writing code, setting up the environment, and downloading results by hand every single time is still pretty tedious.
 
-So here's another trick I find really interesting: deploy the Colab CLI or connect MCP on Linux, and let your AI Agent drive Colab directly. If you're on Windows, you can also try installing it inside WSL.
+So I thought, if there's already a [Colab CLI](https://github.com/googlecolab/google-colab-cli), why not have my local agent spin up the machine? The official CLI supports Linux and macOS. I use WSL on Windows.
 
-- [Google Colab CLI](https://github.com/googlecolab/google-colab-cli)
-- [Google Colab MCP](https://github.com/googlecolab/colab-mcp)
+Once it's installed, run `colab usage` to check your balance and hourly burn rate. When you actually have something to run, request a machine:
 
-The official CLI already supports spinning up a runtime:
-
-```
-colab new
+```bash
+colab new -s demo --gpu T4
+colab status -s demo
 ```
 
-You can also specify a GPU:
+You're requesting a T4 here. Whether you get one depends on availability. Download your results first, then run `colab stop -s demo` to release the machine.
 
-```
-colab new --gpu T4
-```
+A reader recommended the [community Colab MCP server](https://github.com/amgallego8/Colab-MCP). If you want to work through a notebook cell by cell with AI, try the [official one](https://github.com/googlecolab/colab-mcp). I wanted to write a script locally, send it off to run and bring the files back. The community server uses that same CLI, which suited me perfectly.
 
-In theory, this lets your local AGY or Codex request a cloud machine, set up the environment, run the model, pull back the results, and then tear the machine down all by itself.
+For the animation, I'd planned to mask out the hand holding a pen so the line I added would pass behind it. I had MCP connected and the balance checked. Then I swapped in a different take and didn't need the mask anymore.
 
-It doesn't even have to be an AI task—ordinary data processing, temporary test environments, and the like can all be offloaded there too.
-
-I haven't gotten the entire automated pipeline running end-to-end yet, but it already sounds way more fun than poking around the web UI every time (haha).
+So here's what I got my AI to do on Colab this time: look at how much compute I had left. We didn't fire up a single GPU.
 
 Of course, Colab is still not a VPS—don't expect to use it for long-term website hosting, proxies, or anything that needs to stay online 24/7. Runtimes have their own lifecycles, so remember to save important data promptly.
 
@@ -140,7 +160,7 @@ Of course, Colab is still not a VPS—don't expect to use it for long-term websi
 
 This one is even more interesting, because even if you didn't buy Google AI Pro, you can still use Kaggle's free compute.
 
-Here are the commonly available free resources right now:
+These are some options I've seen on Kaggle. Check the Accelerator list in your own notebook to see what's available.
 
 |Hardware|Specs|
 |---|---|
@@ -163,10 +183,10 @@ On top of that, Kaggle also has a pretty neat crossover perk:
 
 You can link your Colab subscription inside a Kaggle Notebook via File → Link to Colab, and the bonus hours don't consume your Colab CUs either.
 
-That said, this promo was originally launched for Colab Pro and Pro+, and I haven't confirmed whether the Colab perks bundled with Google AI Pro qualify for this benefit too.
+Someone in the comments said Kaggle might bump the weekly GPU allowance from 30 to 45 hours once it recognizes your Google AI Pro membership.
 
-[Official Promo Announcement](https://www.kaggle.com/blog/level-up-your-compute-more-gpu-hours-on-kaggle-wit/)
-
+The extra 15 hours match up, but [Kaggle's announcement](https://www.kaggle.com/blog/level-up-your-compute-more-gpu-hours-on-kaggle-wit) specifically names standalone Colab Pro and Pro+ subscriptions. I tried it with Google AI Pro alone and got no increase. Here's the quota I saw when I signed in with my plan manager account:
+![[Pasted image 20261219165753.png]]
 If you don't want to spend money, you can totally start by tinkering with Kaggle, and only look into Colab's paid compute if you actually run out.
 
 ## Google AI Studio && Google Cloud
@@ -180,59 +200,91 @@ You can also tweak model parameters, set a System Prompt, test structured output
 
 Beyond that, you can grab a Gemini API Key to hook Gemini into your own programs. The free-tier key quota is pitifully small, though—things get better once you enable paid billing.
 
-Google AI Pro also gives you higher free usage limits for certain models and features in AI Studio—more than enough for chatting at the very least. Some people also reverse-proxy it for development, and this one is less likely to get banned.
+The [higher daily model limits for Pro in AI Studio's Playground](https://discuss.ai.google.dev/t/daily-usage-limits-for-models-in-ai-studio/185935) are mainly for free usage. If you link an API key to your chat or put one in a program you wrote, the quota and billing come from the project that owns the key.
 
-### $10/Month in API Credits
+Someone asked about Hong Kong. It's still missing from the [AI Studio and Gemini API availability list](https://ai.google.dev/gemini-api/docs/available-regions), even though AGY has opened up there. If the API is what you're after, check the list before paying for a subscription.
 
-And through the Google Developer Program perks, you can also claim $10 in credits every month.
+### Can I Actually Use That $10 a Month to Run Models?
 
-- [Google Developer Program](https://developers.google.com/program)
-- [Developer Benefits Details](https://developers.google.com/profile/help/benefits)
+Yes. I even replied to someone saying the credits couldn't be used for models, and got an immediate reminder: which credits?
 
-Just be aware that claiming the credits currently involves activating a Google Cloud billing account.
+- The [$300 Google Cloud free trial](https://ai.google.dev/gemini-api/docs/billing#cloud-credits) for new users no longer covers Gemini API or AI Studio charges.
+- The **$10 a month from the Google Developer Program** with Google AI Pro can cover eligible Gemini API usage and other qualifying Google Cloud services.
 
-From what I've gathered, some accounts require a $5 prepayment (usually non-refundable), while others run into a $30 postpaid verification requirement—for example, the site owner's Japan-region account has to deposit either 800 yen or 5,000 yen (jk)
+Go to [your developer benefits](https://me.developers.google.com/benefits) and pick a Cloud Billing account. If you first activated the benefit on the 15th, check again on the 15th next month. No need to get up early on the 1st to see why Google hasn't paid up.
 
-So it really comes down to your specific account and whether you're willing to pay upfront just for that $10/month credit.
+According to the [benefits FAQ](https://developers.google.com/profile/help/benefits), each grant lasts a year. Check `Always use this billing account` to have future credits applied automatically. Otherwise, claim them manually each month. Once applied, they can't be moved to another account.
 
-Especially if you've already linked a bank card, make sure to check your billing settings—don't end up trying to score freebies only to get fleeced yourself (jk).
+### If It's a Freebie, Why Am I Paying Up Front?
 
-Google Cloud budget alerts aren't hard spending caps either, so still be careful when making API calls.
+My Japanese account gave me two options: ¥800 or ¥5,000. Some people in the comments saw $5, others $50. Before putting money in based on someone else's experience, check what your screen is actually asking for.
 
-### Keeping AGY Alive
+**Prepay.** For paid Gemini API calls, you have to add funds first. With a positive prepaid balance, eligible usage draws on your promotional credits first. At zero, even that $10 sitting there won't help. Prepayments are generally nonrefundable, though if you qualify for and switch to Postpay, the remaining prepaid balance is refunded. [Gemini API billing](https://ai.google.dev/gemini-api/docs/billing#cloud-credits-prepay)
 
-If you do claim those credits, there's actually another neat use for them.
+**Postpay.** Some accounts still require an upfront payment for verification. The amount varies by country and currency. [Cloud Billing says](https://docs.cloud.google.com/billing/docs/how-to/payment-methods) any unused part of that verification payment is refundable when you close the billing account. A hold on your card doesn't mean the money will automatically come back in a few days. I got a refund once back when it was $10.
 
-Antigravity now supports using your own Gemini API Key, so once your AGY subscription quota runs out, you can try switching to your own Key and use this $10 monthly credit to keep developing
+As for cards, Visa and Mastercard are relatively easy to apply for at China Merchants Bank these days, and Bank of China has had a free application offer for its 2233 card. A crypto card may be quicker, but those can be unreliable and typically require identity verification with your ID and passport. If you can visit Hong Kong, here's [[first-hong-kong|my account of getting cards there]].
 
-Otherwise, if you're building AI apps or writing automation scripts, you can just put those credits to work directly.
+### Can I Still Use It to Keep AGY Going?
 
-$10 a month isn't huge, sure, but it's not nothing either—especially when you're using cheaper models for simple tasks.
+Yes, but check which project owns your key and whether it's linked to the billing account that got the credits.
 
-[Gemini API Pricing](https://ai.google.dev/gemini-api/docs/pricing)
+[AGY lets you use your own Gemini API key](https://antigravity.google/docs/plans) for local conversations. Those are billed at [Gemini API rates](https://ai.google.dev/gemini-api/docs/pricing), so once the credit runs out, you could be spending your own money. That $10 isn't another bar of AGY health every month.
+
+I'd send one short message first and wait until I could see both usage and credits on the bill before letting an agent loose. A [budget alert](https://docs.cloud.google.com/billing/docs/how-to/budgets) on its own will tell you when you've spent $10. It won't stop you.
+
+As someone pointed out, you can also use [gcloud](https://cloud.google.com/sdk/docs/overview) or an API to spin up machines on Google Cloud. That goes on your cloud project's bill, separate from those 200 Colab units. Even with a [GPU quota](https://docs.cloud.google.com/compute/resource-usage), the data center needs to have a card available.
 
 ## Google Flow && Flow Music
 
 - [Google Flow](https://labs.google/fx/tools/flow)
+- [Google Flow Music](https://www.flowmusic.app/)
 
-I haven't really used this much myself (jk), so I'll just give a quick rundown of the quotas.
+### Get the Still Right Before You Pay to Make It Move
 
-Currently, Flow gives you 50 free credits per day, and Pro adds an extra 1,000 credits per month.
+One idea from the comments that I really liked: ask AGY to spell out what's in the frame and what the character is doing, then take that prompt to Gemini on the web or to Flow to generate the image.
 
-Taking Veo 3.1 Lite at 720p as an example, each generation costs 10 credits—that's 5 free generations per day, plus another 100 generations per month from Pro's bonus credits.
+One reply said images in Flow were free. Another said they'd definitely hit a daily limit.
 
-If you used them all every single day over a 30-day month, that's 250 generations. If every clip is 8 seconds long, you'd theoretically get about 33 minutes of raw footage.
+I looked it up. They're both right.
 
-Now, how much of that generated footage is actually usable—that's another story (haha).
+[Generating and upscaling images in Flow currently costs zero credits](https://support.google.com/flow/answer/16729550?hl=en), but each model has limits. On Pro, Nano Banana 3 allows up to 150 native 1K images or 75 native 2K images per day. The 24-hour clock starts with your first generation on that model or shared pool. Don't wait up for midnight.
 
-There's also Flow Music for music generation—Pro gets 10,000 music credits per month, separate from video credits
+Video uses [Flow credits](https://support.google.com/flow/answer/16526234?hl=en). You get 50 a day, plus another 1,000 a month with Pro. I paid 10 credits for an eight-second 720p animation with Veo 3.1 Lite.
 
-I haven't really played around with either of these yet—I'll probably dig into them later when I need a game promo video or some music assets.
+At that rate, using every credit over a 30-day month would get you 250 clips. That's 33 minutes and 20 seconds!
+
+I'm making the next animated blog episode now, with 6.3 Astra helping me write the prompts.
+
+In this round for the full video, my balance went from 1,040 to 850. One clip never made it back to my computer, and I ended up scrapping a bunch of the 18 I did get. So much for how easy it is to make a good video with AI.
+
+### Can I Have AI Generate a Batch of Clips?
+
+The same person who recommended Colab MCP also pointed me to [gflow-cli](https://github.com/ffroliva/gflow-cli). It has a CLI and an MCP server. You can queue shots for one project, submit them one at a time and download the results.
+
+Unlike Google's own Colab CLI, this is a community project. Checking my balance worked, but I stopped when I got an unusual activity warning while submitting a video. I went back to the Flow website to generate the character animation.
+
+Music worked, though. Once I had a version with Flow Music support, I could [generate a score from the command line](https://ffroliva.github.io/gflow-cli/docs/USAGE/#gflow-audio-generate). Anyone with the link can listen to tracks generated this way, so don't upload anything you'd rather keep private.
+
+### Flow Music Finally Gets More Than Two Lines
+
+Google AI Pro includes [Flow Music Plus](https://www.flowmusic.app/pricing), with 10,000 music credits a month. Those are separate from the video credits.
+
+[Lyria 4](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/), which came up in the comments, is rolling out too. Getting Plus credits and being able to pick Lyria 4 are two different things. Check your model menu first.
+
+For my first attempt at scoring the test clip, I wanted one cue for working late at the computer, one for solving a puzzle in the game and another for the moment it all clicks. Two versions each. Six tracks, 30 credits.
+
+They sounded fine on their own. When I put them back under the animation, all I could hear was how often I was changing the music. The whole thing was barely half a minute long.
+
+And even though the prompt literally said `no vocals, no lyrics`, one of the tracks started singing at me. Hey, I haven't even recorded my own lines yet!
+
+When I went back for longer pieces, I kept the three notes from the original prompt: D, E, A. Piano for the late-night writing, a music box in the game and a little more room for dialogue.
+
+The current cut runs a little over eight minutes and uses three tracks in all. Right before the penny drops, the music stops for a moment. And when we come back to that desk at the very end, the opening theme comes back with us.
 
 ## Gemini Notebook (NotebookLM)
 
 - [Gemini Notebook](https://notebook.google/)
-    
 
 For students, this might actually stay useful longer than a lot of the stuff above (jk).
 
@@ -249,7 +301,7 @@ I haven't used it much myself yet either, though finals review is coming up soon
 
 Lastly, don't forget that Google AI Pro is itself a Google One subscription.
 
-The standard Pro plan currently shown on the official site includes 5TB of cloud storage, shared across Google Drive, Google Photos, and Gmail—check your account for your exact allowance.
+On the 5 TB plan, the space covers Google Drive, Google Photos and Gmail. The [Google AI Pro benefits page](https://support.google.com/googleone/answer/14534406?hl=en) now lists both 5 TB and 10 TB, so check which plan you bought.
 
 Compared to just storing photos and random files, 5TB actually opens up some pretty fun use cases if you run your own servers or juggle lots of dev projects.
 
@@ -282,29 +334,19 @@ You could even drop project files in there and try importing them into AI Studio
 
 ### Other Perks
 
-There are also a few perks I don't currently have access to, such as YouTube Premium Lite, Google Home Premium, and Google Health Premium offered in certain plans and regions, plus Gemini features inside Gmail and Google Docs, and Google Voice virtual numbers for US-region Google accounts.
+Someone spoke highly of YouTube Premium Lite, so I checked again. [Certain paid Pro plans](https://support.google.com/googleone/answer/14534406?hl=en) automatically include an individual Lite membership. You get fewer ads on most regular videos, but you may still see them on music, Shorts, and while searching or browsing. YouTube Music Premium isn't included.
 
-I won't go into detail on those—if you're interested, you can check your own Google One benefits page, since what's claimable varies a lot by region.
+Google Home Premium and Google Health Premium depend on your region and devices. As for that [free US Google Voice number](https://support.google.com/voice/answer/9249103?hl=en) I mentioned before, Voice has a free version of its own. You don't need Pro for that.
 
 [Google AI Subscription Perks Comparison](https://gemini.google/subscriptions/)
 
 ## Family Group
 
-If you have close friends, other accounts that meet the family group requirements, or actual family members (jk), once your main account has Pro or higher, it's worth looking into family sharing.
+You can add up to five eligible family members living in the same country or region. There's a big difference between “six people can use it” and “everyone gets their own allowance.”
 
-You can share eligible subscription benefits with up to 5 other family group members.
-
-That said, being in a family group doesn't mean everyone gets the exact same full set of perks.
-
-A few things to keep in mind right now:
-
-- Google One cloud storage is shared across the group
-- AGY's quota also has sharing limits
-- Family group members cannot separately claim the primary subscriber account's $10 monthly credit
-- Flow subscription credits have a shared family pool, separate from each account's own daily free credits
-- Usage quotas for the Gemini App and AI Studio are calculated per account
-
-[Google One Family Sharing Guide](https://support.google.com/googleone/answer/9004015?hl=en)
+- You share Google One storage, but your family doesn't automatically get to see your files.
+- The [family sharing guide](https://support.google.com/googleone/answer/9004015?hl=en) specifically mentions Flow and Antigravity. Some limits apply to the whole family, so don't multiply those 1,000 credits by six.
+- The family manager gets the [Colab compute allowance](https://support.google.com/googleone/answer/14534406?hl=en). The paid Google Developer Program benefit isn't shared either. The other five people don't each get $10.
 
 # Wrapping Up
 

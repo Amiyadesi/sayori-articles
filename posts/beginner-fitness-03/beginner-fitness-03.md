@@ -530,3 +530,5 @@ UP主：Gummy桃姨
 - [NHS：力量与柔韧性训练](https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/)
     
 - [美国心脏协会：力量与抗阻训练](https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/strength-and-resistance-training-exercise)
+
+下一篇：[[beginner-fitness-04|新手健身教学——健康饮食]]

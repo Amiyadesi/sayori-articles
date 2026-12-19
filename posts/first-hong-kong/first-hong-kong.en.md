@@ -2,9 +2,9 @@
 title: My First Trip to Hong Kong — A Record of Opening Accounts in August
 published: 2026-08-21
 created: 2026-08-16
-updated: 2026-09-11
-lastEdited: 2026-09-11
-updateCount: 1
+updated: 2026-12-15
+lastEdited: 2026-12-15
+updateCount: 2
 description: A record of opening bank accounts, getting phone service, setting up a Hong Kong iPhone, visiting sights, and eating in Hong Kong for the first time.
 image: ""
 tags: ["Summer 2026","Travel & Life","Growth Reflection"]
@@ -41,7 +41,8 @@ I registered for ZA on the bus to the hotel. ~~It was still under review at the 
 
 The site owner's ZA referral code is `A29WB2`. Registering with it gives you several benefits, including coupons worth 1K HKD. After completing a few tasks, such as linking WeChat Pay HK, you can also get offers like a 100 HKD rebate coupon for 10 HKD.
 
-I recommend not opening an investment account. To trade Hong Kong or US stocks, your source of funds needs to be outside mainland China, which most people probably do not have. {{Of course, if you do, pretend I never said that.}}
+~~I recommend not opening an investment account. To trade Hong Kong or US stocks, your source of funds needs to be outside mainland China, which most people probably do not have. {{Of course, if you do, pretend I never said that.}}~~
+Well, I played myself. All my referral rewards came in the form of shares, and I can't claim any of them because I didn't open the account.
 
 ZA lets you choose the “Most Exciting” plan. The other “Most Motivating” plan has steadier rewards, but it requires an investment account, bringing us back to the condition above. “Most Motivating” pays out stocks, which are relatively stable; “Most Exciting” gives you more lottery draws.
 
@@ -57,13 +58,15 @@ The card appears in the app on the first day, which makes it look as if you can 
 
 You need to keep more than 10,000 HKD in the account to waive the management fee. Otherwise, there is a 100 HKD monthly maintenance fee, starting from the month after activation and calculated from the average balance over three months. It is best to deposit 10,000 HKD during the activation month so the fee stays waived. Hong Kong banks also offer relatively high fixed-deposit rates, so the money can earn a little interest while it sits there.
 
+With over HKD 100,000 on deposit, you can try applying for the HSBC Pulse credit card. It's a favorite for cash back, though you have to sign up for the offers yourself. The limit is usually split 80/20 between HKD and CNY, but you can request a different split. At the lowest tier it's around 10,000. The first year's fee is waived, and after that you can call and ask for a waiver.
+
 ### Ant
 
 You can register through Alipay HK. You still need your ID card and Home Return Permit. You can set a personal transfer limit and take part in some small Alipay promotions.
 
 ### Xiangxiang
 
-This is another virtual bank similar to ZA, with convenient securities trading. But if you are not interested in all that and do not want another account to maintain, you can skip it. I did.
+This is another virtual bank like ZA, with convenient securities trading. If you're not interested and don't want another account to look after, you can skip it. I did. Now they also ask for proof of substantial assets, which makes signing up a bit of a hassle.
 
 ### Bank of China
 
@@ -73,13 +76,13 @@ I left disappointed. Bank of China has an incredible number of promotions. As on
 
 ### Hang Seng
 
-I heard Hang Seng is similar to HSBC and can also issue a physical Visa card. The minimum balance for waiving the management fee seems to be around 5,000 HKD. Its exchange rates may be slightly worse than HSBC's. Since I already had the HSBC blue lion card, I could not be bothered to apply.
+I hear Hang Seng is similar to HSBC and can also issue a physical Visa card. As for the management fee, ~~I thought you needed a balance of about HKD 5,000 to get it waived~~ there's no fee. Its exchange rates may be slightly worse than HSBC's. I already had the HSBC blue lion card, so ~~I couldn't be bothered to apply~~ actually, it looks pretty good. Should've applied while I was there.
 
 ### Other Accounts and Services
 
 I also planned to use a Hong Kong IP to apply for Stripe and Oracle Cloud, following [this detailed guide to opening a personal Stripe account online with a Hong Kong card](https://linux.do/t/topic/1808536). I have already completed the HKD account setup for Payoneer.
 
-Stripe requires a passport, but I forgot to bring mine this time. I registered anyway and got restricted; I will see whether I can fix it after returning to mainland China.
+Stripe requires a passport, but I forgot to bring mine this time. I registered anyway and got restricted. ~~I'll see if I can sort it out when I get back to the mainland.~~ I finally got it sorted! If you'd like to support me, here's the sponsorship page: [https://blog.sayori.org/sponsor/](https://blog.sayori.org/sponsor/)
 
 The Oracle Cloud attempt also failed, so I did not manage to open that account during this trip.
 
@@ -120,6 +123,8 @@ CSL failed to register WhatsApp, but the 3HK eSIM worked. Later I also registere
 ~~A few days after registering WhatsApp, I received a risk-control notice. It was solvable by following customer service's instructions. At first they asked me to use a verification code, but for some reason the code did not work, so I had to scan a QR code. It finally verified successfully.~~
 
 It later turned out to be a scam. They were trying to link my WhatsApp account to their computer, sending all sorts of domains and tricking me into letting them log in remotely. Luckily, my accounts were brand-new and had no contacts... Still got scammed pretty badly, though...
+
+So far, the best part of having this phone is the built-in eSIM support. I've already installed several eSIMs. It's also pretty easy to register Apple IDs in regions with lower prices, like Türkiye.
 
 # Travel, Food, and Sights
 
