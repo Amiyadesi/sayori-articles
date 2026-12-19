@@ -532,3 +532,5 @@ Afinal, o exercício é só uma parte de todo o processo — o que comer, como c
 - [NHS: Treino de força e flexibilidade](https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/)
     
 - [American Heart Association: Treino de força e resistência](https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/strength-and-resistance-training-exercise)
+
+Próximo artigo: [[beginner-fitness-04|Guia de treino para iniciantes — Alimentação saudável]]

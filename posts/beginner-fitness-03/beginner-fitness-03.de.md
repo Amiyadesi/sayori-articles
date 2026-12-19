@@ -532,3 +532,5 @@ Schließlich ist das Training selbst nur ein Teil des Ganzen – was und wie man
 - [NHS: Kraft- und Beweglichkeitstraining](https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/)
     
 - [American Heart Association: Kraft- und Widerstandstraining](https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/strength-and-resistance-training-exercise)
+
+Nächster Artikel: [[beginner-fitness-04|Anfänger-Fitness-Leitfaden – Gesunde Ernährung]]

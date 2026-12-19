@@ -532,3 +532,5 @@ translationKey: "posts/beginner-fitness-03/beginner-fitness-03"
 - [NHS：筋力と柔軟性トレーニング](https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/)
     
 - [アメリカ心臓協会：筋力・レジスタンストレーニング](https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/strength-and-resistance-training-exercise)
+
+次の記事：[[beginner-fitness-04|初心者向け筋トレ講座——健康的な食事]]

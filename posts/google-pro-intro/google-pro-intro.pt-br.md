@@ -4,8 +4,8 @@ published: 2026-12-15
 created: 2026-12-15
 updated: 2026-12-15
 lastEdited: 2026-12-15
-updateCount: 0
-description: "Garanti o plano na Black Friday — do combo Neon-Dragão, GPU grátis e 10 dólares mensais em créditos de API até fazer a IA pedir servidores na nuvem sozinha, veja quantos benefícios do Google AI Pro comprado na Black Friday ainda estão sem uso"
+updateCount: 1
+description: "Assinei o Google AI Pro na Black Friday. Além do Gemini e do combo Neon-Dragão, tem 200 CU por mês no Colab, créditos para desenvolvedores e o Flow. Segui as dicas dos comentários para animar e musicar o próximo vídeo e descobri como usar aqueles US$ 10."
 image: ""
 tags:
   - Google
@@ -26,7 +26,14 @@ Afinal, estamos falando do Google, né? A maior gigante de tecnologia que não f
 
 Claro, no fim das contas tudo depende de você realmente precisar dessas coisas. O objetivo é que os benefícios sirvam a você, e não você virar refém das cotas (risos).
 
-Abaixo está o retrato de 15 de dezembro
+Escrevi a primeira versão em 15 de dezembro. Depois que publiquei [o primeiro vídeo](https://www.bilibili.com/video/BV11pmoz6E2A), alguém comentou que, com tanta coisa no pacote do Google, não dá nem pra achar todas as cotas, quanto mais gastar tudo.
+
+Eu já ia responder que tinha procurado direitinho. Até do Flow Music eu falei!
+
+Voltei pra conferir. É. Duas linhas.
+
+Como eu já precisava de animação e trilha sonora pro próximo vídeo, resolvi testar as sugestões de vocês. Incluí aqui o que descobri e as respostas às perguntas mais frequentes dos comentários.
+
 # Conhecendo os benefícios
 
 ## Gemini Web && Antigravity
@@ -38,13 +45,13 @@ Esses dois todo mundo já conhece bem (risos). Na versão web dá para gerar ima
 
 Vamos falar brevemente sobre as cotas.
 
-Atualmente, o Gemini usa um sistema de cotas baseado no consumo real de computação, com uma cota que renova a cada 5 horas e um limite total semanal. Essa cota até que é bem generosa, tanto que tem gente tentando conectar a versão web via MCP e ferramentas locais para usar como ambiente de desenvolvimento reserva (brincadeira).
+No [site e no app do Gemini](https://support.google.com/gemini/answer/16275805?hl=zh-Hans), o consumo varia com o modelo, a complexidade da tarefa e o tamanho da conversa. A cota se renova a cada cinco horas até atingir o limite semanal. Dá pra acompanhar em Configurações → Limites de uso.
 
-Quanto ao Antigravity — que o pessoal costuma chamar de AGY —, ele também tem cota de 5 horas e cota semanal. Além dos modelos próprios do Google, dá para usar outros modelos como o Claude, mas a cota é minúscula, praticamente só um brinde: convertendo por alto o limite semanal do Claude Opus em consumo de API, dá algo em torno de 5 dólares.
+No [Antigravity](https://antigravity.google/docs/plans), o famoso AGY, o Pro pago também tem limites de cinco horas e semanais. Além dos modelos do Google, dá pra usar o Claude e outros, mas a cota do Claude é quase um brinde. Pelas minhas contas, equivale a uns US$ 5 e, mesmo no Ultra 20x, só a uns US$ 50.
 
-Segundo testes práticos de alguns usuários da comunidade, a cota semanal do Pro equivale a mais ou menos 3 cotas completas de 5 horas
+Já vi gente na comunidade estimar que a cota semanal do Pro equivale a umas três cotas completas de cinco horas, cerca de US$ 120.
 
-No meu uso prático no CLI, eu basicamente vou de combo Neon-Dragão (brincadeira): o Gemini Neon comandando o GPT Sol/Astra. É só pedir para o agy cli chamar o codex cli para implementar que ele mesmo abre e acompanha tudo, ou então dá para pedir para ele ajustar o próprio modo de orquestração, deixando o Gemini como orquestrador e o GPT como executor, algo nessa linha.
+No terminal, costumo usar o combo Neon-Dragão: o Gemini Neon comanda o GPT Sol/Astra. Basta dizer à CLI do AGY “pede pra CLI do Codex implementar isso” e ela inicia e acompanha o trabalho. Também dá pra pedir que ajuste a própria coordenação do AGY: o Gemini organiza, o GPT executa.
 
 Antes da era 6.3, essa combinação funcionava muito bem e ainda economizava bastante cota; depois que o grandioso 6.3 chegou, nem precisa mais de toda essa gambiarra (brincadeira).
 
@@ -52,13 +59,27 @@ Já deixar o próprio Neon mexer no código... na verdade, ele não manda muito 
 
 Por isso, ainda prefiro usá-lo para tarefas mais abertas e exploratórias, como um parceiro de criatividade e estética.
 
-### Benefício de clientes de terceiros no plano Ultra
+### Onde mais o Gemini se esconde?
 
-Aliás, o Google finalmente liberou para os assinantes Ultra o acesso aos benefícios da assinatura em clientes de terceiros: agora dá para fazer login direto com a conta Google em clientes compatíveis como Hermes, OpenClaw e OpenCode para usar o Gemini.
+Algumas dessas ferramentas funcionam mesmo sem o Pro. Os recursos dependem da região e da conta.
 
-Antes, usar proxy reverso fazia perder o acesso ao AGY com muita facilidade — na primeira vez ainda dava para pedir desculpas e recuperar, mas na segunda era banimento permanente.
+Digamos que eu queira fazer uma página de divulgação pra um jogo. Posso perguntar no [Modo IA da Busca do Google](https://support.google.com/websearch/answer/16011537?hl=zh-Hans) como outras pessoas fazem. Depois que abri um monte de abas e bateu a preguiça de copiar tudo, é só selecionar as que quero comparar e mostrar pro [Gemini no Chrome](https://support.google.com/chrome/answer/16283624?hl=zh-Hans).
 
-É muito bom ver isso finalmente liberado de forma oficial, e o próprio AGY também vem melhorando constantemente. Que raiva, quando será que isso desce para o Pro, hein? (brincadeira)
+Pra ter uma ideia de como a minha página ficaria, dá pra brincar com o [Stitch](https://stitch.google.com/) do Google Labs. Parece mais divertido que mandar o Neon já sair programando o frontend.
+
+Também dá pra chamar o Gemini direto no [Gmail, Documentos, Planilhas e Apresentações](https://support.google.com/drive/answer/13952129?hl=zh-Hans). O que mais gosto no [Gemini Live](https://support.google.com/gemini/answer/15274899?hl=zh-Hans) do celular é que, se eu nem souber o nome de uma coisa, basta apontar a câmera.
+
+O Gemini Agent que mencionaram nos comentários ainda não chegou pra mim. Quando eu conseguir botar o bichinho pra trabalhar, volto aqui pra contar.
+
+Segundo um comentário, cada serviço teria sua própria cota. Achei os limites de cada um, mas nenhuma tabela explicando exatamente o que é descontado de onde. O Google tem tanta coisa que fica tudo espalhado mesmo.
+
+Uma certeza: desde 18 de junho de 2026, a [antiga Gemini CLI](https://github.com/google-gemini/gemini-cli/discussions/28017) não atende mais solicitações de contas pessoais gratuitas, Pro ou Ultra. Pra usar a assinatura pessoal no terminal, agora é pela Antigravity CLI. Usar sua própria chave de API é outra história.
+
+### Clientes de terceiros no Ultra
+
+Com o Ultra, dá pra entrar com o Google em clientes compatíveis como Hermes, OpenClaw e OpenCode e usar o Gemini. Isso é diferente de montar um proxy reverso com as credenciais do AGY, o que pode levar à suspensão do acesso ao AGY.
+
+Poxa, quando vão liberar esse login em aplicativos de terceiros pro Pro?
 
 [FAQ oficial do Antigravity](https://antigravity.google/docs/faq/)
 
@@ -75,19 +96,25 @@ Em resumo: se a placa de vídeo do seu computador não dá conta, ou se você n�
 
 ### Google Colab
 
-Em setembro de 2026, o Google integrou os benefícios pagos do Colab às assinaturas do Google AI. Atualmente, as cotas de cada plano são as seguintes:
+Em setembro de 2026, o Google começou a incluir os benefícios pagos do Colab nos planos de IA. A quantidade mensal ficou assim:
 
 |Assinatura|Unidades de computação mensais|
 |---|---|
-|Google AI Plus|50 CU|
-|Google AI Pro|200 CU|
-|Google AI Ultra|2000 CU|
+|[Google AI Plus](https://support.google.com/googleone/answer/16882689?hl=en)|50 CU|
+|[Google AI Pro](https://support.google.com/googleone/answer/14534406?hl=en)|200 CU|
+|[Google AI Ultra](https://support.google.com/googleone/answer/16286513?hl=en)|1.000 ou 2.000 CU, dependendo do plano|
 
 CU significa Compute Unit (unidade de computação). Cada GPU consome uma quantidade diferente de CU por hora, então esses 200 CU não equivalem a 200 horas.
 
 Você pode conferir a taxa exata de consumo por hora depois de conectar ao ambiente de execução.
 
 Por exemplo, se um ambiente consome 2 CU por hora, então 200 CU equivalem a 100 horas de execução.
+
+Uma pessoa perguntou por que eu dizia que as unidades chegam todo mês se o Gemini tinha falado em 90 dias.
+
+**Você recebe todo mês. Os 90 dias são a validade.** Segundo as [perguntas frequentes do Colab](https://research.google.com/colaboratory/faq.html), a data mensal depende de quando o benefício foi ativado. A [página de preços](https://colab.research.google.com/signup) informa a validade à parte. Não precisa torrar o saldo do mês passado até o fim deste, nem esperar três meses pra receber de novo.
+
+Assinou o Pro e viu 0 CU? Confira a conta no canto superior direito do Colab e depois Configurações → Assinatura. O teste grátis do Google One não dá essas unidades. No grupo familiar, confira a conta do administrador. O Colab pago também precisa estar disponível na sua região. Ter acesso ao Gemini não garante o benefício.
 
 E para que usar isso? Há um monte de possibilidades:
 
@@ -99,7 +126,6 @@ E para que usar isso? Há um monte de possibilidades:
 - Usar o MinerU para extrair e analisar documentos PDF complexos
 - Usar o ComfyUI para gerar imagens na nuvem
 - Fazer experimentos de machine learning
-    
 
 Ultimamente tenho mexido bastante com TTS e RVC, então esse poder de computação tem sido bem útil para mim.
 
@@ -111,28 +137,22 @@ Além disso, para quem só precisa de GPU de vez em quando, usar o poder de proc
 
 Claro, ter que abrir o navegador, escrever código, configurar o ambiente e baixar os resultados manualmente toda vez acaba sendo bem trabalhoso.
 
-Por isso, há outra ideia que achei bem interessante: instalar o Colab CLI no Linux ou conectá-lo via MCP para deixar seu próprio AI Agent controlar o Colab. Se você usa Windows, também dá para testar instalando no WSL.
+Se já existe uma [CLI do Colab](https://github.com/googlecolab/google-colab-cli), por que não deixar o agente local pedir a máquina? A CLI oficial funciona no Linux e no macOS. No Windows, uso o WSL.
 
-- [Google Colab CLI](https://github.com/googlecolab/google-colab-cli)
-- [Google Colab MCP](https://github.com/googlecolab/colab-mcp)
+Depois de instalar, rode `colab usage` pra ver o saldo e o consumo por hora. Quando tiver algo pra executar, peça uma máquina:
 
-O CLI oficial já suporta criar ambientes de execução:
-
-```
-colab new
+```bash
+colab new -s demo --gpu T4
+colab status -s demo
 ```
 
-Também dá para especificar a GPU:
+A T4 é o modelo solicitado. Conseguir uma depende da disponibilidade. Primeiro baixe os resultados e depois libere a máquina com `colab stop -s demo`.
 
-```
-colab new --gpu T4
-```
+Uma dica dos comentários foi o [servidor MCP do Colab da comunidade](https://github.com/amgallego8/Colab-MCP). Pra editar o notebook com a IA célula por célula, dá pra testar [o oficial](https://github.com/googlecolab/colab-mcp). Eu queria escrever um script localmente, mandar rodar lá e trazer os arquivos de volta. O da comunidade chama diretamente a CLI acima. Perfeito pra mim.
 
-Assim, em teoria, você pode mandar o AGY ou o Codex local requisitar uma máquina na nuvem por conta própria, configurar o ambiente, rodar o modelo, trazer o resultado de volta e liberar a máquina em seguida.
+Na animação, eu queria recortar a mão que segura a caneta pra que o traço que eu acrescentasse passasse por trás dela. Já tinha conectado o MCP e consultado o saldo quando troquei a tomada. Adeus, recorte.
 
-E nem precisa ser algo ligado a IA: processamento comum de dados, ambientes temporários de teste e coisas do tipo também podem ser jogados para lá.
-
-Ainda não consegui fazer esse fluxo automatizado rodar do começo ao fim, mas já parece muito mais divertido do que ficar mexendo na página web toda vez (risos).
+Ou seja, o que a IA fez no Colab desta vez foi consultar quanto poder de processamento eu tinha. Não ligamos uma GPU sequer.
 
 É claro que o Colab não é um VPS, então não espere usá-lo para hospedar sites, proxies ou serviços que precisem ficar 24 horas no ar. Os ambientes de execução têm tempo de vida limitado, então lembre-se de salvar seus dados importantes a tempo.
 
@@ -140,7 +160,7 @@ Ainda não consegui fazer esse fluxo automatizado rodar do começo ao fim, mas j
 
 Esse aqui é ainda mais interessante, porque mesmo sem assinar o Google AI Pro você já pode usar o poder computacional gratuito do Kaggle.
 
-Os recursos gratuitos mais comuns atualmente são:
+Estas são as opções que eu costumava ver no Kaggle. Pra saber quais estão disponíveis agora, confira a lista Accelerator no seu notebook.
 
 |Hardware|Especificações|
 |---|---|
@@ -163,10 +183,10 @@ Além disso, o Kaggle tem um benefício integrado bem curioso:
 
 Dá para vincular sua assinatura do Colab no Kaggle Notebook indo em File → Link to Colab, e essas horas extras não consomem os CUs do Colab.
 
-Porém, essa promoção foi lançada originalmente para o Colab Pro e o Pro+; ainda não confirmei se os benefícios do Colab incluídos no Google AI Pro também dão direito a esse bônus.
+Alguém comentou que, ao entrar no Kaggle com uma assinatura reconhecida do Google AI Pro, a cota semanal de GPU poderia passar de 30 pra 45 horas.
 
-[Anúncio oficial da campanha](https://www.kaggle.com/blog/level-up-your-compute-more-gpu-hours-on-kaggle-wit/)
-
+As 15 horas extras batem. Só que o [anúncio do Kaggle](https://www.kaggle.com/blog/level-up-your-compute-more-gpu-hours-on-kaggle-wit) fala especificamente das assinaturas avulsas do Colab Pro e Pro+. Testei só com o Google AI Pro e não aumentou. Olha a cota que apareceu quando entrei com a conta administradora do plano:
+![[Pasted image 20261219165753.png]]
 Para quem não quer gastar dinheiro, dá perfeitamente para começar explorando o Kaggle e só pensar nos recursos pagos do Colab se realmente faltar fôlego.
 
 ## Google AI Studio && Google Cloud
@@ -180,59 +200,91 @@ Aqui você também pode ajustar vários parâmetros do modelo, definir o System 
 
 Além disso, dá para gerar uma Gemini API Key para integrar o Gemini aos seus programas — embora a cota da chave no nível gratuito seja bem sofrida, ela melhora bastante depois de ativar o faturamento pago.
 
-O Google AI Pro também oferece limites gratuitos mais altos para alguns modelos e recursos no AI Studio; no mínimo, para conversar sobra muito, e tem gente que até faz proxy reverso para programar, já que aqui é menos provável tomar ban.
+[O limite diário maior dos modelos no Playground do AI Studio com o Pro](https://discuss.ai.google.dev/t/daily-usage-limits-for-models-in-ai-studio/185935) vale principalmente pro uso gratuito. Se você vincular uma chave de API à conversa ou usá-la num programa seu, passam a valer a cota e a cobrança do projeto ao qual a chave pertence.
 
-### 10 dólares por mês em créditos de API
+Também perguntaram sobre Hong Kong. O AGY já foi liberado por lá, mas Hong Kong ainda não aparece na [lista de regiões do AI Studio e da API Gemini](https://ai.google.dev/gemini-api/docs/available-regions). Se o interesse é a API, confira a lista antes de assinar.
 
-E, pelos benefícios do Google Developer Program, ainda dá para resgatar 10 dólares em créditos todo mês.
+### Dá pra usar os US$ 10 mensais pra rodar modelos?
 
-- [Google Developer Program](https://developers.google.com/program)
-- [Detalhes dos benefícios para desenvolvedores](https://developers.google.com/profile/help/benefits)
+Dá! Até eu tinha respondido nos comentários que os créditos não serviam pra isso. Logo me lembraram que depende de quais créditos a gente está falando.
 
-Mas atenção: atualmente, resgatar esses créditos envolve ativar uma conta de faturamento no Google Cloud.
+- Os [US$ 300 de teste](https://ai.google.dev/gemini-api/docs/billing#cloud-credits) pra novos usuários do Google Cloud não cobrem mais a API Gemini nem o AI Studio.
+- Os **US$ 10 mensais do Google Developer Program** incluídos no Google AI Pro cobrem o uso elegível da API Gemini e de outros serviços do Google Cloud.
 
-Pelo que eu soube, algumas contas precisam fazer um pagamento antecipado de 5 dólares (normalmente não reembolsável), e também tem quem esbarre numa exigência de verificação pós-paga de 30 dólares — tipo a conta da região do Japão do dono do site, que ou deposita 800 ienes ou deposita 5000 ienes (zoeira)
+Na [página de benefícios para desenvolvedores](https://me.developers.google.com/benefits), escolha uma conta do Cloud Billing. Se ativou o benefício pela primeira vez no dia 15, confira de novo no dia 15 do mês seguinte. Não precisa acordar de madrugada no dia 1º pra ver se o Google já pagou.
 
-Então vai depender da sua conta e de você topar ou não desembolsar um valor antes só para pegar esses 10 dólares mensais de crédito.
+Segundo o [guia de benefícios](https://developers.google.com/profile/help/benefits), cada crédito vale por um ano a partir da concessão. Marque `Always use this billing account` pra receber os próximos automaticamente nessa conta. Senão, é preciso resgatar todo mês. Depois de aplicados, os créditos não podem mudar de conta.
 
-Principalmente para quem já cadastrou cartão: dê uma boa olhada na forma de cobrança para não acabar saindo no prejuízo tentando aproveitar um benefício (brincadeira).
+### Se é presente, por que eu tenho que pagar antes?
 
-Os alertas de orçamento do Google Cloud também não funcionam como um teto rígido de gastos, então vale ficar de olho ao chamar a API.
+Na minha conta japonesa apareceram duas opções: 800 e 5.000 ienes. Nos comentários teve gente que viu US$ 5 e gente que viu US$ 50. Antes de depositar o mesmo valor que outra pessoa, leia o que aparece na sua tela.
 
-### Dando sobrevida ao AGY
+**Prepay, pré-pago.** Pra usar a API Gemini paga é preciso fazer uma recarga. Com saldo pré-pago positivo, os créditos promocionais aplicáveis são consumidos primeiro. Se o saldo zerar, nem os US$ 10 que sobraram podem ser usados. Em geral, recargas não são reembolsáveis, mas quem atende aos requisitos e muda pro pós-pago recebe de volta o saldo restante. [Cobrança da API Gemini](https://ai.google.dev/gemini-api/docs/billing#cloud-credits-prepay)
 
-Se você resgatar esses créditos, existe ainda um uso bem interessante para eles.
+**Postpay, pós-pago.** Algumas contas exigem um pagamento de verificação na ativação. O valor varia conforme o país e a moeda. Segundo o [Cloud Billing](https://docs.cloud.google.com/billing/docs/how-to/payment-methods), a parte não utilizada desse pagamento é reembolsável no encerramento da conta de faturamento. Um valor bloqueado no cartão não volta necessariamente sozinho em poucos dias. Na época dos US$ 10, consegui um reembolso uma vez.
 
-Atualmente o Antigravity já suporta usar sua própria Gemini API Key, então depois que a cota da assinatura do AGY acabar, ainda dá para tentar trocar para a sua própria Key e usar esses 10 dólares mensais de crédito bônus para continuar desenvolvendo
+Na China continental, hoje é relativamente fácil pedir um Visa ou Mastercard no China Merchants Bank. O Bank of China também ofereceu há pouco a solicitação gratuita do cartão 2233. Um cartão de criptomoedas pode sair mais rápido, mas costuma ser instável e exigir identidade e passaporte na verificação. Se puder ir a Hong Kong, veja [[first-hong-kong|meu relato sobre abrir contas por lá]].
 
-Fora isso, se você precisa desenvolver aplicativos de IA ou criar scripts de automação, também pode usar esses créditos diretamente.
+### E dá pra dar uma sobrevida ao AGY?
 
-10 dólares por mês não é uma fortuna, mas também não é pouco — especialmente quando você usa modelos mais baratos para tarefas simples.
+Dá, mas veja primeiro a qual projeto pertence a chave e se o projeto está vinculado à conta de faturamento que recebeu os créditos.
 
-[Preços da API do Gemini](https://ai.google.dev/gemini-api/docs/pricing)
+[O AGY aceita sua própria chave da API Gemini](https://antigravity.google/docs/plans) nas conversas locais. Valem os [preços da API Gemini](https://ai.google.dev/gemini-api/docs/pricing), então, quando os créditos acabarem, o dinheiro pode sair do seu bolso. Os US$ 10 não são uma barra de vida extra pro AGY todo mês.
+
+Eu mandaria só uma frase e esperaria aparecerem na fatura o consumo e o desconto antes de soltar o agente. Um simples [alerta de orçamento](https://docs.cloud.google.com/billing/docs/how-to/budgets) avisa quando chega a US$ 10, mas não interrompe o serviço.
+
+Também lembraram que o próprio Google Cloud permite criar máquinas com [gcloud](https://cloud.google.com/sdk/docs/overview) ou uma API. A cobrança vai pro projeto na nuvem, separada das 200 CU do Colab. Mesmo com [cota de GPU](https://docs.cloud.google.com/compute/resource-usage), é preciso ter placa disponível no data center.
 
 ## Google Flow && Flow Music
 
 - [Google Flow](https://labs.google/fx/tools/flow)
+- [Google Flow Music](https://www.flowmusic.app/)
 
-Esse aqui eu na verdade mal usei (brincadeira), então vou só resumir rapidinho como funcionam as cotas.
+### Acerte a imagem primeiro, pague pra animar depois
 
-Atualmente, o Flow oferece 50 pontos gratuitos por dia, e o plano Pro ainda inclui 1000 pontos extras por mês.
+Gostei de uma dica dos comentários: peça ao AGY uma descrição detalhada da cena e do que o personagem faz. Depois leve o prompt pro Gemini na web ou pro Flow e gere a imagem.
 
-Tomando como exemplo um vídeo em 720p no Veo 3.1 Lite, cada geração consome 10 pontos — ou seja, dá para gerar 5 vídeos grátis por dia, e os pontos extras do Pro rendem mais 100 gerações por mês.
+Uma resposta dizia que gerar imagens no Flow era grátis. Outra dizia que, no uso real, havia um limite diário.
 
-Se você usar tudo todos os dias, num mês de 30 dias são 250 gerações; gerando vídeos de 8 segundos em todas elas, em teoria isso dá cerca de 33 minutos de material bruto.
+Fui olhar. As duas estavam certas.
 
-Agora, quanto desse material gerado vai realmente prestar já é outra história (risos).
+[Gerar e ampliar imagens no Flow custa zero créditos no momento](https://support.google.com/flow/answer/16729550?hl=en), mas há limites por modelo. Com o Pro, o Nano Banana 3 permite até 150 imagens nativas em 1K ou 75 em 2K por dia. As 24 horas contam da primeira geração com o modelo ou grupo de cota compartilhada. Não precisa esperar a meia-noite.
 
-Além disso, tem também o Flow Music para geração de música: o Pro tem 10000 pontos de música por mês, separados dos pontos de vídeo
+Vídeo usa [créditos do Flow](https://support.google.com/flow/answer/16526234?hl=en) à parte. São 50 por dia e mais 1.000 por mês no Pro. Gastei 10 créditos pra gerar oito segundos de animação em 720p com o Veo 3.1 Lite.
 
-Eu mesmo ainda não testei muito esses dois; mais para frente, quando precisar fazer trailers de jogos ou trilhas musicais, vou lá fuçar para ver como é.
+Nesse preço, gastando tudo todo dia, em 30 dias daria pra fazer 250 clipes. São 33 minutos e 20 segundos!
+
+Estou fazendo o próximo episódio animado do blog com o 6.3 Astra me ajudando a escrever os prompts.
+
+Nesta rodada pro vídeo completo, o saldo caiu de 1.040 pra 850. Não consegui baixar um clipe e descartei vários dos 18 que baixei. Até com IA dá trabalho fazer um vídeo bom.
+
+### Dá pra deixar a IA gerar vídeos em lote?
+
+A mesma pessoa que sugeriu o MCP do Colab também indicou o [gflow-cli](https://github.com/ffroliva/gflow-cli). Tem CLI e servidor MCP. Dá pra enfileirar as tomadas de um projeto, enviar uma por vez e baixar os resultados.
+
+Diferente da CLI oficial do Colab, é um projeto da comunidade. Consegui consultar o saldo, mas parei quando apareceu um aviso de atividade incomum ao enviar um vídeo. Voltei pro site do Flow pra animar os personagens.
+
+Já na música, instalei uma versão com suporte ao Flow Music e consegui [gerar a trilha pela linha de comando](https://ffroliva.github.io/gflow-cli/docs/USAGE/#gflow-audio-generate). Quem tiver o link pode ouvir o resultado. Não envie nada que queira manter em segredo.
+
+### Finalmente, mais de duas linhas sobre o Flow Music
+
+O Google AI Pro inclui o [plano Plus do Flow Music](https://www.flowmusic.app/pricing), com 10.000 créditos mensais de música, separados dos de vídeo.
+
+O [Lyria 4](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/), citado nos comentários, está sendo liberado aos poucos. Receber créditos Plus e poder escolher o Lyria 4 são coisas diferentes. Confira os modelos na sua conta.
+
+No primeiro teste, eu queria uma música pra madrugada no computador, outra pro quebra-cabeça do jogo e mais uma pra hora em que a ficha cai. Duas versões de cada: seis faixas, 30 créditos.
+
+Separadas, até que soavam bem. Mas, naqueles poucos segundos de animação, só dava pra prestar atenção nas trocas de música.
+
+E olha que escrevi `no vocals, no lyrics` com todas as letras e uma das faixas começou a cantar. Poxa, nem eu tinha gravado minha voz ainda!
+
+Nas faixas mais longas, mantive as três notas do prompt original: ré, mi, lá. Piano pra madrugada de trabalho, caixinha de música pro jogo e um pouco mais de espaço pras falas.
+
+O corte atual tem pouco mais de oito minutos e três músicas ao todo. A trilha para um pouquinho antes de a ficha cair. Quando voltamos à escrivaninha no final, a música do começo volta junto.
 
 ## Gemini Notebook (NotebookLM)
 
 - [Gemini Notebook](https://notebook.google/)
-    
 
 Para estudantes, isso aqui talvez dure e seja usado por muito mais tempo do que várias das coisas citadas antes (brincadeira).
 
@@ -249,7 +301,7 @@ Só que eu mesmo ainda não usei muito; como estou entrando em época de revisã
 
 Por fim, não se esqueça: o próprio Google AI Pro também é uma assinatura do Google One.
 
-Atualmente, o plano Pro padrão exibido no site oficial inclui 5TB de armazenamento na nuvem, que podem ser usados no Google Drive, Google Photos e Gmail — sempre conferindo a capacidade exata exibida na sua conta.
+No plano de 5 TB, o espaço é dividido entre Google Drive, Google Fotos e Gmail. A [página de benefícios do Google AI Pro](https://support.google.com/googleone/answer/14534406?hl=en) agora lista 5 e 10 TB. Confira qual plano você assinou.
 
 Na verdade, além de simplesmente guardar fotos e arquivos, esses 5TB abrem algumas possibilidades bem interessantes para quem tem servidor próprio e vários projetos de desenvolvimento.
 
@@ -282,29 +334,19 @@ Dá até para colocar arquivos de projeto lá e tentar importá-los pelo AI Stud
 
 ### Outros benefícios
 
-Há ainda outros benefícios que eu não tenho por enquanto, como YouTube Premium Lite, Google Home Premium e Google Health Premium oferecidos em alguns pacotes e regiões, além dos recursos do Gemini no Gmail e no Google Docs, e o número virtual do Google Voice para contas Google dos EUA.
+Também elogiaram o YouTube Premium Lite nos comentários. Fui conferir e [algumas assinaturas pagas do Pro](https://support.google.com/googleone/answer/14534406?hl=en) incluem automaticamente o Lite individual. A maioria dos vídeos comuns tem menos anúncios, mas eles ainda podem aparecer em músicas, Shorts, buscas e na navegação. Não inclui o YouTube Music Premium.
 
-Não vou me aprofundar nesses; quem tiver interesse pode dar uma olhada na página de benefícios do Google One, já que o que dá para resgatar varia bastante de região para região.
+O Google Home Premium e o Google Health Premium dependem da região e dos dispositivos. Aquele [número americano gratuito do Google Voice](https://support.google.com/voice/answer/9249103?hl=en) que mencionei tem opção gratuita independente. Não precisa assinar o Pro pra isso.
 
 [Comparativo de benefícios das assinaturas Google AI](https://gemini.google/subscriptions/)
 
 ## Grupo familiar
 
-Se você tem bons amigos, outras contas elegíveis para o grupo familiar ou familiares de verdade mesmo (brincadeira), depois de ativar o plano Pro ou superior na sua conta principal vale dar uma olhada no compartilhamento familiar.
+Dá pra adicionar até cinco familiares elegíveis do mesmo país ou região. Seis pessoas poderem usar é bem diferente de cada uma receber uma cota inteira.
 
-É possível compartilhar os benefícios elegíveis da assinatura com até outros 5 membros da família.
-
-Mas estar no grupo familiar não significa que os outros terão exatamente todos os benefícios completos.
-
-Alguns pontos importantes para ficar atento atualmente:
-
-- O espaço de armazenamento na nuvem do Google One é compartilhado
-- A cota do AGY também tem limitações de compartilhamento
-- Os membros do grupo familiar não podem resgatar separadamente os 10 dólares mensais de crédito bônus da conta principal da assinatura
-- Os pontos da assinatura do Flow usam um saldo compartilhado pela família, separado dos pontos gratuitos diários de cada conta
-- As cotas de uso do Gemini App e do AI Studio são calculadas por conta
-
-[Detalhes do compartilhamento familiar do Google One](https://support.google.com/googleone/answer/9004015?hl=en)
+- O espaço do Google One é compartilhado. Seus arquivos não ficam automaticamente visíveis pra família.
+- O [guia de compartilhamento familiar](https://support.google.com/googleone/answer/9004015?hl=en) cita o Flow e o Antigravity: alguns limites valem pra família inteira. Nada de multiplicar os 1.000 créditos por seis.
+- [As unidades do Colab](https://support.google.com/googleone/answer/14534406?hl=en) ficam com quem administra a família. Os benefícios pagos do Google Developer Program também não são compartilhados. Os outros cinco não recebem US$ 10 cada.
 
 # Considerações finais
 

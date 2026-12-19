@@ -2,9 +2,9 @@
 title: Registrando a primeira ida a Hong Kong — Diário de abertura de contas em agosto
 published: 2026-08-21
 created: 2026-08-16
-updated: 2026-09-11
-lastEdited: 2026-09-11
-updateCount: 1
+updated: 2026-12-15
+lastEdited: 2026-12-15
+updateCount: 2
 description: "Relato da primeira viagem a Hong Kong: abertura de contas bancárias, chips de celular, iPhone versão de Hong Kong, passeios e comidas."
 image: ""
 tags:
@@ -44,7 +44,8 @@ Fiz o cadastro no ZA no ônibus indo para o hotel; ~~naquela hora ainda estava e
 
 O código de convite do ZA aqui do blog é `A29WB2`. Se você se cadastrar usando esse código, ganha alguns benefícios, incluindo vários cupons que somam 1K HKD. Depois, concluindo algumas tarefas — como vincular ao WeChat Pay HK —, dá para pegar uns cupons tipo 10 HKD de cashback gastando 100 HKD.
 
-Eu recomendo não abrir a conta de investimentos. Afinal, para operar ações de Hong Kong e dos EUA, a origem dos recursos precisa ser fora da China continental, o que a maioria das pessoas não tem, né? {{Claro, se você tiver, finja que eu não disse nada.}}
+~~Eu recomendo não abrir a conta de investimentos. Afinal, para operar ações de Hong Kong e dos EUA, a origem dos recursos precisa ser fora da China continental, o que a maioria das pessoas não tem, né? {{Claro, se você tiver, finja que eu não disse nada.}}~~
+Que beleza, eu caí na minha própria armadilha. Todas as minhas recompensas por indicação são pagas em ações e, sem a conta, não consigo resgatar nenhuma.
 
 No cartão do ZA dá para escolher a modalidade "Super Sorteio" (最劲抽). A outra opção, "Super Incentivo" (最激励), até tem rendimento mais estável, mas exige abrir conta de investimentos, voltando naquele mesmo requisito. O "Super Incentivo" devolve ações, o que é mais estável; o "Super Sorteio" dá chances na roleta de prêmios.
 
@@ -60,13 +61,15 @@ Logo no primeiro dia de conta aberta já dá para ver o cartão no app e parece 
 
 Para ficar isento da tarifa de manutenção, é preciso manter saldo acima de 10 mil HKD; caso contrário, cobram 100 HKD por mês a partir do mês seguinte à ativação, calculados pela média do saldo total nos últimos três meses. Por isso, o ideal é depositar logo os 10 mil HKD no próprio mês da ativação para não pagar tarifa depois. Além disso, as taxas de depósito a prazo desses bancos de Hong Kong são bem boas, então deixar o dinheiro parado lá ainda rende um pouco.
 
+Com mais de 100 mil HKD em depósitos, dá pra tentar pedir o cartão PULSE, famoso pelo cashback. É preciso se inscrever nas promoções. O limite costuma ser dividido em 80% pra HKD e 20% pra CNY, mas dá pra pedir outra proporção. Na faixa mais baixa fica em torno de 10 mil. A primeira anuidade é grátis e depois dá pra ligar pedindo isenção.
+
 ### Ant Bank
 
 É só se cadastrar pelo Alipay HK, também usando identidade e Salvo-Conduto. Dá para definir um limite máximo pessoal de transferência e participar de algumas promoções do Alipay.
 
-### Mox Bank
+### Xiangxiang (象象)
 
-Um banco digital parecido com o ZA, bem prático para negociar ações. Mas se você não pretende mexer com isso nem quer ter trabalho para manter mais uma conta, dá para pular — eu mesmo acabei não abrindo por enquanto.
+Um banco digital parecido com o ZA, bem prático para negociar ações. Mas se você não pretende mexer com isso nem quer ter trabalho para manter mais uma conta, dá para pular — eu mesmo acabei não abrindo por enquanto. Agora também exigem comprovação de um patrimônio considerável, o que complica a abertura.
 
 ### Bank of China (Hong Kong)
 
@@ -75,13 +78,13 @@ Até o dia 16 de agosto eu já tinha enviado a solicitação no Bank of China, m
 Saí de mãos abanando. O BOC tem promoções demais; como banco emissor de moeda em Hong Kong ele é realmente gigante — quem diria que o "figurante" do continente vira chefão quando atravessa a fronteira.
 ### Hang Seng
 
-Ouvi dizer que é parecido com o HSBC, também dá para pedir um cartão Visa físico e o mínimo para isenção de tarifa parece ser 5K HKD. No câmbio, porém, parece perder um pouco para o HSBC. Como já abri o HSBC Blue Lion, nem animei de pedir esse.
+Pelo que ouvi, é parecido com o HSBC e também emite Visa físico. A tarifa de manutenção ~~acho que era isenta a partir de 5 mil HKD~~ é zero. O câmbio parece um pouco pior que o do HSBC. Eu já tinha o cartão do leão azul do HSBC, então ~~fiquei com preguiça de pedir outro~~ pensando bem, esse também parece bom. Devia ter pedido.
 
 ### Outras contas e serviços
 
 Também pretendia usar um IP de Hong Kong para abrir conta na Stripe e na Oracle Cloud, seguindo o [tutorial completo para abrir Stripe pessoal online (incluindo abertura de conta em Hong Kong)](https://linux.do/t/topic/1808536). Por enquanto já consegui abrir a conta em HKD na Payoneer.
 
-A Stripe exige passaporte, mas esqueci de trazer o meu dessa vez. Até consegui me cadastrar, mas a conta ficou restrita; quando voltar para o continente vejo se dá para resolver.
+A Stripe exige passaporte e desta vez esqueci de levar o meu. Consegui me cadastrar, mas a conta ficou restrita. ~~Vou ver se resolvo quando voltar à China continental.~~ No fim deu certo! Se quiser me apoiar, passe na [página de apoio](https://blog.sayori.org/sponsor/).
 
 Na Oracle Cloud tentei, mas falhou de novo — nessa viagem acabou não rolando abrir a conta.
 
@@ -122,6 +125,8 @@ Tentei registrar o WhatsApp com o CSL e falhou; com o eSIM da 3HK foi de primeir
 ~~Uns dias depois de registrar o WhatsApp recebi um aviso de controle de risco, mas seguindo as instruções do suporte deu para resolver. No começo pediram código de verificação, mas por algum motivo o código dava inválido e só funcionou escaneando um QR code, até que finalmente validou.~~
 
 Depois descobri que era golpe mesmo: o esquema era fazer você logar a sua conta do WhatsApp no computador do golpista, por isso mandavam vários domínios diferentes e iam te induzindo a autorizar o acesso remoto. Ainda bem que a minha conta era nova e não tinha nenhum contato…… mesmo assim caí bonito (
+
+Até agora, a melhor parte foi o suporte a eSIM. Já instalei vários no celular. Também é relativamente fácil criar IDs Apple de regiões com preços menores, como a Turquia.
 
 # Passeios, comidas e pontos turísticos
 

@@ -2,9 +2,9 @@
 title: Récit d’un premier passage à Hong Kong — ouverture de comptes et cartes en août
 published: 2026-08-21
 created: 2026-08-16
-updated: 2026-09-11
-lastEdited: 2026-09-11
-updateCount: 1
+updated: 2026-12-15
+lastEdited: 2026-12-15
+updateCount: 2
 description: "Notes sur mon premier voyage à Hong Kong : ouverture de comptes, cartes SIM, iPhone version HK, visites et repas."
 lang: fr
 translationKey: "posts/first-hong-kong/first-hong-kong"
@@ -44,7 +44,8 @@ Inscrit sur ZA dans le bus en allant à l’hôtel — ~~encore en vérification
 
 Le code d’invitation ZA du webmaster est `A29WB2`. En passant par ce code, on peut récupérer quelques avantages, dont des coupons d’une valeur de 1K HKD. En validant ensuite certaines missions, comme lier WeChat Pay HK, on débloque par exemple des bons 100 HKD moins 10 HKD ou similaires.
 
-Je conseille d’éviter d’ouvrir le compte d’investissement. Pour trader des actions de HK ou des US, il faut des fonds hors Chine continentale ; la majorité des gens n’en ont pas, {{évidemment si vous en avez, faites comme si je n’avais rien dit}}.
+~~Je conseille d’éviter d’ouvrir le compte d’investissement. Pour trader des actions de HK ou des US, il faut des fonds hors Chine continentale ; la majorité des gens n’en ont pas, {{évidemment si vous en avez, faites comme si je n’avais rien dit}}.~~
+Ah, je me suis fait avoir par mon propre conseil. Mes primes de parrainage sont toutes versées en actions et, sans ce compte, impossible de les récupérer.
 
 La carte ZA peut être configurée en mode « 最劲抽 ». L’autre option, « 最激励 », rapporte en fait de façon plus régulière, mais demande d’ouvrir le compte d’investissement — on retombe donc sur la condition précédente. « 最激励 » verse des actions, plutôt stable ; « 最劲抽 » donne des tirages au sort.
 
@@ -60,13 +61,15 @@ Dès le premier jour d’ouverture, on voit la carte dans l’app et on pourrait
 
 Il faut garder au moins 10 000 HKD pour éviter les frais de gestion, sinon c’est 100 HKD par mois de frais de tenue de compte, à partir du mois suivant l’activation et calculé sur la moyenne du solde total sur trois mois. Mieux vaut donc déposer 10 000 HKD dès le mois d’activation pour être tranquille ensuite. En plus, les taux à terme dans ces banques de HK sont plutôt généreux, ça fait toujours un petit extra.
 
+Au-delà de 100 000 HKD de dépôts, on peut tenter de demander la carte PULSE, réputée pour son cashback. Il faut s’inscrire aux offres. Le plafond est généralement réparti à 80 % en HKD et 20 % en CNY, mais on peut demander une autre répartition. Au premier palier, il tourne autour de 10 000. La première année est gratuite ; ensuite, on peut appeler pour demander une exonération.
+
 ### Ant Bank
 
 L’inscription passe simplement par Alipay HK, toujours avec carte d’identité et permis de voyage. On peut régler son plafond maximal de transfert personnel et participer à quelques petites promos sur Alipay.
 
-### Fusion Bank
+### Xiangxiang (象象)
 
-Une banque virtuelle assez proche de ZA, pratique pour la bourse. Mais si on ne fait pas ça et qu’on a la flemme de gérer un compte de plus, on peut s’en passer — par exemple, le webmaster ne s’est pas inscrit pour l’instant.
+Une banque virtuelle assez proche de ZA, pratique pour la bourse. Mais si on ne fait pas ça et qu’on a la flemme de gérer un compte de plus, on peut s’en passer — par exemple, le webmaster ne s’est pas inscrit pour l’instant. Il faut désormais justifier d’un patrimoine conséquent pour s’inscrire, ce qui complique un peu les choses.
 
 ### Bank of China
 
@@ -75,13 +78,13 @@ J’avais bouclé la demande chez Bank of China dès le 16 août, mais le 17 ao�
 Sortie prématurée avec un pincement au cœur. BoC a vraiment un nombre fou d’offres et d’événements ; en tant que banque émettrice de billets à Hong Kong, elle en impose — dire qu’en Chine continentale elle fait figure de petit poucet face aux mastodontes locaux.
 ### Hang Seng
 
-Apparemment assez proche de HSBC, avec aussi une carte Visa physique et un seuil d’exonération des frais de gestion autour de 5K HKD. Pour les conversions, ça semble un peu moins pratique que HSBC. Comme j’avais déjà ouvert la Lion bleu chez HSBC, j’ai eu la flemme d’en demander une.
+Apparemment, c’est proche de HSBC, avec une Visa physique aussi. Pour les frais de gestion, ~~je pensais qu’il fallait garder 5 000 HKD~~ c’est gratuit. Le change semble un peu moins intéressant que chez HSBC. J’avais déjà la carte au lion bleu de HSBC, donc ~~la flemme de refaire une demande~~ en fait, j’aurais bien fait d’en demander une aussi.
 
 ### Autres comptes et services
 
 Je comptais aussi demander Stripe et Oracle Cloud avec une IP de Hong Kong, en suivant [全程线上开通个人 Stripe（含港卡开户）详细教程](https://linux.do/t/topic/1808536). J’ai déjà ouvert le compte en HKD chez Payoneer.
 
-Stripe demande un passeport, et je l’avais oublié cette fois-ci. Malgré l’inscription, le compte a été limité ; je verrai en rentrant en Chine continentale si je peux débloquer ça.
+Stripe exige un passeport, que j’avais oublié. J’ai pu m’inscrire, mais mon compte a été restreint. ~~Je verrai en rentrant en Chine continentale si je peux régler ça.~~ C’est finalement réglé ! Pour me donner un coup de pouce, voici la [page de soutien](https://blog.sayori.org/sponsor/).
 
 Pour Oracle Cloud, après essai, ça a encore échoué ; je n’ai finalement pas réussi à faire passer le compte pendant ce voyage.
 
@@ -122,6 +125,8 @@ L’inscription à WhatsApp a échoué avec CSL, mais a marché avec l’eSIM 3H
 ~~Quelques jours après avoir inscrit WhatsApp, j’ai reçu une alerte de sécurité/contrôle des risques, mais en suivant les instructions du support ça semblait réglable. Au début on me demandait un code de vérification, qui pour une raison obscure ne marchait pas, et seul le scan du QR code a permis de valider à la fin~~
 
 En creusant, c’était bien un scam : le but est de vous faire connecter votre compte WhatsApp sur l’ordi de l’arnaqueur, donc ils vous envoient plein de domaines bizarres et vous poussent à les laisser se connecter à distance. Heureusement, mes numéros étaient tout neufs et je n’avais encore personne dessus… mais je me suis quand même fait avoir de belle façon (
+
+À l’usage, le gros avantage est l’eSIM intégrée. J’en ai déjà installé plusieurs. Il est aussi assez facile de créer des identifiants Apple dans des régions aux tarifs plus bas, comme la Turquie.
 
 # Balades, repas et spots
 

@@ -2,9 +2,9 @@
 title: Mein erster Trip nach Hongkong – Konto- & Karten-Log im August
 published: 2026-08-21
 created: 2026-08-16
-updated: 2026-09-11
-lastEdited: 2026-09-11
-updateCount: 1
+updated: 2026-12-15
+lastEdited: 2026-12-15
+updateCount: 2
 description: Erfahrungsbericht zu Kontoeröffnung, SIM-Karten, Hongkong-iPhone, Sehenswürdigkeiten und Essen bei meinem ersten Besuch in Hongkong.
 image: ""
 tags:
@@ -44,7 +44,8 @@ Bei ZA habe ich mich noch im Bus zum Hotel registriert, ~~da lief die Prüfung n
 
 Mein ZA-Einladungscode lautet `A29WB2`. Wenn ihr euch damit registriert, gibt es ein paar Boni, darunter Gutscheine im Wert von 1.000 HKD. Wenn man danach noch ein paar Aufgaben erledigt, etwa WeChat Pay HK verknüpft, bekommt man noch Gutscheine wie 10 HKD Cashback ab 100 HKD Umsatz.
 
-Ich würde empfehlen, kein Anlagekonto zu eröffnen. Um mit Hongkong- oder US-Aktien zu handeln, muss das Kapital nämlich von außerhalb Festlandchinas stammen – das dürften die meisten wohl nicht haben. {{Falls doch, tut einfach so, als hätte ich nichts gesagt.}}
+~~Ich würde empfehlen, kein Anlagekonto zu eröffnen. Um mit Hongkong- oder US-Aktien zu handeln, muss das Kapital nämlich von außerhalb Festlandchinas stammen – das dürften die meisten wohl nicht haben. {{Falls doch, tut einfach so, als hätte ich nichts gesagt.}}~~
+Tja, mit dem Tipp habe ich mir selbst ein Bein gestellt. Meine Prämien fürs Anwerben werden alle in Aktien ausgezahlt. Ohne das Konto kann ich keine einzige abholen.
 
 Bei der ZA-Karte kann man „PowerDraw“ auswählen. Die andere Option, „PowerBonus“, bringt zwar stabilere Erträge, setzt aber ein Anlagekonto voraus – womit wir wieder bei der Bedingung von oben wären. Bei „PowerBonus“ bekommt man Aktienanteile zurück, was recht verlässlich ist; bei „PowerDraw“ gibt es stattdessen Lose für ein Gewinnspiel.
 
@@ -60,13 +61,15 @@ Schon am ersten Tag nach der Kontoeröffnung sieht man die Karte in der App, und
 
 Für die Befreiung von der Kontoführungsgebühr muss man mindestens 10.000 HKD Guthaben halten, sonst werden 100 HKD pro Monat fällig. Gezählt wird ab dem Monat nach der Aktivierung, bewertet wird der Durchschnittssaldo über drei Monate. Am besten zahlt man also noch im Aktivierungsmonat genug ein, um über 10.000 HKD zu kommen, dann spart man sich die Gebühr dauerhaft. Außerdem sind die Festgeldzinsen bei diesen Hongkonger Banken ziemlich ordentlich – so wirft das Geld direkt noch ein bisschen was ab.
 
+Bei mehr als 100.000 HKD Einlagen kann man die für ihr Cashback bekannte PULSE-Kreditkarte beantragen. Zu den Aktionen muss man sich selbst anmelden. Das Limit ist meist im Verhältnis 80 zu 20 auf HKD und CNY aufgeteilt, auf Wunsch auch anders. In der niedrigsten Stufe liegt es bei rund 10.000. Das erste Jahr ist gebührenfrei, danach kann man telefonisch um Erlass der Jahresgebühr bitten.
+
 ### Ant Bank
 
 Die Registrierung läuft einfach über Alipay HK, auch hier braucht man Personalausweis und Hongkong-Macau-Passierschein. Man kann ein persönliches Überweisungslimit festlegen und bei ein paar kleinen Alipay-Aktionen mitmachen.
 
-### Mox
+### Xiangxiang (象象)
 
-Eine virtuelle Bank ähnlich wie ZA, praktisch für den Wertpapierhandel. Wenn man damit aber nichts am Hut hat und auch keine Lust auf die Kontopflege hat, kann man sie sich sparen – ich habe mich jedenfalls erst mal nicht registriert.
+Eine virtuelle Bank ähnlich wie ZA, praktisch für den Wertpapierhandel. Wenn man damit aber nichts am Hut hat und auch keine Lust auf die Kontopflege hat, kann man sie sich sparen – ich habe mich jedenfalls erst mal nicht registriert. Inzwischen muss man zur Eröffnung auch noch ein beträchtliches Vermögen nachweisen. Ziemlich umständlich.
 
 ### Bank of China (Hong Kong)
 
@@ -75,13 +78,13 @@ Am 16. August hatte ich den Antrag bei der Bank of China noch abgeschickt, aber 
 Leider ausgeschieden. Die Aktionen der Bank of China sind echt riesig – als eine der Notenbanken Hongkongs spielt sie hier in einer ganz anderen Liga. Hätte nicht gedacht, dass aus dem unscheinbaren Mauerblümchen vom Festland hier so ein Schwergewicht wird.
 ### Hang Seng
 
-Soll ähnlich wie HSBC laufen: Man bekommt wohl ebenfalls eine physische Visa-Karte, und die Gebührenbefreiung greift angeblich schon ab 5.000 HKD. Beim Währungstausch scheint sie aber etwas schlechter als HSBC abzuschneiden. Da ich schon die Blue Lion von HSBC habe, war ich zu faul, hier auch noch einen Antrag zu stellen.
+Ähnlich wie bei HSBC gibt es wohl eine physische Visa-Karte. Die Kontoführung ist ~~meines Wissens ab 5.000 HKD~~ kostenlos. Beim Währungswechsel scheint HSBC etwas besser zu sein. Ich hatte schon die Karte mit dem blauen Löwen von HSBC, daher ~~war mir der nächste Antrag zu lästig~~ hätte ich die hier im Nachhinein doch ganz gern mitgenommen.
 
 ### Weitere Konten und Dienste
 
 Außerdem wollte ich mit einer Hongkonger IP-Adresse noch Stripe und Oracle Cloud beantragen, nach dieser Anleitung: [全程线上开通个人 Stripe（含港卡开户）详细教程](https://linux.do/t/topic/1808536). Ein HKD-Konto bei Payoneer habe ich immerhin schon fertig.
 
-Für Stripe braucht man einen Reisepass, den ich diesmal aber vergessen habe. Registrieren konnte ich mich zwar, das Konto wurde aber eingeschränkt – mal sehen, ob sich das nach der Rückkehr aufs Festland noch lösen lässt.
+Für Stripe braucht man einen Reisepass, den ich diesmal vergessen hatte. Registrieren konnte ich mich, aber das Konto wurde eingeschränkt. ~~Mal sehen, ob ich das zurück auf dem Festland klären kann.~~ Inzwischen ist es gelöst! Wer mich unterstützen möchte, findet hier die [Spendenseite](https://blog.sayori.org/sponsor/).
 
 Bei Oracle Cloud hat es trotz aller Versuche wieder nicht geklappt; auf diesem Trip ließ sich das Konto am Ende nicht eröffnen.
 
@@ -122,6 +125,8 @@ Bei WhatsApp hat die Registrierung mit CSL nicht geklappt, mit der eSIM von 3HK 
 ~~Ein paar Tage nach der WhatsApp-Registrierung kam eine Sicherheitswarnung rein, die sich aber nach Anweisung des Supports klären ließ. Erst sollte ich einen Code eingeben, der aus irgendeinem Grund ungültig war, also musste ich am Ende einen QR-Code scannen – danach war alles verifiziert.~~
 
 Hinterher hat sich herausgestellt, dass es natürlich Betrüger waren: Damit loggt man seinen WhatsApp-Account auf deren Rechner ein. Deshalb schicken sie einem alle möglichen Domains und drängen einen zum Fernzugriff. Zum Glück waren meine Accounts komplett neu und hatten null Kontakte … reingefallen bin ich trotzdem ordentlich :(
+
+Das Beste am Handy ist für mich bisher die eSIM-Funktion. Ich habe schon mehrere eSIMs installiert. Auch Apple-IDs für Regionen mit niedrigeren Preisen, etwa die Türkei, lassen sich recht einfach einrichten.
 
 # Sightseeing, Essen & Spots
 

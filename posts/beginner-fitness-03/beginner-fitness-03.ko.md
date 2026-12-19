@@ -532,3 +532,5 @@ translationKey: "posts/beginner-fitness-03/beginner-fitness-03"
 - [NHS: 근력 및 유연성 운동](https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/)
     
 - [미국심장협회: 근력 및 저항 운동](https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/strength-and-resistance-training-exercise)
+
+다음 글: [[beginner-fitness-04|초보자 피트니스 수업 — 건강한 식단]]

@@ -4,8 +4,8 @@ published: 2026-12-15
 created: 2026-12-15
 updated: 2026-12-15
 lastEdited: 2026-12-15
-updateCount: 0
-description: "ブラックフライデーで無事契約完了。ネオン＆ドラゴンコンビ、無料 GPU、毎月 10 ドルの API クレジット、さらには AI 自身にクラウドサーバーを申請させる方法まで、ブラックフライデーで買った Google AI Pro にまだまだ眠っている特典を見ていきます"
+updateCount: 1
+description: "ブラックフライデーに契約した Google AI Pro。Gemini とネオン＆ドラゴンコンビのほかに、Colab が毎月 200 CU、開発者向けクレジット、それに Flow。コメントを参考に次の動画のアニメと音楽を作ってみました。例の 10 ドルの使い道もようやく判明！"
 image: ""
 tags:
   - Google
@@ -26,7 +26,14 @@ translationKey: posts/google-pro-intro/google-pro-intro
 
 もちろん、最終的には自分が本当に必要としているかどうか次第です。せっかくの特典は自分が使いこなすためのものであって、利用枠に振り回されるのが目的ではないですからね（笑）
 
-以下は12月15日時点のスナップショットです
+初稿を書いたのは 12 月 15 日。[最初の動画](https://www.bilibili.com/video/BV11pmoz6E2A)を出したら、コメント欄で「Google のサービス一式、枠を使い切るどころか、全部見つけられるかも怪しい」と言われました。
+
+いやいや、かなり調べたつもりですよ。Flow Music まで書いたんですよ！
+
+と思って見直したら、うん、2 行でした。
+
+ちょうど次の動画にアニメも劇伴も必要だったので、皆さんのおすすめを試してみました。その結果と、コメントでよく聞かれたことをここに追記しておきます。
+
 # 特典紹介
 
 ## Gemini Web && Antigravity
@@ -38,13 +45,13 @@ translationKey: posts/google-pro-intro/google-pro-intro
 
 利用枠についても簡単に触れておきましょう
 
-現在 Gemini は実際の計算消費量ベースの利用枠方式を採用しており、5 時間ごとにリセットされる枠と、週間の上限枠の両方があります。この枠はかなり余裕があるので、MCP やローカルツール経由で Web 版につないでサブの開発環境として使おうとする人もいるくらいです（すっとぼけ
+[Gemini のウェブ版とアプリ](https://support.google.com/gemini/answer/16275805?hl=zh-Hans)はモデル、作業の複雑さ、会話の長さで消費量が変わります。週間上限に達するまでは 5 時間ごとに回復。詳しくは設定の「使用量の上限」で確認できます。
 
-一方、Antigravity、いわゆるみんなが普段呼んでいる AGY にも、同じく 5 時間枠と週間枠があります。Google 自社モデルだけでなく Claude などの他社モデルも使えますが、枠はほんのわずかで基本的におまけ程度です。Claude Opus の週間枠を API 消費量でざっくり換算すると、だいたい 5 ドル分くらいですね
+[Antigravity](https://antigravity.google/docs/plans)、通称 AGY の有料 Pro にも 5 時間枠と週間枠があります。Google 純正モデル以外に Claude なども使えるんですが、Claude は本当におまけ程度。ざっくり 5 ドル分、Ultra 20x でも 50 ドル分くらいです。
 
-一部のコミュニティユーザーの実測によると、Pro の週間枠はだいたい5時間枠フル3回分くらいに相当するようです
+コミュニティでは、Pro の週間枠は満タンの 5 時間枠およそ 3 回分、120 ドル相当という試算を見かけました。
 
-私自身が実際に使ってみた感じだと、CLI 上では基本的にネオン＆ドラゴンコンビ（すっとぼけ）、つまり Gemini Neon で GPT Sol/Astra を操る運用になっています。agy cli に「codex cli を呼び出して実装して」と伝えるだけで、自分で起動して進捗まで見張ってくれますし、自分でオーケストレーターモードを書き換えさせて「指揮役 Gemini・実行役 GPT」みたいな構成にすることもできます
+私がターミナルでよく使うのは、Gemini Neon が GPT Sol/Astra を動かすネオン＆ドラゴンコンビです。AGY CLI に「これ、Codex CLI に実装してもらって」と言うだけで、起動から進捗確認までやってくれます。AGY 標準の指揮の仕方自体を変えて、Gemini が段取りを決め、GPT が手を動かすようにしてもいいですね。
 
 6.3 時代より前は、この組み合わせがかなり使いやすくて枠の節約にもなっていたんですが、6.3 様が登場してからはそんな遠回りをする必要もなくなりました（すっとぼけ
 
@@ -52,13 +59,27 @@ translationKey: posts/google-pro-intro/google-pro-intro
 
 なので、発散的なアイデア出しや、クリエイティブ・デザイン面の相棒として使うほうが好みです
 
-### Ultra のサードパーティクライアント特典
+### こんなところにも Gemini
 
-ついでに言うと、最近 Google がついに Ultra ユーザー向けに、サードパーティクライアントからサブスクリプション特典を呼び出せるルートを開放しました。Hermes、OpenClaw、OpenCode といった対応クライアント内で直接 Google にログインして Gemini を使えるようになっています
+以下には Pro なしで使えるものもあります。使える機能は地域やアカウント次第です。
 
-以前はリバースプロキシを使うと AGY の利用権限を簡単に BAN されていましたからね（もっとも 1 回目は謝罪すれば復旧してもらえましたが、2 回目やらかすと永久 BAN でした）
+例えばゲームの紹介ページを作るなら、まず [Google 検索の AI モード](https://support.google.com/websearch/answer/16011537?hl=zh-Hans)でほかの人の作例を調べます。参考ページのタブが増えすぎて、いちいちコピペするのが面倒になったら、比べたいタブを選んで [Chrome の Gemini](https://support.google.com/chrome/answer/16283624?hl=zh-Hans) に見せればいいんです。
 
-今回ついに公式が対応してくれたのは本当にありがたいですし、AGY 自体もどんどん最適化されています。くそっ、いつになったら Pro にも降りてくるんだ（すっとぼけ
+自分のページの仕上がりを先に見たいなら、Google Labs の [Stitch](https://stitch.google.com/) で遊んでみるのもあり。いきなり Neon にフロントエンドを書かせるより面白そうです。
+
+[Gmail、ドキュメント、スプレッドシート、スライド](https://support.google.com/drive/answer/13952129?hl=zh-Hans)からも直接 Gemini を呼べます。スマホの [Gemini Live](https://support.google.com/gemini/answer/15274899?hl=zh-Hans) で一番便利なのは、名前すら分からないものをカメラで指し示せるところですね。
+
+コメントにあった Gemini Agent はまだ私のところには来ていません。実際に働いてもらえるようになったら追記します。
+
+それぞれ枠が別だというコメントもありました。各サービスの上限は調べられたんですが、どこで何をするとどの枠が減るのか、一覧表は見つからず。さすが Google、手広すぎてあちこちに散らばってますね。
+
+一つ確かなのは、[従来の Gemini CLI](https://github.com/google-gemini/gemini-cli/discussions/28017) は 2026 年 6 月 18 日に個人の無料版、Pro、Ultra でのリクエスト受付を終了したこと。今、個人のサブスクでターミナルから使うなら Antigravity CLI です。自分で API キーを入れる場合は別の話ですよ。
+
+### Ultra でサードパーティーのクライアントを使う
+
+Ultra なら Hermes、OpenClaw、OpenCode などの対応クライアントで Google ログインして Gemini を使えます。AGY の認証情報でリバースプロキシを立てるのとは別です。後者は AGY の利用停止につながることもあります。
+
+くうっ、Pro でも早く外部クライアントにログインさせてほしい！
 
 [Antigravity 公式 FAQ](https://antigravity.google/docs/faq/)
 
@@ -75,19 +96,25 @@ translationKey: posts/google-pro-intro/google-pro-intro
 
 ### Google Colab
 
-Google は 2026 年 9 月に Colab の有料特典を Google AI サブスクリプションに統合しました。現在の各プランの利用枠は以下の通りです
+2026 年 9 月、Google は Colab の有料特典を Google AI のサブスクに順次追加しました。月ごとの配布量はこちら。
 
 |サブスクリプション|月間コンピューティングユニット|
 |---|---|
-|Google AI Plus|50 CU|
-|Google AI Pro|200 CU|
-|Google AI Ultra|2000 CU|
+|[Google AI Plus](https://support.google.com/googleone/answer/16882689?hl=en)|50 CU|
+|[Google AI Pro](https://support.google.com/googleone/answer/14534406?hl=en)|200 CU|
+|[Google AI Ultra](https://support.google.com/googleone/answer/16286513?hl=en)|プランにより 1,000 または 2,000 CU|
 
 CU とは Compute Unit、つまりコンピューティングユニットのことです。使用する GPU によって 1 時間あたりの CU 消費量が異なるため、ここでの 200 CU は 200 時間を意味するわけではありません
 
 具体的な消費ペースは、ランタイムに接続したあとに 1 時間あたりの消費量を確認できます
 
 たとえば、ある実行環境が 1 時間あたり 2 CU 消費するなら、200 CU で 100 時間動かせる計算になります
+
+「毎月もらえるって書いてあるのに、Gemini に聞いたら 90 日って言われたんだけど？」とコメントが来ました。
+
+**配布は毎月、90 日は有効期限です。** [Colab の FAQ](https://research.google.com/colaboratory/faq.html)によると、特典が有効になった日を基準に毎月付与されます。[料金ページ](https://colab.research.google.com/signup)の期限はまた別。先月分を今月末までに無理に使い切る必要も、次の配布を 3 か月待つ必要もありません。
+
+Pro に入ったのに 0 CU という方は、まず Colab 右上のアカウントと「設定 → 定期購入」を確認してみてください。Google One の無料体験は対象外。ファミリーなら管理者のアカウントで確認を。Colab の有料版が提供されている地域かどうかも重要で、Gemini が使えても Colab の特典が付くとは限りません。
 
 何に使うかというと、遊び方は本当にいろいろあります
 
@@ -99,7 +126,6 @@ CU とは Compute Unit、つまりコンピューティングユニットのこ�
 - MinerU で複雑な PDF ドキュメントを解析する
 - ComfyUI でクラウド画像生成をする
 - 機械学習まわりの実験をする
-    
 
 私も最近 TTS や RVC 関連をいじっているので、この計算資源はかなり重宝しています
 
@@ -111,28 +137,22 @@ CU とは Compute Unit、つまりコンピューティングユニットのこ�
 
 とはいえ、毎回自分でブラウザを開いて、コードを書いて、環境を構築して、結果をダウンロードするのは正直かなり面倒です
 
-そこで私が面白いと思っているのが、Linux 上に Colab CLI を導入するか MCP を接続して、自分の AI Agent に Colab を操作させる方法です。Windows の場合は、自分の WSL の中に入れて試してみるのもアリですね
+せっかく [Colab CLI](https://github.com/googlecolab/google-colab-cli) があるんだから、手元のエージェントにマシンの確保まで任せたらいいのでは？ 公式 CLI は Linux と macOS に対応していて、私は Windows の WSL で使っています。
 
-- [Google Colab CLI](https://github.com/googlecolab/google-colab-cli)
-- [Google Colab MCP](https://github.com/googlecolab/colab-mcp)
+導入したらまず `colab usage` で残りの CU と 1 時間あたりの消費量を確認。実際に動かすものができたらマシンをリクエストします。
 
-現在、公式 CLI はすでに実行環境の作成に対応しています
-
-```
-colab new
+```bash
+colab new -s demo --gpu T4
+colab status -s demo
 ```
 
-GPU を指定することもできます
+T4 はあくまで希望の機種で、確保できるかは空き次第です。終わったら先に結果をダウンロードして、`colab stop -s demo` でマシンを解放しましょう。
 
-```
-colab new --gpu T4
-```
+コメントで[コミュニティ版 Colab MCP](https://github.com/amgallego8/Colab-MCP)を教えてもらいました。ノートブックで AI と一緒にセルごとに直すなら[公式版](https://github.com/googlecolab/colab-mcp)もあります。私がやりたいのはローカルでスクリプトを書いて、向こうで実行して、ファイルを持ち帰ること。コミュニティ版はさっきの CLI を直接使うのでぴったりです。
 
-こうすれば理論上、ローカルの AGY や Codex が自分でクラウドマシンを確保し、環境を整え、モデルを実行して結果を持ち帰り、最後にマシンを解放するところまで任せられます
+今回のアニメでは、描き足した線が手の下に隠れるように、ペンを持つ手だけを切り抜く予定でした。MCP もつないで残高も確認して、別テイクに差し替えたら、切り抜き自体がいらなくなりました。
 
-なんなら AI 関連のタスクに限らず、普通のデータ処理や一時的なテスト環境なんかを投げるのもありだと思います
-
-この完全自動化フローはまだ最後まで全部は通し切れていないんですが、毎回自分で Web 画面をポチポチいじるよりずっと面白そうですよね（笑）
+というわけで今回 AI に Colab でやってもらったのは、残りの計算量の確認。GPU は 1 台も起動してません。
 
 もちろん、Colab はあくまで VPS ではないので、Web サイトの長期ホスティングやプロキシ、24 時間稼働が必要な各種サービスには使えません。実行環境自体にライフサイクルがあるので、大事なデータはこまめに保存しておくのを忘れずに
 
@@ -140,7 +160,7 @@ colab new --gpu T4
 
 こちらはさらに面白くて、Google AI Pro を買っていなくても Kaggle が提供する無料計算資源を使えます
 
-現在よく使われている無料リソースは以下の通りです
+以前 Kaggle でよく見かけたのはこちら。今選べる機種は自分のノートブックの Accelerator 欄を見てください。
 
 |ハードウェア|スペック|
 |---|---|
@@ -163,10 +183,10 @@ GPU の無料枠は通常 1 週間あたり 30 時間で、TPU にも別途無�
 
 Kaggle Notebook の「File → Link to Colab」から自分の Colab サブスクリプションを紐づけることができ、追加でもらえる利用時間は Colab の CU を消費しません
 
-ただ、これはもともと Colab Pro および Pro+ 向けに実施されていたキャンペーンなので、現在 Google AI Pro に付属する Colab 特典でも同じ恩恵を受けられるかどうかは、まだ確認できていません
+Google AI Pro 会員だと認識されれば、Kaggle にログインしたら GPU 枠が週 30 時間から 45 時間になるらしい、というコメントがありました。
 
-[公式キャンペーン紹介](https://www.kaggle.com/blog/level-up-your-compute-more-gpu-hours-on-kaggle-wit/)
-
+差の 15 時間は確かにぴったり。ただし [Kaggle の案内](https://www.kaggle.com/blog/level-up-your-compute-more-gpu-hours-on-kaggle-wit)で名指しされているのは単独契約の Colab Pro と Pro+ です。私が Google AI Pro だけで試しても増えませんでした。こちらがプラン管理者のアカウントでログインしたときの枠です。
+![[Pasted image 20261219165753.png]]
 お金をかけたくない方は、まず Kaggle を触ってみて、本当に足りなくなってから Colab の有料計算資源を検討するのでもまったく問題ないと思います
 
 ## Google AI Studio && Google Cloud
@@ -180,59 +200,91 @@ Gemini の Web 版にいる Gemini がポンコツだとしたら、本当に賢
 
 さらに Gemini API Key を発行して自分のプログラムに組み込むこともできます。もっとも無料枠の Key は利用枠が雀の涙ほどしかないので、有料請求を有効にしたほうが使える枠はだいぶマシになります
 
-そして Google AI Pro では、AI Studio の一部モデルや機能でより多い無料利用枠が提供されており、少なくともチャット用途なら十分すぎるほどです。リバースプロキシ経由で開発に使う人もいて、しかもこちらは BAN されにくいんですよね
+[Pro で AI Studio の Playground の 1 日の利用枠が増える](https://discuss.ai.google.dev/t/daily-usage-limits-for-models-in-ai-studio/185935)のは主に無料分です。チャットに自分の API キーを紐づけたり、自作プログラムにキーを入れたりすると、そのキーが属するプロジェクトの割り当てと課金が適用されます。
 
-### 毎月 10 ドルの API クレジット
+香港についても質問がありました。AGY は使えるようになりましたが、[AI Studio と Gemini API の対象地域一覧](https://ai.google.dev/gemini-api/docs/available-regions)には今のところ香港がありません。API が目当てなら、契約前にこちらを確認しておくのがおすすめです。
 
-さらに Google Developer Program の特典を通じて、毎月 10 ドルのクレジットも受け取れます
+### 毎月の 10 ドルでモデルは使えるの？
 
-- [Google Developer Program](https://developers.google.com/program)
-- [開発者特典の説明](https://developers.google.com/profile/help/benefits)
+使えます。私もコメント欄で「クレジットではモデルを動かせない」と返しちゃったんですが、すぐに「どのクレジットかによるよ」と教えてもらいました。
 
-ただし注意点として、現在このクレジットを受け取るには Google Cloud の請求先アカウントを開設する必要があります
+- Google Cloud 新規ユーザー向けの [300 ドルの無料トライアル](https://ai.google.dev/gemini-api/docs/billing#cloud-credits)は、現在 Gemini API と AI Studio の料金には充当できません。
+- Google AI Pro で **Google Developer Program から毎月もらえる 10 ドル**は、対象の Gemini API や Google Cloud のサービスに使えます。
 
-把握している限りでは、5ドルの前払い（通常は返金不可）が必要なアカウントもあれば、30ドルの後払い認証を求められるケースもあるようです。たとえば管理人の日本リージョンだと800円か5000円のどっちかをチャージする感じ（笑）
+[開発者特典ページ](https://me.developers.google.com/benefits)で Cloud Billing の請求先アカウントを選びます。初回の有効化が 15 日なら次も翌月 15 日。毎月 1 日の早朝に起きて「Google、まだ振り込んでないの？」と確認しなくて大丈夫です。
 
-なので、自分のアカウントの状況と、毎月 10 ドルのクレジットのために先にお金を払う気があるかどうか次第ですね
+[特典の説明](https://developers.google.com/profile/help/benefits)によると付与から 1 年間有効です。`Always use this billing account` にチェックを入れると、次回以降は同じ請求先に自動で適用されます。チェックしなければ毎月手動で受け取ります。適用済みの分は別の請求先には移せません。
 
-特にクレジットカードやデビットカードをすでに登録している方は、自分の請求方式をしっかり確認しておきましょう。お得を狙ったつもりが逆に搾り取られてしまったら元も子もないですからね（すっとぼけ
+### もらえるはずなのに、なんで先に払うの？
 
-Google Cloud の予算アラートも強制的な利用上限（ハードキャップ）ではないので、API を叩くときは注意が必要です
+私の日本アカウントでは 800 円と 5,000 円の二択でした。コメント欄には 5 ドルの人も 50 ドルの人も。人の金額を真似して入金する前に、自分の画面を確認してくださいね。
 
-### AGY の延命に使う
+**Prepay は前払い。** 有料の Gemini API を使うには先に入金が必要です。前払残高がプラスなら、対象の利用分には特典が先に使われます。残高がゼロだと、例の 10 ドルが残っていても使えません。入金額は原則返金不可ですが、条件を満たして後払いへ切り替えた場合は残額が返金されます。[Gemini API の課金について](https://ai.google.dev/gemini-api/docs/billing#cloud-credits-prepay)
 
-このクレジットを受け取れたら、もう 1 つなかなか面白い使い道があります
+**Postpay は後払い。** 開通時に確認のための前払いが必要なアカウントもあり、金額は国や通貨によります。[Cloud Billing の説明](https://docs.cloud.google.com/billing/docs/how-to/payment-methods)では、請求先アカウント閉鎖時にその未使用分は返金されます。カードの表示が保留中だからといって数日で自動的に戻るとは限りません。私も昔、10 ドルだった頃に一度返金してもらいました。
 
-現在、Antigravity は自分の Gemini API Key の利用に対応しているので、AGY のサブスク枠を使い切ったあとでも、自分の Key に切り替えて、この毎月10ドルの特典クレジットで開発を続けてみることもできます
+カードなら、中国本土では今は招商銀行の Visa や Mastercard が比較的作りやすく、中国銀行では最近 2233 カードの無料申込もありました。急ぐなら暗号資産カードという手もありますが、安定しない上に本人確認で身分証とパスポートを求められがちです。香港に行けるなら[[first-hong-kong|香港で口座を開いた記録]]もどうぞ。
 
-それ以外にも、自分で AI アプリを開発したり、自動化スクリプトを作ったりするニーズがあるなら、このクレジットをそのまま使うのもアリです
+### じゃあ AGY の延命にも使える？
 
-毎月 10 ドルというのは多いと言えば多いし、少ないと言えば少ないですが、安価なモデルでちょっとしたタスクを回す分には意外とバカにできません
+使えます。まずキーがどのプロジェクトのものか、そのプロジェクトがさっき特典を受け取った請求先に紐づいているかを確認してください。
 
-[Gemini API の料金](https://ai.google.dev/gemini-api/docs/pricing)
+[AGY では自分の Gemini API キー](https://antigravity.google/docs/plans)でローカルの会話を動かせます。このときは [Gemini API の料金](https://ai.google.dev/gemini-api/docs/pricing)で計算されるので、特典が尽きたら自腹になることも。AGY の体力ゲージが毎月もう 1 本増えるわけじゃありません。
+
+最初は一言だけ送って、請求明細で利用分と相殺額を確認できてからエージェントに任せるのがおすすめです。[予算アラート](https://docs.cloud.google.com/billing/docs/how-to/budgets)だけでは 10 ドルに達しても通知が来るだけで、自動停止はしません。
+
+Google Cloud 自体も [gcloud](https://cloud.google.com/sdk/docs/overview) や API でマシンを立ち上げられるとコメントで教えてもらいました。これは Colab の 200 CU とは別のクラウドプロジェクトの請求です。[GPU の割り当て](https://docs.cloud.google.com/compute/resource-usage)があっても、データセンターに空きが必要です。
 
 ## Google Flow && Flow Music
 
 - [Google Flow](https://labs.google/fx/tools/flow)
+- [Google Flow Music](https://www.flowmusic.app/)
 
-これは私自身あまり使ったことがないので（すっとぼけ、利用枠だけ簡単に紹介しておきます
+### 絵を決めてから、お金をかけて動かす
 
-現在 Flow には毎日 50 ポイントの無料枠があり、Pro だとさらに毎月 1000 ポイントの追加枠が付きます
+コメントで気に入ったのが、画面に何があって人物が何をしているかを AGY にきちんと書いてもらい、そのプロンプトでウェブ版 Gemini や Flow に絵を描かせる方法です。
 
-Veo 3.1 Lite の 720p 動画を例にすると、1 回の生成で 10 ポイント消費するので、毎日無料で 5 回生成でき、Pro の月間追加ポイントでさらに 100 回生成できます
+そのやり取りで片方は「Flow の画像生成は無料」、もう片方は「使ってみたら 1 日の上限があった」と言っていました。
 
-毎日きっちり使い切ると、1 か月 30 日計算で合計 250 回。すべて 8 秒の動画で生成すれば、理論上は約 33 分ほどの生素材が作れることになります
+調べてみたら、どっちも正解でした。
 
-まあ、出来上がったもののうち実際に使えるカットがどれだけあるかは別問題ですが（笑）
+[Flow の画像生成と拡大は現在 0 ポイント](https://support.google.com/flow/answer/16729550?hl=en)ですが、モデルごとに上限があります。Pro の Nano Banana 3 ならネイティブ 1K は 1 日最大 150 枚、2K は 75 枚。モデルまたは共通枠で最初に生成してから 24 時間なので、午前 0 時を待つ必要はありません。
 
-さらに音楽生成用の Flow Music もあり、Pro には毎月 10000 ポイントの音楽ポイントが付与されます。動画ポイントとは別枠です
+動画には別の [Flow クレジット](https://support.google.com/flow/answer/16526234?hl=en)を使います。毎日 50 ポイント、Pro なら毎月さらに 1,000 ポイント。今回 Veo 3.1 Lite で 720p、8 秒のアニメを 1 本作るのに 10 ポイントかかりました。
 
-私自身はまだこの 2 つをほとんど試していないので、今後ゲームの宣伝動画や音楽素材を作る機会ができたら触ってみようと思います
+この単価で毎日使い切ると、30 日で理論上は 250 本、合計 33 分 20 秒！
+
+今ちょうど次のブログアニメを制作中で、6.3 Astra にプロンプトを書いてもらっています。
+
+本編用の今回の生成で残高は 1,040 から 850 に。1 本はダウンロードできず、持ち帰った 18 本にも途中でボツにしたものが結構あります。AI でも良い動画を作るのは楽じゃないですね。
+
+### AI に動画をまとめて作ってもらえる？
+
+Colab MCP を教えてくれた方が [gflow-cli](https://github.com/ffroliva/gflow-cli) も紹介してくれました。CLI と MCP があり、同じプロジェクトのカットを並べて順番に送信し、素材をダウンロードできます。
+
+Google 公式の Colab CLI と違ってコミュニティ製です。残高の確認はできましたが、動画の送信時に不審なアクティビティの警告が出たので中止。その後のキャラクターアニメは Flow のウェブ版で生成しました。
+
+音楽のほうは Flow Music 対応版を入れたら、[コマンドラインからの劇伴生成](https://ffroliva.github.io/gflow-cli/docs/USAGE/#gflow-audio-generate)に成功しました。この方法で作った曲はリンクさえあれば聴けるので、人に聴かれたくないものはアップロードしないように。
+
+### やっと 2 行を超えた Flow Music
+
+Google AI Pro には [Flow Music の Plus プラン](https://www.flowmusic.app/pricing)がついてきます。毎月 10,000 音楽ポイントで、動画の分とは別です。
+
+コメントにあった [Lyria 4](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/) も順次開放中です。Plus のポイントがもらえることと Lyria 4 を選べることは別なので、自分のモデル一覧を見てください。
+
+最初の試作では夜中にパソコンに向かう場面に 1 曲、ゲームの謎解きに 1 曲、ひらめいたところでもう 1 曲。各 2 パターンで計 6 曲、30 ポイントでした。
+
+単独で聴けば悪くないのに、映像に戻したら、ほんの数十秒の間に曲が替わることばかり気になっちゃって。
+
+しかもプロンプトにはっきり `no vocals, no lyrics` って書いたのに、1 曲は歌い始めました。こっちのナレーションもまだ録ってないんですけど！
+
+長い曲に作り直すときも、元のプロンプトにあったレ、ミ、ラの 3 音を軸にしました。夜中の作業中はピアノ、ゲームではオルゴール。セリフが入るところには少し余白を残してもらいます。
+
+今の仮編集は 8 分ちょっとで全部で 3 曲。ひらめく直前に一度音楽を止めて、最後にあの机に戻ると、冒頭の曲も一緒に帰ってきます。
 
 ## Gemini Notebook（NotebookLM）
 
 - [Gemini Notebook](https://notebook.google/)
-    
 
 これは学生にとっては、これまで紹介した多くの機能よりずっと長く使えるかもしれません（すっとぼけ
 
@@ -249,7 +301,7 @@ Pro では作成できるノートブックの数も、1 つのノートブッ�
 
 最後に忘れちゃいけないのが、Google AI Pro はそれ自体が Google One のサブスクリプションでもあるということです
 
-現在公式サイトで案内されている標準の Pro プランには 5TB のクラウドストレージが含まれており、Google Drive、Google Photos、Gmail で利用できます。具体的な容量は自分のアカウント表示を確認してください
+5 TB のプランなら Google ドライブ、Google フォト、Gmail で共有できます。[Google AI Pro の特典ページ](https://support.google.com/googleone/answer/14534406?hl=en)には今 5 TB と 10 TB の両方が載っているので、自分のプランを確認してください。
 
 ただ、写真やファイルを保存するだけじゃなく、自分のサーバーや各種開発プロジェクトを抱えている人にとっては、この 5TB にはほかにも面白い使い道があります
 
@@ -282,29 +334,19 @@ Restic で暗号化・増分バックアップ・重複排除を行い、Rclone 
 
 ### その他の特典
 
-ほかにも私がまだ使えていない特典として、一部プランや地域で提供されている YouTube Premium Lite、Google Home Premium、Google Health Premium、Gmail や Google Docs 内の Gemini 機能、米国リージョンの Google アカウント向けの Google Voice 仮想番号などがあります
+コメントで YouTube Premium Lite も好評でした。見直すと、[一部の有料 Pro プラン](https://support.google.com/googleone/answer/14534406?hl=en)には個人版 Lite が自動でついてきます。普通の動画の広告は減りますが、音楽、ショート、検索や閲覧中には出ることも。YouTube Music Premium は含まれません。
 
-このあたりは掘り下げませんが、気になる方は自分の Google One 特典ページを覗いてみてください。地域によって受け取れる内容もけっこう違いますからね
+Google Home Premium や Google Health Premium は地域や機器次第です。以前触れた米国の [Google Voice の無料番号](https://support.google.com/voice/answer/9249103?hl=en)は単独の無料版があるので、そのために Pro に入る必要はありません。
 
 [Google AI サブスクリプション特典比較](https://gemini.google/subscriptions/)
 
 ## ファミリーグループ
 
-仲の良い友人や、ファミリーグループの条件を満たす別アカウント、あるいは本当の家族がいるなら（すっとぼけ、メインアカウントで Pro 以上の会員になったあと、ファミリー共有機能もチェックしてみてください
+同じ国や地域に住む対象の家族をあと 5 人まで追加できます。6 人で使えるのと、6 人に 1 人分ずつ配られるのとでは、ずいぶん違いますよ。
 
-条件を満たすサブスクリプション特典を、最大 5 人のファミリーメンバーと共有できます
-
-ただし、ファミリーグループに入ったからといって、他のメンバーもフルの特典をそのまま受けられるわけではありません
-
-現在注意しておきたいポイントは以下の通りです
-
-- Google One のクラウドストレージ容量は共有されます
-- AGY の利用枠にも共有制限があります
-- ファミリーグループのメンバーは、サブスクの親アカウントの毎月10ドルの特典クレジットを個別に受け取ることはできません
-- Flow のサブスクリプションクレジットにはファミリー共有プールがあり、各アカウント自身の毎日無料クレジットとは区別されます
-- Gemini App と AI Studio の利用枠はアカウントごとに計算されます
-
-[Google One ファミリー共有の説明](https://support.google.com/googleone/answer/9004015?hl=en)
+- Google One の容量は共有しますが、ファイルまで勝手に家族に見えるわけではありません。
+- [ファミリー共有の説明](https://support.google.com/googleone/answer/9004015?hl=en)に Flow と Antigravity が名指しされています。一部の上限は家族全体で共通なので、さっきの 1,000 ポイントを 6 倍しないように。
+- [Colab の計算ユニット](https://support.google.com/googleone/answer/14534406?hl=en)はファミリーの管理者に付与されます。Google Developer Program の有料特典も共有されないので、残りの 5 人が 10 ドルずつ受け取ることはできません。
 
 # おわりに
 

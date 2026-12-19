@@ -536,3 +536,5 @@ Après tout, l'exercice n'est qu'une partie du processus : ce qu'on mange, comme
 - [NHS : Exercices de force et de souplesse](https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/)
     
 - [American Heart Association : Entraînement en force et contre résistance](https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/strength-and-resistance-training-exercise)
+
+À suivre : [[beginner-fitness-04|Tutoriel fitness pour débutants — Alimentation saine]]
