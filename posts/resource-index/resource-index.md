@@ -141,7 +141,7 @@ draft: false
 | [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | OpenClaw 技能集合。 | 看分类和技能组织方式。 | 开源仓库，看 License。 |
 | [agency-agents](https://github.com/msitarzewski/agency-agents?tab=readme-ov-file#-multi-tool-integrations) | AI Agent 角色库。 | 学习多 Agent 分工和提示词结构。 | 开源仓库，看 License。 |
 | [claude-desktop-app](https://github.com/pretend1111/claude-desktop-app) | Claude 桌面助手项目。 | 看实现方式或本地运行。 | 需要 Claude API，注意密钥安全。 |
-| [free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) | 免费 LLM API 资源清单。 | 做调研，不要直接把生产流量压上去。 | 免费资源不稳定，安全性和条款自查。 |
+| [awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) | 免费 LLM API 资源清单。 | 做调研，不要直接把生产流量压上去。 | 免费资源不稳定，安全性和条款自查。 |
 | [HuntScreens](https://huntscreens.com/zh) | AI 工具/产品发现。 | 按分类找新工具。 | 导航站，各工具条件不同。 |
 | [Inferri](https://inferri.com/zh-CN) | AI 开源项目导航。 | 搜项目和趋势。 | 导航站，各项目 License 不同。 |
 | [AIHOT](https://aihot.virxact.com/) | AI 工具导航。 | 按分类查。 | 导航站，各工具条件不同。 |
