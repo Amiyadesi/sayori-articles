@@ -48,5 +48,5 @@ the build does not present the Chinese original as a translated page.
 ## License
 
 Unless a file says otherwise, original text and structured content are available
-under [CC BY 4.0](./LICENSE). Third-party quotations, trademarks, embeds, and
+under [BYNC-1.0](./LICENSE). Third-party quotations, trademarks, embeds, and
 linked media retain their original rights.
