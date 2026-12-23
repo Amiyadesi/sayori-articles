@@ -2,9 +2,9 @@
 title: "Du hast Google AI Pro gekauft, nicht nur Gemini Pro"
 published: 2026-12-15
 created: 2026-12-15
-updated: 2026-12-15
-lastEdited: 2026-12-15
-updateCount: 1
+updated: 2026-12-23
+lastEdited: 2026-12-23
+updateCount: 2
 description: "Am Black Friday habe ich Google AI Pro abonniert. Neben Gemini und der Neon-Kombi gibt’s monatlich 200 CU bei Colab, Entwicklerguthaben und Flow. Auf eure Tipps hin habe ich Animation und Musik fürs nächste Video ausprobiert und herausgefunden, wie sich die 10 Dollar nutzen lassen."
 image: ""
 tags:

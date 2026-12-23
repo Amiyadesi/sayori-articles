@@ -2,9 +2,9 @@
 title: "あなたが買ったのは Google AI Pro であって、Gemini Pro ではない"
 published: 2026-12-15
 created: 2026-12-15
-updated: 2026-12-15
-lastEdited: 2026-12-15
-updateCount: 1
+updated: 2026-12-23
+lastEdited: 2026-12-23
+updateCount: 2
 description: "ブラックフライデーに契約した Google AI Pro。Gemini とネオン＆ドラゴンコンビのほかに、Colab が毎月 200 CU、開発者向けクレジット、それに Flow。コメントを参考に次の動画のアニメと音楽を作ってみました。例の 10 ドルの使い道もようやく判明！"
 image: ""
 tags:

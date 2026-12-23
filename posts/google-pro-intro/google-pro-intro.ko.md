@@ -2,9 +2,9 @@
 title: "당신이 산 건 Google AI Pro지, Gemini Pro가 아닙니다"
 published: 2026-12-15
 created: 2026-12-15
-updated: 2026-12-15
-lastEdited: 2026-12-15
-updateCount: 1
+updated: 2026-12-23
+lastEdited: 2026-12-23
+updateCount: 2
 description: "블랙 프라이데이에 구독한 Google AI Pro. Gemini와 네온롱 조합 말고도 매달 Colab 200 CU에 개발자 크레딧, Flow까지 있더라고요. 댓글을 보고 다음 영상의 애니메이션과 음악을 만들어 봤어요. 그 10달러를 어디에 쓰는지도 알아냈고요!"
 image: ""
 tags:
