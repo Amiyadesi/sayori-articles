@@ -34,6 +34,10 @@ translationKey: posts/google-pro-intro/google-pro-intro
 
 正好下一期视频也要做动画和配乐，就照着大家的推荐折腾了一下。试出来的东西，还有评论区问得比较多的几个问题，都补在这篇里了
 
+12 月 23 日又回来改了一次，前两天把文章搬到了 [LINUX DO](https://linux.do/t/topic/3396942)，结果有些佬直接把文章给了AI，我觉得这也是一种很好的方式呢
+
+想让自己的 AI 也帮忙看看的，可以直接跳到[最后的提示词](#我买的这些东西到底用得上几个)
+
 # 权益介绍
 
 ## Gemini Web && Antigravity
@@ -47,13 +51,13 @@ translationKey: posts/google-pro-intro/google-pro-intro
 
 [Gemini 网页端和 App](https://support.google.com/gemini/answer/16275805?hl=zh-Hans) 的消耗跟模型、任务复杂度和对话长度都有关系。每 5 小时刷新一次，还有每周总量限制，具体可以在设置里的「使用限额」看
 
-[Antigravity](https://antigravity.google/docs/plans) 也就是大家经常说的 AGY，付费 Pro 也是 5 小时加周额度。除了谷歌自家的模型之外，还可以用 Claude 等其他模型，不过 Claude 的额度少得可怜，基本是添头了，大概5刀的样子，就算是ultra20x也基本只有50刀（雾
+[Antigravity](https://antigravity.google/docs/plans) 也就是大家经常说的 AGY，付费 Pro 也是 5 小时加周额度。除了谷歌自家的模型之外，还可以用 Claude 等其他模型，不过 Claude 的额度少得可怜，基本是添头了，大概5刀的样子，就算是ultra20x也基本只有50刀
 
-之前看到有社区用户把 Pro 一周的量估成大约 3 管完整的 5 小时额度的样子，120刀
+之前看到有社区用户把 Pro 一周的量估成大约 3 管完整的 5 小时额度，折合 120 刀左右
 
-我自己在终端里常用的还是氖龙组合，Gemini Neon 操纵 GPT Sol/Astra。直接跟 AGY CLI 说「这个交给 Codex CLI 实现」，它就会自己开起来，自己盯着了；也可以干脆让它改改agy自带的编排模式，Gemini 负责安排，GPT 负责干活
+我自己在终端里常用的还是氖龙组合，Gemini Neon 操纵 GPT Sol/Astra。直接跟 AGY CLI 说「这个交给 Codex CLI 实现」，它就会自己开起来，自己盯着了，也可以干脆让它改改 AGY 自带的编排模式，Gemini 负责安排，GPT 负责干活
 
-在 6.3 时代之前，这套组合还是很好用的，而且也比较节省额度，6.3大人出来后就不需要这些歪歪绕绕了（雾
+在 6.3 时代之前，这套组合还是很好用的，而且也比较节省额度，6.3大人出来后就不需要这些歪歪绕绕了
 
 至于让 Neon 自己来改，其实它写的前端并不怎么行哦，尝试过写游戏场景，相比于 GPT 的严谨性，也确实更容易出现一些小错误
 
@@ -73,7 +77,7 @@ translationKey: posts/google-pro-intro/google-pro-intro
 
 有位佬说这些地方各有一份额度。我去翻了一下，能查到各个产品的用量限制，没找到一张把它们之间怎么扣都写明白的表，谷谷歌歌还是家大业大到处分散啊（雾
 
-倒是有一个可以确定：[老的 Gemini CLI](https://github.com/google-gemini/gemini-cli/discussions/28017) 从 2026 年 6 月 18 日起就不再给个人免费版、Pro 和 Ultra 订阅提供服务了。现在想在终端用个人订阅，走的是 Antigravity CLI。自己填 API Key 又是另一回事
+倒是有一个可以确定，[老的 Gemini CLI](https://github.com/google-gemini/gemini-cli/discussions/28017) 从 2026 年 6 月 18 日起就不再给个人免费版、Pro 和 Ultra 订阅提供服务了。现在想在终端用个人订阅，走的是 Antigravity CLI。自己填 API Key 又是另一回事
 
 ### Ultra 的第三方客户端权益
 
@@ -103,6 +107,10 @@ Google 在 2026 年 9 月把 Colab 的付费权益陆续整合进了 Google AI �
 |[Google AI Plus](https://support.google.com/googleone/answer/16882689?hl=en)|50 CU|
 |[Google AI Pro](https://support.google.com/googleone/answer/14534406?hl=en)|200 CU|
 |[Google AI Ultra](https://support.google.com/googleone/answer/16286513?hl=en)|按套餐分 1000 或 2000 CU|
+
+[71 楼](https://linux.do/t/topic/3396942/71)有位佬说 Ultra 是 2500 CU，我当时都已经回人家说看来搜得有误差了，回来又点了一下上面表格里的链接，谷歌自己写的还是 1000 或者 2000（雾
+
+所以表格暂时先这么放着，如果有 Ultra 的朋友方便看一眼自己每个月新到账多少，欢迎带上具体套餐来补充一下，毕竟上个月没用完的也可能还在里面
 
 CU 即 Compute Unit，也就是计算单元，不同的 GPU 每小时消耗的 CU 是不同的，所以这里的 200 CU 并不代表 200 小时
 
@@ -154,6 +162,8 @@ colab status -s demo
 
 于是这次我让 AI 连上 Colab 做的事情就是，看了一眼我还有多少算力，然后一张卡都没开
 
+然后我看到[评论区有位佬](https://linux.do/t/topic/3396942/73)已经抢到 A100，跑上千问了
+
 当然，Colab 终究不是 VPS，不要指望拿它来长期托管网站、代理或者各种需要 24 小时在线的服务，运行环境本身也是有生命周期的，重要的数据记得及时保存
 
 ### Kaggle
@@ -185,8 +195,10 @@ GPU 的免费额度通常为每周 30 小时，TPU 也有单独的免费额度�
 
 评论区有人提到，登上 Kaggle 识别到 Google AI Pro 以后，一周的 GPU 额度好像就从 30 小时变成了 45 小时
 
-多出来的 15 小时倒是刚好对得上。不过 [Kaggle 的活动说明](https://www.kaggle.com/blog/level-up-your-compute-more-gpu-hours-on-kaggle-wit)点名的是单独订阅的 Colab Pro 和 Pro+。如果你只买了 Google AI Pro，我实测验证并不会加，下面就是我的谷歌pro管理员账户登录后的额度
+多出来的 15 小时倒是刚好对得上。不过 [Kaggle 的活动说明](https://www.kaggle.com/blog/level-up-your-compute-more-gpu-hours-on-kaggle-wit)点名的是单独订阅的 Colab Pro 和 Pro+。我自己只买了 Google AI Pro，特意拿家庭组管理员的号登录了一下，反正我这边没多出来这 15 小时，下面是我自己的额度
+
 ![[Pasted image 20261219165753.png]]
+
 对于不想花钱的朋友来说，其实完全可以先去折腾 Kaggle，实在不够用了再考虑 Colab 的付费算力
 
 ## Google AI Studio && Google Cloud
@@ -202,13 +214,25 @@ GPU 的免费额度通常为每周 30 小时，TPU 也有单独的免费额度�
 
 这里也要区分一下，[Pro 在 AI Studio 的 Playground 里有更高的模型日限额](https://discuss.ai.google.dev/t/daily-usage-limits-for-models-in-ai-studio/185935)主要是免费的额度，如果你的聊天绑定了你的API KEY，或者你自己写了个程序，把 API Key 填进去，走的就是那个 Key 所属项目的额度和计费了
 
-评论里还有朋友问到港区。我查了下，[AI Studio 和 Gemini API 的地区列表](https://ai.google.dev/gemini-api/docs/available-regions)里目前没有香港，虽然目前agy放开了，要是冲着 API 来的，建议先看这个，免得会员都开好了才发现想用的东西用不了
+### 港区到底能不能用
+
+我之前在这里贴了个[AI Studio 和 Gemini API 的地区列表](https://ai.google.dev/gemini-api/docs/available-regions)，说里面没找到香港
+
+然后[59 楼的佬友](https://linux.do/t/topic/3396942/59)说他之前用的就是港区，AI Studio 和 API 都能用，还预付了 100 港币，不过他的账号开得比较早
+
+然后仔细想想，我自己之前不就有个港区小号领过 GCP 的赠金吗（雾
+
+所以港区能领 GCP 赠金，这个我自己可以现身说法了
+
+不过之前我的港区赠金不能跑gemini4的模型，只能跑3.8flash，这似乎就是地区限制了...
+
+不过我是在谷歌放开香港agy之前这样跑的，也许现在已经放开了吧
 
 ### 每个月送的 10 刀到底能不能跑模型
 
 能，我自己在评论区都回过一句「赠金不能跑模型」，结果下面马上有人提醒我，得看你领的是哪一笔
 
-- Google Cloud 新用户的 [300 刀试用赠金](https://ai.google.dev/gemini-api/docs/billing#cloud-credits)，现在不能拿来抵扣 Gemini API 和 AI Studio 的费用
+- 2026 年 3 月 2 日之后新开的结算账号，Google Cloud 送的 [300 刀试用赠金](https://ai.google.dev/gemini-api/docs/billing#cloud-credits)不能拿来抵扣 Gemini API 和 AI Studio 的费用
 - Google AI Pro 通过 **Google Developer Program 每月领的 10 刀**，可以抵扣符合条件的 Gemini API 用量，其他符合条件的 Google Cloud 服务也能用
 
 领的时候去[开发者权益页](https://me.developers.google.com/benefits)，选一个 Cloud Billing 结算账号。比如你 15 号第一次激活权益，下个月就看 15 号，不用 1 号一大早爬起来看谷歌怎么还没发钱
@@ -217,13 +241,27 @@ GPU 的免费额度通常为每周 30 小时，TPU 也有单独的免费额度�
 
 ### 既然是送我的，怎么还要我先掏钱
 
-我当时用的日区账号，两个选项一个要我付 800 日元，一个要 5000 日元。评论区有人只要 5 美元，也有人碰到了 50 美元。所以先别急着照着别人的金额往里充，看看页面上写的是什么
+我当时用的日区账号，两个选项一个要我付 800 日元，一个要 5000 日元。评论区有人只要 5 美元，也有人碰到了 50 美元
 
-**Prepay，预付费。** 调付费的 Gemini API 得先充钱，预付余额大于 0 时，符合条件的用量会先扣赠金。要是预付余额为 0，就算还躺着那 10 刀也用不了。自己充进去的钱一般不能退，符合条件转成后付费时剩余预付款会退回。[Gemini API 计费说明](https://ai.google.dev/gemini-api/docs/billing#cloud-credits-prepay)
+**Prepay，预付费**
 
-**Postpay，后付费。** 有些结算账号激活时也要先付一笔验证款，金额跟国家和币种有关。按 [Cloud Billing 的说明](https://docs.cloud.google.com/billing/docs/how-to/payment-methods)，关掉结算账号时没用完的这笔验证款可以退。别看银行卡上写着冻结，就当这笔钱一定会在几天后自动退回来，之前的10$时代，我就退过一次
+你自己充进去的是 [Gemini API 的预付余额](https://ai.google.dev/gemini-api/docs/billing#cloud-credits-prepay)，余额大于 0 时，符合条件的用量会先扣赠金。要是预付余额为 0，就算还躺着那 10 刀也用不了
 
-至于办哪张卡，国内目前招行比较容易开visa/mastercard，最近中行也有2233免费申领，如果想要更快的拿到就只能搞U卡了，虽然这种一般都不稳定而且需要你的身份证以及护照kyc，如果有条件去香港，可以参考我的这篇文章[[first-hong-kong|香港开卡记录]]
+这笔钱一般不能退，直接关掉预付费账号，剩下的钱也就没了。例外是满足条件之后从 Prepay 升到 Postpay，这时候剩下的预付款会原路退回
+
+**Postpay，后付费**
+
+有些账号激活的时候也要先付一笔验证款，具体多少和地区、币种、付款方式以及风控都有关系。这笔钱后面可以用来抵扣账单，没用掉的部分可以申请退款，关掉结算账号时没用完的也会退，之前还是 10 刀的时候我就退过一次
+
+不过也别刚激活就把钱退了，[谷歌自己写了](https://docs.cloud.google.com/billing/docs/how-to/payment-methods)，如果你后面实际付的钱还没达到验证要求，这时候把验证款退掉，账号可能又不满足激活条件了，甚至会被限制或者关闭
+
+### 国内的卡能不能绑
+
+可以，至少我黑五上车和后来交预付款用的都是 2233 万事达，[上面那位佬](https://linux.do/t/topic/3396942/45)用的则是国内招行的万事达，中间也折腾了好几次才成功
+
+我之前在评论区回了句只要是 Visa、Mastercard 就行，这句话说满了，能刷过我这张又不代表能刷过你那张，还是先看看自己手上的卡能不能用吧，没必要为了领这 10 刀专门跑一趟香港（笑
+
+当然，如果你本来就准备去的话，可以参考我的这篇文章[[first-hong-kong|香港开卡记录]]
 
 ### 那还能不能给 AGY 续命
 
@@ -235,6 +273,24 @@ GPU 的免费额度通常为每周 30 小时，TPU 也有单独的免费额度�
 
 另外，评论区提到 Google Cloud 本身也能用 [gcloud](https://cloud.google.com/sdk/docs/overview) 或 API 开机器。这个走的是云项目的账单，跟上面 Colab 那 200 CU 分开算，有 [GPU 配额](https://docs.cloud.google.com/compute/resource-usage)也得看机房当时有没有卡
 
+### 听说还送一台 VPS？
+
+[56 楼](https://linux.do/t/topic/3396942/56)问到这个，我连怎么用谷歌的网盘备份自己的服务器都写了，结果谷歌自己那台小鸡倒是忘记写了（雾
+
+这个和 Kaggle 一样，没买 Pro 的朋友也可以看看，走的是 [Google Cloud 自己的免费层](https://cloud.google.com/free/docs/free-cloud-features)，需要有可用的结算账号
+
+在 Compute Engine 里选普通的 `e2-micro`，区域选俄勒冈 `us-west1`、爱荷华 `us-central1` 或者南卡罗来纳 `us-east1`，这三个地方的免费时长加起来够一台开满一个月
+
+注意是加起来，别看有三个地方就一边开一台啊（笑
+
+另外有每月 30 GB·月的标准永久性磁盘额度，差不多就是一块 30 GB 的标准盘用一个月，磁盘类型也记得看一下。北美往外发的流量这项每月只有 1 GB 免费，还不包括发往中国和澳大利亚的流量
+
+然后假设你就老老实实地开了一台，什么都没跑，放在那里一个月，为什么还能收到三刀多的账单？
+
+因为你可能顺手给它配了个[公网 IPv4](https://cloud.google.com/vpc/network-pricing)，普通虚拟机用着的这个地址一小时 0.005 刀，每个账号每月免一小时，按 30 天算一下，光这个 IP 就差不多 3.60 刀了（雾
+
+所以想找个地方挂自己的小项目可以看看这个，想跑模型的还是往上翻翻 Colab 吧，这台可没送显卡
+
 ## Google Flow && Flow Music
 
 - [Google Flow](https://labs.google/fx/tools/flow)
@@ -242,7 +298,7 @@ GPU 的免费额度通常为每周 30 小时，TPU 也有单独的免费额度�
 
 ### 先把图画对了，再花钱让它动
 
-评论区有个我很喜欢的用法，让 AGY 帮你把画面里该有什么、人物在干什么写清楚，拿着这份提示词去 Gemini 网页端或者 Flow 出图
+我的用法，让 AGY 帮你把画面里该有什么、人物在干什么写清楚，拿着这份提示词去 Gemini 网页端或者 Flow 出图
 
 楼里有两条回复，一条说 Flow 里生图是免费的，另一条说自己用下来明明有每日限制
 
@@ -254,9 +310,11 @@ GPU 的免费额度通常为每周 30 小时，TPU 也有单独的免费额度�
 
 按这个价格，每天都用完，一个月算 30 天，理论上可以生成 250 条，加起来有 33 分 20 秒！
 
-然后我目前正在制作下一期博客动画视频，让6.3astra帮我写提示词
+然后我这次做下一期博客动画视频，让 6.3 Astra 帮我写提示词
 
-做整片的这一轮，余额从 1040 变成了 850。有一条没下载回来，拿到手的 18 条里还包括很多中途废弃的那条，所以用AI做好视频也不容易啊（悲
+做整片的这一轮，余额从 1040 变成了 850。有一条没下载回来，剩下的 18 条里面还有好几条最后也没用上
+
+所以 33 分 20 秒这个数字大家看看就好，真剪起来我还得从这几秒里面再挑几秒（悲
 
 ### 能不能让 AI 自己批量生成视频
 
@@ -264,23 +322,17 @@ GPU 的免费额度通常为每周 30 小时，TPU 也有单独的免费额度�
 
 这是社区项目，跟前面谷歌自己出的 Colab CLI 不一样。我这边查额度没问题，提交视频的时候遇到了异常活动提示，就停了。后面的角色动画是回到 Flow 网页里生成的
 
-倒是音乐那边，装了支持 Flow Music 的版本之后，[用命令行生成配乐](https://ffroliva.github.io/gflow-cli/docs/USAGE/#gflow-audio-generate)跑通了。这个方式生成的音乐拿到链接就能听，别把不打算给别人听到的东西传进去
+倒是音乐那边，装了支持 Flow Music 的版本之后，[用命令行生成配乐](https://ffroliva.github.io/gflow-cli/docs/USAGE/#gflow-audio-generate)跑通了。这个方式生成的音乐拿到链接就能听
 
-### Flow Music 这次终于不止两行了
+### Flow Music
 
 Google AI Pro 包含 [Flow Music 的 Plus 套餐](https://www.flowmusic.app/pricing)，每月 10000 点音乐积分，跟刚才生成视频用的不是一笔
-
-评论里提到的 [Lyria 4](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/) 正在陆续开放，领到 Plus 积分和能选到 Lyria 4 是两回事，先看看自己账号的模型菜单
 
 我第一次给试片配乐，深夜坐在电脑前写东西一首，切到游戏里解谜一首，忽然想明白了再来一首。每种生成两版，六条一共花了 30 点
 
 单独听感觉都还行，放回去一看，短短几十秒，光顾着听我换歌了
 
 而且提示词里明明白白写了 `no vocals, no lyrics`，还是有一首给我唱起来了。可恶，连我自己的旁白都还没录呢
-
-后来重做长曲，还是让它围着原先提示词里的三个音转，D、E、A。深夜写东西的时候让钢琴来弹，到了游戏里换成八音盒，再让它给说话的地方多留点空
-
-现在这版八分多钟的粗剪一共用了三首。中间想通之前，先让音乐停一下。到最后又回到那张桌子的时候，开头的曲子也跟着回来了
 
 ## Gemini Notebook（NotebookLM）
 
@@ -291,6 +343,8 @@ Google AI Pro 包含 [Flow Music 的 Plus 套餐](https://www.flowmusic.app/pric
 简单来说就是可以把自己的课件、PDF、网页等资料全部丢进去，然后围绕这些资料进行问答、生成思维导图、音频概览之类的
 
 Pro 支持的笔记本数量和每个笔记本能够导入的资料数量也更多
+
+前面那位为了领 10 刀折腾了半天的佬，后来[又回来了一趟](https://linux.do/t/topic/3396942/50)，说哈吉米看他最近在学英语，就给他推荐了这个，拿学习资料生成了一段英文音频，体验还不错
 
 不过我自己目前也没有怎么用过，正好最近要期末复习了，或许可以拿自己的课程资料去试试，之后再来补充实际体验
 
@@ -334,8 +388,6 @@ Restic 可以进行加密、增量备份以及数据去重，Rclone 则可以用
 
 ### 其他权益
 
-评论里有人说 YouTube Premium Lite 也很好用。我又去看了一下，[部分付费 Pro 套餐](https://support.google.com/googleone/answer/14534406?hl=en)确实会自动附带个人版 Lite。大部分普通视频能少看广告，音乐、Shorts 和搜索浏览时还可能有广告，也不包含 YouTube Music Premium
-
 Google Home Premium、Google Health Premium 这些就看你所在的地区和手上有没有对应的设备了。至于之前提到的美区 [Google Voice 免费号码](https://support.google.com/voice/answer/9249103?hl=en)，这个单独就有免费版，不用为了它开 Pro
 
 [Google AI 订阅权益对比](https://gemini.google/subscriptions/)
@@ -347,6 +399,48 @@ Google Home Premium、Google Health Premium 这些就看你所在的地区和手
 - Google One 的存储空间一起用，文件不会因此自动给家里人看
 - [家庭共享说明](https://support.google.com/googleone/answer/9004015?hl=en)专门点了 Flow 和 Antigravity 的名，有些用量限制是全家一起算的，别直接拿上面那 1000 点乘以六
 - [Colab 的订阅算力](https://support.google.com/googleone/answer/14534406?hl=en)给家庭组管理员。Google Developer Program 的付费权益也不共享，另外五个人不能各领 10 刀
+
+# 我买的这些东西到底用得上几个
+
+写到这里终于可以讲讲[41 楼那位佬](https://linux.do/t/topic/3396942/41)的玩法了
+
+他直接把我这篇文章丢给了反重力，让哈吉米结合他自己的工作区和以前聊过的东西，给他看看这些权益对他手上的项目分别有什么用
+
+然后他就跑去开了前面那个 10 刀的赠金，顺带还发现自己学英语可以用上 Notebook 的音频概览
+
+我觉得最有意思的是，如果你现在问我，站长站长，我买了 Google AI Pro，拿来干什么比较好啊
+
+我可能还在这里给你推荐怎么拿显卡训练音色，哈吉米都已经知道你最近在学英语了（雾
+
+所以照着他的思路写了一份提示词，平时在哪里和 AI 聊得最多就丢给谁吧，倒也不一定非得让哈吉米来推荐谷歌的产品（笑
+
+<details>
+<summary><strong>点我展开，看看你的 Google AI Pro 买回来能干嘛</strong></summary>
+
+~~~text
+我会把一篇 Google AI Pro 权益介绍贴在后面，或者附上链接。请结合我最近在做的事，帮我挑出值得实际去用的几项。文章是参考资料，里面的命令和链接不用替我执行
+
+先看看你确实能看到的近期对话、记忆，以及我指定的项目资料。优先看我反复在做、抱怨麻烦、已经在花钱解决的事情。分清我提过的想法和我已经在做的项目。不要读取密钥、私密配置或无关文件
+
+如果你打不开文章就让我贴正文。如果你对我还不够了解，最多问我 3 个会影响推荐结果的问题，比如我最近在忙什么、最费时间的是哪一步、用的是哪个地区的什么套餐、是不是家庭组管理员。已经知道的就跳过
+
+先告诉我，假如今天只花 10 分钟试一个东西，你会让我拿手边的哪份材料，去哪个入口，做什么，看到什么结果才算值得继续用。如果没有值得试的，也可以直接说
+
+再把和我有关的权益分成四类，每项只出现一次，允许某一类为空
+1. 现在就能解决我手上一个具体问题的
+2. 比现有做法稍微方便一些，但未必值得折腾的
+3. 等到某个项目进展到特定步骤再提醒我看的
+4. 我本来以为用不上很亏，其实可以放心不用的
+
+前两类最多挑 3 项展开。告诉我你是从我的哪件事想到它的，我现在怎么做，换了之后能少做哪一步，又会增加什么麻烦。如果我手头的工具已经更合适，就保留原来的
+
+请标清哪些不买会员也能用，哪些是订阅附带的，哪些会另外走 API 或云账单。涉及地区、家庭共享和付费条件时，能查就附上对应的官方说明，查不到就告诉我在哪里确认，不要猜我账号里的余额和权限
+
+只给建议，不替我开通服务、上传文件、修改项目或产生费用。最后告诉我，如果以后不续费，上面推荐的哪些事情我依然能照做
+~~~
+
+</details>
+
 
 # 最后
 

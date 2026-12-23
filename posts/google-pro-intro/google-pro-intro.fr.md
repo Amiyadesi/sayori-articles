@@ -35,6 +35,10 @@ J’ai relu. Ah oui. Deux lignes.
 Justement, il me fallait des animations et de la musique pour l’épisode suivant. J’ai essayé vos suggestions et ajouté ici mes retours et les réponses aux questions les plus fréquentes.
 
 
+Je suis revenu compléter cet article le 23 décembre. Après l'avoir publié sur [LINUX DO](https://linux.do/t/topic/3396942), j'ai vu des lecteurs le donner directement à leur IA : c'est une très bonne idée aussi.
+
+Pour demander à votre IA de regarder, rendez-vous au [prompt de la fin](#我买的这些东西到底用得上几个).
+
 # Tour d'horizon des avantages
 
 ## Gemini Web && Antigravity
@@ -105,6 +109,10 @@ En septembre 2026, Google a commencé à intégrer les avantages payants de Cola
 |[Google AI Pro](https://support.google.com/googleone/answer/14534406?hl=en)|200 CU|
 |[Google AI Ultra](https://support.google.com/googleone/answer/16286513?hl=en)|1 000 ou 2 000 CU selon la formule|
 
+Une personne au [commentaire 71](https://linux.do/t/topic/3396942/71) indique 2 500 CU pour Ultra. J'avais répondu que ma recherche était peut-être erronée, puis j'ai rouvert les liens du tableau : Google indique toujours 1 000 ou 2 000.
+
+Je laisse donc le tableau ainsi pour l'instant. Si vous avez Ultra et pouvez vérifier le montant nouvellement crédité chaque mois, indiquez aussi votre formule : le solde peut inclure des unités inutilisées du mois précédent.
+
 CU signifie *Compute Unit*, c'est-à-dire unité de calcul. Comme chaque GPU consomme un nombre différent de CU par heure, 200 CU ne veulent pas dire 200 heures.
 
 Vous pouvez consulter le taux de consommation horaire exact une fois connecté à un environnement d'exécution.
@@ -155,6 +163,8 @@ Pour l’animation, je comptais détourer la main qui tient le stylo afin que le
 
 Bilan de la mission confiée à l’IA sur Colab : regarder combien de calcul il me restait. Pas un seul GPU démarré.
 
+J'ai ensuite vu [un lecteur](https://linux.do/t/topic/3396942/73) qui avait déjà obtenu une A100 et y faisait tourner Qwen.
+
 Bien entendu, Colab n'est pas un VPS : n'espérez pas y héberger durablement un site web, un proxy ou un quelconque service censé rester en ligne 24 h/24. Les environnements ont une durée de vie limitée, alors pensez à sauvegarder vos données importantes à temps.
 
 ### Kaggle
@@ -182,11 +192,11 @@ Kaggle propose en outre un avantage croisé plutôt intéressant :
 |Colab Pro|15 heures|
 |Colab Pro+|30 heures|
 
-Dans un notebook Kaggle, on peut passer par `File → Link to Colab` pour lier son abonnement Colab, et les heures offertes en bonus ne consomment pas les CU de Colab.
+Dans un notebook Kaggle, on peut passer par File → Link to Colab pour lier son abonnement Colab, et les heures offertes en bonus ne consomment pas les CU de Colab.
 
 Selon un commentaire, en se connectant à Kaggle avec Google AI Pro, on passerait de 30 à 45 heures de GPU par semaine.
 
-Les 15 heures de plus correspondent bien. Seulement, [l’annonce de Kaggle](https://www.kaggle.com/blog/level-up-your-compute-more-gpu-hours-on-kaggle-wit) cite les abonnements Colab Pro et Pro+ souscrits séparément. J’ai testé avec Google AI Pro seul, sans augmentation. Voici le quota affiché avec le compte responsable de mon abonnement :
+Les 15 heures supplémentaires correspondent bien. Mais [l'annonce de Kaggle](https://www.kaggle.com/blog/level-up-your-compute-more-gpu-hours-on-kaggle-wit) mentionne les abonnements Colab Pro et Pro+ souscrits séparément. Je n'ai acheté que Google AI Pro et j'ai vérifié avec le compte administrateur de mon groupe familial : chez moi, ces 15 heures ne se sont pas ajoutées. Voici mon quota :
 ![[Pasted image 20261219165753.png]]
 Pour ceux qui ne veulent pas dépenser d'argent, autant commencer par explorer Kaggle, et ne se tourner vers la puissance payante de Colab que si cela ne suffit plus.
 
@@ -203,13 +213,25 @@ On peut également y récupérer une clé API Gemini pour intégrer Gemini dans 
 
 [Le plafond quotidien plus élevé de Pro dans le Playground d’AI Studio](https://discuss.ai.google.dev/t/daily-usage-limits-for-models-in-ai-studio/185935) concerne surtout le quota gratuit. Si vous associez une clé API à votre conversation ou l’utilisez dans votre programme, les quotas et la facturation du projet auquel elle appartient s’appliquent.
 
-On m’a posé la question pour Hong Kong. AGY y est désormais accessible, mais Hong Kong ne figure toujours pas dans la [liste des régions couvertes par AI Studio et l’API Gemini](https://ai.google.dev/gemini-api/docs/available-regions). Si vous visez l’API, vérifiez avant de vous abonner.
+### Est-ce utilisable à Hong Kong ?
+
+J'avais indiqué que Hong Kong n'apparaissait pas dans la [liste des régions d'AI Studio et de l'API Gemini](https://ai.google.dev/gemini-api/docs/available-regions).
+
+Puis [un lecteur au commentaire 59](https://linux.do/t/topic/3396942/59) a expliqué avoir utilisé les deux avec un compte de Hong Kong et prépayé 100 dollars hongkongais, mais son compte avait été ouvert assez tôt.
+
+En y repensant, j'avais moi-même obtenu des crédits GCP avec un compte secondaire de Hong Kong !
+
+Je peux donc confirmer que c'est possible.
+
+En revanche, à l'époque, mes crédits de Hong Kong ne pouvaient faire tourner que 3.8 Flash, pas Gemini 4 : cela ressemble à une restriction régionale.
+
+C'était avant l'ouverture d'AGY à Hong Kong ; la situation a peut-être changé depuis.
 
 ### Les 10 $ mensuels permettent-ils d’utiliser les modèles ?
 
 Oui. J’avais même répondu que les crédits ne le permettaient pas. On m’a tout de suite rappelé que ça dépendait des crédits !
 
-- Les [300 $ d’essai offerts](https://ai.google.dev/gemini-api/docs/billing#cloud-credits) aux nouveaux clients Google Cloud ne couvrent plus l’API Gemini ni AI Studio.
+- Pour les comptes de facturation ouverts après le 2 mars 2026, les [300 dollars de crédit d'essai Google Cloud](https://ai.google.dev/gemini-api/docs/billing#cloud-credits) ne couvrent pas l'API Gemini ni AI Studio.
 - Les **10 $ mensuels du Google Developer Program** inclus avec Google AI Pro couvrent les usages admissibles de l’API Gemini et d’autres services Google Cloud.
 
 Sur la [page des avantages développeur](https://me.developers.google.com/benefits), choisissez un compte Cloud Billing. Si vous activez l’avantage le 15, rendez-vous le 15 du mois suivant. Inutile de vous lever à l’aube le 1er pour voir si Google a payé.
@@ -218,13 +240,27 @@ Selon la [FAQ](https://developers.google.com/profile/help/benefits), chaque vers
 
 ### Si c’est offert, pourquoi avancer de l’argent ?
 
-Sur mon compte japonais, j’avais le choix entre 800 et 5 000 yens. Certains ont vu 5 $, d’autres 50 $. Lisez ce qu’indique votre écran avant de verser la même somme que le voisin.
+Sur mon compte japonais, j'avais le choix entre 800 et 5 000 yens. Certains lecteurs ont vu 5 dollars, d'autres 50.
 
-**Prepay, le prépaiement.** Pour l’API Gemini payante, il faut d’abord approvisionner le compte. Si le solde prépayé est positif, les crédits offerts admissibles passent en premier. À zéro, même les 10 $ encore disponibles sont inutilisables. Les versements sont normalement non remboursables, sauf pour le solde restant lors d’un passage autorisé à Postpay. [Facturation de l’API Gemini](https://ai.google.dev/gemini-api/docs/billing#cloud-credits-prepay)
+**Prepay : paiement anticipé**
 
-**Postpay, le paiement après utilisation.** Certains comptes exigent un versement de validation à l’ouverture. Son montant varie selon le pays et la devise. D’après [Cloud Billing](https://docs.cloud.google.com/billing/docs/how-to/payment-methods), la part inutilisée est remboursable à la clôture. Un montant bloqué sur la carte ne revient pas forcément automatiquement après quelques jours. J’ai eu un remboursement à l’époque où c’était 10 $.
+L'argent que vous versez constitue le [solde prépayé de l'API Gemini](https://ai.google.dev/gemini-api/docs/billing#cloud-credits-prepay). Tant qu'il est positif, les crédits promotionnels couvrent d'abord les usages admissibles. S'il est à zéro, les 10 dollars de crédit ne suffisent pas.
 
-En Chine continentale, il est assez facile actuellement de demander une Visa ou une Mastercard chez China Merchants Bank. Bank of China a aussi proposé la carte 2233 gratuitement. Les cartes crypto sont plus rapides, mais souvent peu fiables et exigent généralement une pièce d’identité et un passeport pour la vérification. Si vous pouvez aller à Hong Kong, voici [[first-hong-kong|mon expérience sur place]].
+Ce versement est généralement non remboursable : fermer un compte prépayé fait perdre le solde restant. Exception : après un passage admissible de Prepay à Postpay, le solde est remboursé sur le moyen de paiement initial.
+
+**Postpay : paiement après utilisation**
+
+Certains comptes exigent aussi un versement de vérification à l'activation. Le montant dépend de la région, de la devise, du moyen de paiement et des contrôles de risque. Il peut servir à payer les factures ; la partie inutilisée peut être remboursée sur demande ou à la fermeture du compte de facturation. Je l'ai fait à l'époque où le montant était de 10 dollars.
+
+Attention toutefois à ne pas le faire rembourser juste après l'activation : [Google précise](https://docs.cloud.google.com/billing/docs/how-to/payment-methods) que si les paiements effectifs n'atteignent pas encore le seuil de vérification, un remboursement peut rendre le compte à nouveau inadmissible, voire entraîner sa restriction ou sa fermeture.
+
+### Peut-on utiliser une carte de Chine continentale ?
+
+Oui : j'ai utilisé une Mastercard 2233 de Bank of China pour mon achat du Black Friday et le prépaiement. [Un autre lecteur](https://linux.do/t/topic/3396942/45) a utilisé une Mastercard de China Merchants Bank, après plusieurs essais.
+
+J'avais dit qu'une Visa ou une Mastercard suffisait ; c'était trop catégorique. Que ma carte passe ne garantit pas que la vôtre passera. Essayez d'abord celle que vous avez : inutile de faire un voyage à Hong Kong juste pour 10 dollars (rire).
+
+Si vous comptiez y aller de toute façon, voici [[first-hong-kong|mon récit d'ouverture de cartes à Hong Kong]].
 
 ### Et pour prolonger la vie d’AGY ?
 
@@ -236,6 +272,24 @@ Je commencerais par un petit message. Attendez de voir la consommation et la dé
 
 On m’a rappelé que Google Cloud permet aussi de lancer des machines avec [gcloud](https://cloud.google.com/sdk/docs/overview) ou une API. C’est facturé au projet cloud, indépendamment des 200 CU Colab. Même avec un [quota GPU](https://docs.cloud.google.com/compute/resource-usage), encore faut-il qu’une carte soit disponible dans le centre de données.
 
+### Un VPS est-il inclus aussi ?
+
+La question au [commentaire 56](https://linux.do/t/topic/3396942/56) me l'a rappelé : j'ai expliqué comment sauvegarder mon serveur sur le stockage Google, mais oublié la petite machine de Google !
+
+Comme Kaggle, l'offre est accessible sans Pro : c'est le [niveau gratuit de Google Cloud](https://cloud.google.com/free/docs/free-cloud-features), avec un compte de facturation valide.
+
+Dans Compute Engine, choisissez une `e2-micro` standard en Oregon `us-west1`, dans l'Iowa `us-central1` ou en Caroline du Sud `us-east1`. Les heures gratuites cumulées sur ces trois régions suffisent à faire tourner une machine pendant un mois.
+
+Elles sont cumulées : ne lancez pas une machine dans chaque région (rire).
+
+Il y a aussi 30 Go-mois de disque persistant standard par mois, soit environ un disque standard de 30 Go pendant un mois : vérifiez bien le type de disque. Le trafic sortant d'Amérique du Nord ne comprend qu'1 Go gratuit par mois, hors trafic vers la Chine et l'Australie.
+
+Pourquoi recevoir quand même une facture de plus de 3 dollars après avoir laissé une seule machine inactive tout le mois ?
+
+Vous lui avez peut-être attribué une [IPv4 publique](https://cloud.google.com/vpc/network-pricing). Celle d'une VM ordinaire coûte 0,005 dollar par heure, avec une heure gratuite par compte et par mois. Sur 30 jours, l'IP seule revient à environ 3,60 dollars.
+
+Cela peut convenir à un petit projet ; pour faire tourner des modèles, remontez plutôt à Colab : cette machine n'a pas de GPU.
+
 ## Google Flow && Flow Music
 
 - [Google Flow](https://labs.google/fx/tools/flow)
@@ -243,7 +297,7 @@ On m’a rappelé que Google Cloud permet aussi de lancer des machines avec [gcl
 
 ### Réussir l’image avant de payer pour l’animer
 
-Une idée des commentaires que j’aime bien : faire décrire précisément la scène et l’action du personnage par AGY, puis reprendre le prompt dans Gemini sur le Web ou dans Flow pour créer l’image.
+Ma méthode : demander à AGY de décrire précisément la scène et l'action du personnage, puis utiliser ce prompt dans Gemini sur le Web ou Flow pour générer l'image.
 
 Quelqu’un disait que les images étaient gratuites dans Flow. Quelqu’un d’autre avait pourtant atteint une limite quotidienne.
 
@@ -255,9 +309,11 @@ La vidéo utilise des [crédits Flow](https://support.google.com/flow/answer/165
 
 À ce tarif, en dépensant tout chaque jour pendant 30 jours, ça ferait 250 clips. Soit 33 minutes et 20 secondes !
 
-Je prépare justement le prochain épisode animé du blog, avec 6.3 Astra pour m’aider à écrire les prompts.
+Pour le prochain épisode animé du blog, j'ai demandé à 6.3 Astra de m'aider à écrire les prompts.
 
-Pour cette série de plans, mon solde est passé de 1 040 à 850. Un clip n’a pas été récupéré et j’ai écarté pas mal des 18 téléchargés. Même avec l’IA, faire une bonne vidéo, c’est du boulot.
+Lors de cette session pour le film, mon solde est passé de 1 040 à 850. Une vidéo n'a pas été téléchargée et plusieurs des 18 restantes n'ont finalement pas été utilisées.
+
+Les 33 minutes et 20 secondes sont donc théoriques : au montage, il faut encore sélectionner quelques secondes parmi chaque séquence (tristesse).
 
 ### L’IA peut-elle générer toute une série de vidéos ?
 
@@ -265,23 +321,17 @@ La personne qui m’a conseillé Colab MCP m’a aussi parlé de [gflow-cli](htt
 
 Contrairement au CLI Colab de Google, c’est un projet communautaire. Le solde s’affichait bien, mais j’ai arrêté à l’apparition d’une alerte d’activité inhabituelle à l’envoi d’une vidéo. J’ai animé les personnages sur le site de Flow.
 
-Pour la musique, avec une version compatible Flow Music, [la génération en ligne de commande](https://ffroliva.github.io/gflow-cli/docs/USAGE/#gflow-audio-generate) a fonctionné. Toute personne ayant le lien peut écouter le résultat. N’y envoyez rien de confidentiel.
+Pour la musique, après installation d'une version compatible Flow Music, j'ai réussi à [générer une bande-son en ligne de commande](https://ffroliva.github.io/gflow-cli/docs/USAGE/#gflow-audio-generate). Les morceaux ainsi créés sont accessibles à toute personne disposant du lien.
 
-### Flow Music a enfin droit à plus de deux lignes
+### Flow Music
 
 Google AI Pro inclut [Flow Music Plus](https://www.flowmusic.app/pricing), soit 10 000 crédits musique par mois, distincts de ceux de la vidéo.
-
-Le déploiement de [Lyria 4](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/), dont vous m’avez parlé, est en cours. Avoir les crédits Plus ne garantit pas de pouvoir le choisir. Regardez la liste des modèles de votre compte.
 
 Pour le premier essai, j’avais prévu un morceau pour la séance nocturne devant l’ordinateur, un pour l’énigme du jeu, un pour le déclic. Deux versions de chaque, six pistes, 30 crédits.
 
 Séparément, ça passait bien. Sur ces quelques dizaines de secondes d’animation, je n’entendais plus que les changements de musique.
 
 Et malgré le `no vocals, no lyrics` écrit noir sur blanc, un morceau s’est mis à chanter. Hé, je n’ai même pas encore enregistré ma voix !
-
-Pour les morceaux plus longs, j’ai gardé les trois notes du prompt initial : ré, mi, la. Au piano pour le travail de nuit, à la boîte à musique dans le jeu, avec de la place pour les dialogues.
-
-Le montage actuel dure un peu plus de huit minutes pour trois morceaux. La musique s’arrête juste avant le déclic. Et quand on retrouve le bureau à la fin, le thème du début revient aussi.
 
 ## Gemini Notebook (NotebookLM)
 
@@ -292,6 +342,8 @@ Pour les étudiants, cet outil risque de servir bien plus longtemps que pas mal 
 En gros, vous pouvez y balancer tous vos supports de cours, PDF, pages web et autres documents, puis poser des questions dessus, générer des cartes mentales, des résumés audio, etc.
 
 L'offre Pro augmente également le nombre de notebooks autorisés ainsi que le nombre de sources qu'on peut importer dans chacun d'eux.
+
+La personne qui avait passé du temps à obtenir les 10 dollars est [revenue commenter](https://linux.do/t/topic/3396942/50) : Gemini savait qu'elle apprenait l'anglais et lui a recommandé cet outil. Elle a généré un aperçu audio en anglais à partir de ses supports de cours et a trouvé l'expérience plutôt bonne.
 
 Je ne m'en suis pas encore vraiment servi moi-même, mais comme les révisions de fin de semestre approchent, c'est peut-être le moment de le tester avec mes propres cours — je viendrai compléter mon retour d'expérience plus tard.
 
@@ -335,8 +387,6 @@ On pourrait même y placer ses fichiers de projet pour ensuite les importer dans
 
 ### Autres avantages
 
-On m’a aussi vanté YouTube Premium Lite. Vérification faite, [certains abonnements Pro payants](https://support.google.com/googleone/answer/14534406?hl=en) incluent automatiquement la formule individuelle Lite. Moins de pubs sur la plupart des vidéos, mais il peut en rester sur la musique, les Shorts, dans la recherche et la navigation. YouTube Music Premium n’est pas inclus.
-
 Google Home Premium et Google Health Premium dépendent de la région et des appareils. Le [numéro américain gratuit Google Voice](https://support.google.com/voice/answer/9249103?hl=en) évoqué précédemment existe sans abonnement Pro.
 
 [Comparatif des avantages des abonnements Google AI](https://gemini.google/subscriptions/)
@@ -348,6 +398,49 @@ On peut ajouter jusqu’à cinq membres de sa famille admissibles vivant dans le
 - Vous partagez le stockage Google One, mais vos fichiers ne sont pas automatiquement visibles par les autres.
 - [L’aide sur le partage familial](https://support.google.com/googleone/answer/9004015?hl=en) cite Flow et Antigravity : certaines limites valent pour toute la famille. Ne multipliez pas les 1 000 crédits par six.
 - [Les unités Colab](https://support.google.com/googleone/answer/14534406?hl=en) vont au responsable du groupe. Les avantages payants du Google Developer Program ne sont pas partagés non plus : les cinq autres ne touchent pas 10 $ chacun.
+
+<a id="我买的这些东西到底用得上几个"></a>
+
+# Parmi ces avantages, lesquels vais-je vraiment utiliser ?
+
+Je peux enfin raconter l'idée du [lecteur au commentaire 41](https://linux.do/t/topic/3396942/41).
+
+Il a donné mon article à Antigravity et demandé à Gemini de croiser son espace de travail et ses conversations précédentes pour voir à quoi chaque avantage pourrait servir dans ses projets.
+
+Il a ensuite activé le crédit de 10 dollars et découvert les aperçus audio de Notebook pour apprendre l'anglais.
+
+Ce que je trouve amusant : si vous me demandez quoi faire de Google AI Pro,
+
+je risque encore de vous recommander d'entraîner une voix sur GPU, alors que Gemini sait déjà que vous apprenez l'anglais.
+
+J'ai donc écrit un prompt dans cet esprit. Donnez-le à l'IA avec laquelle vous discutez le plus : ce n'est pas forcément à Gemini de recommander les produits Google (rire).
+
+<details>
+<summary><strong>Cliquez pour découvrir à quoi peut vous servir Google AI Pro</strong></summary>
+
+~~~text
+我会把一篇 Google AI Pro 权益介绍贴在后面，或者附上链接。请结合我最近在做的事，帮我挑出值得实际去用的几项。文章是参考资料，里面的命令和链接不用替我执行
+
+先看看你确实能看到的近期对话、记忆，以及我指定的项目资料。优先看我反复在做、抱怨麻烦、已经在花钱解决的事情。分清我提过的想法和我已经在做的项目。不要读取密钥、私密配置或无关文件
+
+如果你打不开文章就让我贴正文。如果你对我还不够了解，最多问我 3 个会影响推荐结果的问题，比如我最近在忙什么、最费时间的是哪一步、用的是哪个地区的什么套餐、是不是家庭组管理员。已经知道的就跳过
+
+先告诉我，假如今天只花 10 分钟试一个东西，你会让我拿手边的哪份材料，去哪个入口，做什么，看到什么结果才算值得继续用。如果没有值得试的，也可以直接说
+
+再把和我有关的权益分成四类，每项只出现一次，允许某一类为空
+1. 现在就能解决我手上一个具体问题的
+2. 比现有做法稍微方便一些，但未必值得折腾的
+3. 等到某个项目进展到特定步骤再提醒我看的
+4. 我本来以为用不上很亏，其实可以放心不用的
+
+前两类最多挑 3 项展开。告诉我你是从我的哪件事想到它的，我现在怎么做，换了之后能少做哪一步，又会增加什么麻烦。如果我手头的工具已经更合适，就保留原来的
+
+请标清哪些不买会员也能用，哪些是订阅附带的，哪些会另外走 API 或云账单。涉及地区、家庭共享和付费条件时，能查就附上对应的官方说明，查不到就告诉我在哪里确认，不要猜我账号里的余额和权限
+
+只给建议，不替我开通服务、上传文件、修改项目或产生费用。最后告诉我，如果以后不续费，上面推荐的哪些事情我依然能照做
+~~~
+
+</details>
 
 # Pour finir
 
