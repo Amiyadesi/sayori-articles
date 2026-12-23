@@ -12,7 +12,7 @@ tags:
   - Self-analysis
 category: Personal Records
 draft: false
-alias: []
+alias: ""
 lang: en
 translationKey: posts/amiya-desi-intro/amiya-desi-intro
 ---

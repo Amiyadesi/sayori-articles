@@ -12,7 +12,7 @@ tags:
   - Selbstanalyse
 category: Persönliche Aufzeichnungen
 draft: false
-alias: []
+alias: ""
 lang: de
 translationKey: posts/amiya-desi-intro/amiya-desi-intro
 ---

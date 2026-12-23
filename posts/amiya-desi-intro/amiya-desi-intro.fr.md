@@ -12,7 +12,7 @@ tags:
   - Analyse personnelle
 category: Journal personnel
 draft: false
-alias: []
+alias: ""
 lang: fr
 translationKey: posts/amiya-desi-intro/amiya-desi-intro
 ---

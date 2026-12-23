@@ -14,7 +14,7 @@ tags:
   - AI
 category: 個人的な考え
 draft: false
-alias: []
+alias: ""
 lang: ja
 translationKey: posts/create-your-own-oc/create-your-own-oc
 ---

@@ -12,7 +12,7 @@ tags:
   - 自己分析
 category: 個人記錄
 draft: false
-alias: []
+alias: ""
 lang: zh-Hant
 translationKey: posts/amiya-desi-intro/amiya-desi-intro
 ---

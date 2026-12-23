@@ -14,7 +14,7 @@ tags:
   - AI
 category: 主觀思考
 draft: false
-alias: []
+alias: ""
 lang: zh-Hant
 translationKey: posts/create-your-own-oc/create-your-own-oc
 ---

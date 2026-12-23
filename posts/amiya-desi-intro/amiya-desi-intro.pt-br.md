@@ -12,7 +12,7 @@ tags:
   - Autoanálise
 category: Registros pessoais
 draft: false
-alias: []
+alias: ""
 lang: pt-BR
 translationKey: posts/amiya-desi-intro/amiya-desi-intro
 ---

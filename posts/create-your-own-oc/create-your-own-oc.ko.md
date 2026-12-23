@@ -14,7 +14,7 @@ tags:
   - AI
 category: 개인적인 생각
 draft: false
-alias: []
+alias: ""
 lang: ko
 translationKey: posts/create-your-own-oc/create-your-own-oc
 ---

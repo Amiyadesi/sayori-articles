@@ -14,7 +14,7 @@ tags:
   - AI
 category: Reflexões pessoais
 draft: false
-alias: []
+alias: ""
 lang: pt-BR
 translationKey: posts/create-your-own-oc/create-your-own-oc
 ---

@@ -12,7 +12,7 @@ tags:
   - 자기 분석
 category: 개인 기록
 draft: false
-alias: []
+alias: ""
 lang: ko
 translationKey: posts/amiya-desi-intro/amiya-desi-intro
 ---

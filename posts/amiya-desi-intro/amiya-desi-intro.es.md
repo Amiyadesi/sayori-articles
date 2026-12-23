@@ -12,7 +12,7 @@ tags:
   - Autoanálisis
 category: Diario personal
 draft: false
-alias: []
+alias: ""
 lang: es
 translationKey: posts/amiya-desi-intro/amiya-desi-intro
 ---

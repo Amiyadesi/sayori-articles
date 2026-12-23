@@ -14,7 +14,7 @@ tags:
   - AI
 category: Persönliche Gedanken
 draft: false
-alias: []
+alias: ""
 lang: de
 translationKey: posts/create-your-own-oc/create-your-own-oc
 ---
