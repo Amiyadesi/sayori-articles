@@ -143,7 +143,7 @@ translationKey: posts/resource-index/resource-index
 | [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | OpenClaw 技能集合。 | 看分類和技能組織方式。 | 開源倉庫，看 License。 |
 | [agency-agents](https://github.com/msitarzewski/agency-agents?tab=readme-ov-file#-multi-tool-integrations) | AI Agent 角色庫。 | 學習多 Agent 分工和提示詞結構。 | 開源倉庫，看 License。 |
 | [claude-desktop-app](https://github.com/pretend1111/claude-desktop-app) | Claude 桌面助手項目。 | 看實現方式或本地運行。 | 需要 Claude API，注意密鑰安全。 |
-| [free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) | 免費 LLM API 資源清單。 | 做調研，不要直接把生產流量壓上去。 | 免費資源不穩定，安全性和條款自查。 |
+| [awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) | 免費 LLM API 資源清單。 | 做調研，不要直接把生產流量壓上去。 | 免費資源不穩定，安全性和條款自查。 |
 | [HuntScreens](https://huntscreens.com/zh) | AI 工具/產品發現。 | 按分類找新工具。 | 導航站，各工具條件不同。 |
 | [Inferri](https://inferri.com/zh-CN) | AI 開源項目導航。 | 搜項目和趨勢。 | 導航站，各項目 License 不同。 |
 | [AIHOT](https://aihot.virxact.com/) | AI 工具導航。 | 按分類查。 | 導航站，各工具條件不同。 |

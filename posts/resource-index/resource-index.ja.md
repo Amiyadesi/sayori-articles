@@ -142,7 +142,7 @@ translationKey: "posts/resource-index/resource-index"
 | [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | OpenClaw スキル集。 | 分類やスキルの構成方法を見る。 | オープンソースリポジトリ。License を確認。 |
 | [agency-agents](https://github.com/msitarzewski/agency-agents?tab=readme-ov-file#-multi-tool-integrations) | AI Agent 役割ライブラリ。 | マルチ Agent の役割分担やプロンプト構造を学ぶ。 | オープンソースリポジトリ。License を確認。 |
 | [claude-desktop-app](https://github.com/pretend1111/claude-desktop-app) | Claude デスクトップアシスタントプロジェクト。 | 実装方法を見たりローカルで動かしたりする。 | Claude API が必要。キーの管理に注意。 |
-| [free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) | 無料 LLM API リソース一覧。 | 調査用。本番トラフィックを直接流すのは NG。 | 無料リソースは不安定。安全性と規約は自己責任で確認。 |
+| [awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) | 無料 LLM API リソース一覧。 | 調査用。本番トラフィックを直接流すのは NG。 | 無料リソースは不安定。安全性と規約は自己責任で確認。 |
 | [HuntScreens](https://huntscreens.com/zh) | AI ツール・プロダクト発掘。 | カテゴリ別に新しいツールを探す。 | ナビサイト。各ツールで条件が異なる。 |
 | [Inferri](https://inferri.com/zh-CN) | AI オープンソースプロジェクトナビ。 | プロジェクトやトレンドを検索。 | ナビサイト。各プロジェクトで License が異なる。 |
 | [AIHOT](https://aihot.virxact.com/) | AI ツールナビ。 | カテゴリ別に調べる。 | ナビサイト。各ツールで条件が異なる。 |
