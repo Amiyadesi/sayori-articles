@@ -1,11 +1,11 @@
 ---
-title: Get a Free Domain for Your New Blog, Then Show Up in Webmaster Communities
+title: "Get a Free Domain for Your Newly Built Blog and Show Your Face in Webmaster Communities"
 published: 2026-06-22
 created: 2026-06-22
-updated: 2026-10-17
-lastEdited: 2026-10-17
-updateCount: 9
-description: From DNSHE free subdomains and Cloudflare DNS to comment systems, Travellings, Moe ICP, and Forever Blog, giving your freshly set up blog a domain, interaction, and a little chance to be seen.
+updated: 2026-12-28
+lastEdited: 2026-12-28
+updateCount: 11
+description: "From free subdomain alternatives (DNSHE status, DigitalPlat DPDNS, is-a.dev, ClouDNS, dynv6) and Cloudflare DNS, to comment systems, Travellings, Moe-ICP, and the 10-Year Promise. Give your newly built blog a domain, some interaction, and a little chance to be seen."
 image: ""
 tags:
   - Tutorial
@@ -14,56 +14,65 @@ tags:
   - Official Student Benefits
 category: Tutorials & Guides
 draft: false
+alias: ""
 lang: en
 translationKey: posts/free-domain-and-web-community/free-domain-and-web-community
-alias: ""
 ---
 
-The previous post, [[astro-mizuki-blog-from-zero|build a simple blog with Sayori Lite]], covers GitHub, Cloudflare Pages, and an optional Obsidian writing workflow.
+In the previous post [[astro-mizuki-blog-from-zero|Build a Minimalist Blog with Sayori Lite]], I wrote about GitHub, Cloudflare Pages, and the optional Obsidian writing workflow.
 
-After setting it up, the default address probably looks something like this:
+Once you've set it up, the default address looks something like this:
 
 ```text
 https://你的项目名.pages.dev
 ```
 
-It works, but it still feels like something's missing.
+It works, but it still feels like something is missing.
 
-Now that you have a blog, the natural next step is to give it a proper domain and then show up in some webmaster communities. It's not about getting immediate traffic, but about transforming this website from "a project on my computer" into "a small place with a name on the internet."
+Now that the blog is up, the next natural step is to get a decent-looking domain and show your face in a few webmaster communities. Not to instantly harvest massive traffic, but to turn this site from "a project on my computer" into "a tiny place with a name on the internet."
 
-## Free Domains Are Good Enough for Now
+## A Free Domain Is Good Enough to Start (Updated December 2026)
 
-If you don't want to buy a domain just yet, you can start with a free subdomain to get some practice.
+If you don't want to buy a domain right now, you can practice with a free subdomain first.
 
-I currently recommend services like DNSHE:
+I used to use DNSHE quite a lot:
 
 [https://my.dnshe.com/](https://my.dnshe.com/)
 
 ![[Pasted image 20260623151351.png]]
 
-I currently prioritize suffixes like `cc.cd` that can be integrated with Cloudflare.
+However, checking back in December 2026, things have changed a bit on DNSHE: the basic free channel is still there, but the free quota for new users has been tightened to about 3 domains, plus a 180-day manual renewal reclamation rule. Also, the backend now features an optional "pay to upgrade to lifetime" and some premium paid suffixes. It's still fine for practicing, just don't expect it to be the "set-and-forget, lifetime free lunch" it used to be.
+
+If you find DNSHE's rules too annoying or just want to find some alternatives, here are some other reliable options in the community right now:
+
+- **DigitalPlat (`dpdns.org` etc.)**: A pretty popular free subdomain project over the past two years. The suffix is already in the Public Suffix List (PSL), so you can change the NS to host it directly on Cloudflare for your blog. The previously popular `.us.kg` has tightened up due to abuse, so switching to their `dpdns.org` is much easier now. Registration is done simply via GitHub authorization.
+- **is-a.dev (`你的名字.is-a.dev`)**: An open-source free domain aimed at developers. You apply and change DNS records by submitting Pull Requests on GitHub. It's perfect for hosting technical blogs and personal homepages, with a very geeky vibe.
+- **ClouDNS (free suffixes like `cloudns.net`)**: An old-school DNS provider. The free plan comes with free subdomains and full DNS records. Its main selling point is stability—it's highly unlikely to shut down overnight. The suffixes are a bit long, making them good for backup resolution and self-hosted services.
+- **dynv6 (`*.dynv6.net`)**: A veteran free DDNS service. If you're running a home router, NAS, or small services with a dynamic IP, this is a great go-to.
+
+Personally, I still prioritize suffixes where I can directly change the NS to connect to Cloudflare (such as `dpdns.org` or `cc.cd`).
 
 ![[Pasted image 20260622231201.png]]
 
-Free domains are suitable for these things:
+Free domains are great for:
 
-- Binding a custom domain to a Cloudflare Pages blog
+- Binding a custom domain to your Cloudflare Pages blog
 - Learning DNS resolution
 - Learning Cloudflare hosting
-- Preparing subdomains for future self-hosted services
+- Setting up subdomains for future self-hosted services
 
-They are not suitable for these things:
+They are NOT suitable for:
 
 - Long-term commercial projects
-- Main domain for important email
-- Brand entry point you can't afford to lose
-- Projects where you're completely unwilling to bear the risk of rule changes
+- Primary domains for important email addresses
+- Critical brand portals you can't afford to lose
+- Projects where you are absolutely unwilling to risk policy changes
 
-## DNSHE Boost Codes
+## DNSHE Referral Codes
 
-DNSHE has a boosting mechanism where you can help each other to get longer-term subdomains.
+DNSHE has a referral system where users can boost each other to get longer-lasting subdomains.
 
-I'll put a few boost codes here for now, and add more if I get new ones later:
+I'll leave a few referral codes here and add more later if needed:
 
 ```text
 VJC8UQYTPK
@@ -73,101 +82,101 @@ UUJ22RXYDC
 G4HPCNW7R4
 ```
 
-If you're just testing a blog temporarily, you don't necessarily need to aim for permanence. It's more important to get a resolvable domain and get the process working.
+If you're just testing a blog temporarily, you don't have to aim for a permanent domain. Getting a working, resolvable domain to run through the process is much more important.
 
-## Official First-Year Free Domains in GitHub Student Pack
+## Official Free Domains in the GitHub Student Pack
 
-If you have a university email and have been verified for the [GitHub Student Developer Pack](https://education.github.com/pack), you can also claim the two official first-year free domain offers:
+If you have a university student email and are verified for the [GitHub Student Developer Pack](https://education.github.com/pack), you can also grab two official top-level domain benefits for the first year:
 
-- **Namecheap**: One `.me` top-level domain free for the first year plus a one-year SSL certificate.
-- **Name.com**: One free first-year domain from selected extensions; confirm eligible extensions and renewal rates on the checkout page.
+- **Namecheap**: Offers one free `.me` top-level domain registration for the first year and a one-year SSL certificate.
+- **Name.com**: Offers a free domain for the first year from select suffixes, with specific options and renewal prices shown at checkout.
 
-Keep in mind that student pack domains are only free for the first year and renew at standard rates afterward; if you don't want to worry about renewals, sticking with DNSHE above is very convenient.
+Keep in mind that TLDs in the student pack are only free for the first year, and renewals return to the original price in the second year. If you don't want to link a card or worry about renewal costs, sticking to DNSHE mentioned above is a very comfortable option.
 
 ## Connect to Cloudflare
 
-The [[cloudflare-free-tier-developer-guide|Cloudflare free-tier guide]] covers DNS, Pages, and Tunnel. Here we connect the domain first.
+The usage of DNS, Pages, and Tunnels is covered in the [[cloudflare-free-tier-developer-guide|Cloudflare Free Tier Tutorial]]. For now, let's just get the domain linked up.
 
-After getting the domain, the next step is to connect it to Cloudflare.
+Once you have your domain, the next step is connecting it to Cloudflare.
 
-The most common process is:
+The most common workflow is:
 
-1. Add the site in Cloudflare
-2. Change the domain's NS to Cloudflare as prompted
-3. Wait for DNS to take effect
-4. Add a custom domain in your Cloudflare Pages project
-5. Add CNAME records as prompted by Pages or let Cloudflare configure automatically
+1. Add a site in Cloudflare.
+2. Change your domain's NS (Nameservers) to Cloudflare as prompted.
+3. Wait for the DNS to propagate.
+4. Go to your Cloudflare Pages project and add a custom domain.
+5. Add the CNAME record based on the Pages prompts, or let Cloudflare automatically configure it.
 
-If you're using a free subdomain, you need to first confirm if it supports changing NS. If you can't change NS, you'll either have to add resolution records on the original platform or switch to a suffix that's more suitable for Cloudflare.
+If you are using a free subdomain, make sure to check whether it supports changing Nameservers. If it doesn't, you'll have to add DNS records on the original platform, or switch to a suffix that's more suitable for Cloudflare.
 
-Don't rush here; DNS propagation can sometimes take a while. First, make sure you know exactly where your root domain and `www` / subdomain should point, and don't forget what you just entered while making changes.
+Don't rush here; DNS propagation can take a while. First, make sure you know exactly where the root domain and `www` / subdomains are supposed to point, so you don't get lost in the middle of editing.
 
 ## Reserve Subdomains for Self-Hosted Services
 
-Later, if you have a 2C2G student server, you can plan subdomains in advance:
+If you get a 2C2G student server later, you can plan your subdomains in advance:
 
-```
+```text
 vault.example.cc.cd  -> Vaultwarden
 notes.example.cc.cd  -> Fast Note Sync
 ntfy.example.cc.cd   -> ntfy
 status.example.cc.cd -> Gatus
 ```
 
-Don't cram all services under the root domain.
+Don't cram all your services under the root domain.
 
-Domains are like house numbers. Clear house numbers make moving, migrating, reverse proxying, and shutting down services a bit smoother later on.
+Domains are like house numbers. If they are clean and organized, things like moving servers, migrations, reverse proxies, and shutting down services will be much easier down the road.
 
-For server services, you can check this overview:
+For server services, you can check this master list:
 
-[[2c2g-server-service-index|What a 2C2G Student Server Can Run: Don't Overload Your Little Machine Yet]]
+[[2c2g-server-service-index|What Can a 2C2G Student Server Run: Don't Bloat the Small Machine Just Yet]]
 
-## How to Choose Between Free and Formal Domains
+## How to Choose Between Free and Paid Domains
 
-I'd categorize them like this:
+Here is how I break it down:
 
-Free domains are suitable for:
+Free domains are perfect for:
 
-- Just setting up a blog
+- Just starting a blog
 - Learning DNS
-- Creating tutorials
+- Making tutorials
 - Testing Cloudflare Pages
 - Trying out self-hosted services
 
-Formal domains are suitable for:
+Paid domains are better for:
 
-- Long-term maintained blogs
-- Setting up a formal email
-- Putting the address on avatars, business cards, video descriptions
+- Blogs maintained for the long haul
+- Setting up professional email addresses
+- Printing the address on avatars, business cards, or video descriptions
 
-It's not that free domains are inferior. It's just that for long-term projects, the biggest fear is "migration will be a pain later."
+It's not that free domains are second-class. It's just that for long-term projects, the biggest pain is "migration hassle down the line."
 
-If you've decided this blog is for the long haul, then buying a domain you like is well worth it. Personal projects allow for a bit of whimsy; if you like the name, you'll be more motivated to maintain it.
+If you are sure you'll keep writing on this blog for a long time, buying a domain you genuinely love is absolutely worth it. Personal projects deserve a little self-indulgence—if you like the name, you'll be much more motivated to maintain it.
 
-# Engaging with Webmaster Communities
+# Getting in Touch with Webmaster Communities
 
-Once your domain is set up, you can check out some webmaster communities.
+Once your domain is set up, you might want to check out some webmaster communities.
 
-It's not about aggressively advertising, but about immersing yourself in an environment where people are still blogging. The biggest fear for an independent blog is becoming a solo diary. Occasionally seeing how others write, decorate, and interlink can be very motivating.
+Not to spam ads, but to immerse yourself in an environment where people are actually still blogging. The biggest risk with indie blogging is that it can slowly turn into a single-player diary. Occasionally seeing how others write, design, and link to each other will give you a lot of motivation.
 
-## Travellings
+## Travellings (开往)
 
-Travellings is a blogroll relay project:
+Travellings (开往) is a blogroll relay project:
 
 [https://www.travellings.cn/](https://www.travellings.cn/)
 
-Its gameplay is quite charming. You place a "Travellings" entry on your website, and visitors who click it will randomly jump to another independent site participating in the project.
+The concept is really cute. You put a "Travellings" button on your site, and when visitors click it, they get randomly redirected to another indie blog that joined the project.
 
-Joining instructions:
+Join instructions:
 
 [https://www.travellings.cn/docs/join.html](https://www.travellings.cn/docs/join.html)
 
-Suitable for blogs that already have some content.
+This is best for blogs that already have some content.
 
-Don't apply right after building it with an empty homepage. Write a few articles first so people actually have something to read when they click through.
+Don't apply right after creating a blank homepage. Write a few posts first, so people actually have something to read when they land on your site.
 
-## Moe ICP
+## Moe-ICP (萌备)
 
-Moe ICP is the Moe Country ICP Filing:
+Moe-ICP is the "Moe-nation ICP filing":
 
 [https://icp.gov.moe/](https://icp.gov.moe/)
 
@@ -175,199 +184,200 @@ Application page:
 
 [https://icp.gov.moe/join.php](https://icp.gov.moe/join.php)
 
-This isn't an MIIT filing, don't misunderstand. It's more like a fun identifier and community entry point among ACG/personal websites.
+To be clear, this is not an official MIIT filing in China. It's more of a fun badge and community portal shared among anime/personal websites.
 
-The official application page has content requirements, such as being non-commercial, non-gray area, not an empty shell, enabling HTTPS, and being accessible long-term.
+The official application page has content requirements, such as being non-commercial, non-shady, not a hollow shell, having HTTPS enabled, and being accessible in the long run.
 
-If your site's style is suitable, you can apply for a Moe ICP number and place it in the footer. It doesn't have any practical necessity, but it has a strong independent website vibe.
+If your site fits the style, you can apply for a Moe-ICP ID and put it in the footer. There's no practical necessity for it, but it adds a lovely indie-site flavor.
 
-## Forever Blog
+## The 10-Year Promise (十年之约)
 
-Forever Blog:
+The 10-Year Promise:
 
 [https://www.foreverblog.cn/](https://www.foreverblog.cn/)
 
-Its core is a pact: from the moment you join, your blog won't shut down for ten years or more, maintaining updates and vitality.
+Its core is a pact: starting from the day you join, you promise not to shut down your blog for ten years or more, keeping it updated and active.
 
-It sounds a bit chuunibyou, but I quite like the idea.
+It sounds a bit chuunibyou, but I honestly really like the idea.
 
-However, this requires one year of operation before you can apply, so just wait for now. Of course, if your site has been running for a year, then you can definitely give it a try, haha.
+However, it requires your site to have been running for at least a year before you can apply, so we'll have to wait for now. Though, if your site is already a year old, you should definitely give it a shot, haha!
 
-## Jiuchan
+## Jiu Chan (揪蝉)
 
-Jiuchan:
+Jiu Chan:
 
 [https://hi.jiuchan.org/docs](https://hi.jiuchan.org/docs)
 
-It's a personal website indexing and random access platform, somewhat like putting independent sites into a "random discovery" entry.
+It's a directory and random-access platform for personal websites. It works somewhat like putting indie sites into a "random discovery" portal.
 
-If your blog already has a few readable articles, you can check out its inclusion documentation. For new sites, the significance of these platforms isn't about immediately bringing in a lot of traffic, but about giving others a chance to jump from one site to another and gradually discover you.
+If your blog already has a few readable posts, you might want to check out its submission guidelines. For a new site, the point of platforms like this isn't to bring massive traffic instantly, but to give people a chance to hop from one site to another and slowly discover you.
 
 # BlogFinder
 
-[BlogFinder - Discover Excellent Personal Blogs](https://bf.zzxworld.com/)
+[BlogFinder - Discover Outstanding Personal Blogs](https://bf.zzxworld.com/)
 
-## Chinese Independent Blogs List
+## Chinese Indie Blog List
 
-GitHub：[https://github.com/timqian/chinese-independent-blogs](https://github.com/timqian/chinese-independent-blogs)
+GitHub: [https://github.com/timqian/chinese-independent-blogs](https://github.com/timqian/chinese-independent-blogs)
 
-This repository collects Chinese independent blogs. It's more like a long-term maintained blog index, including blog addresses, RSS, descriptions, and tags.
+This repository aggregates Chinese indie blogs. It functions as a long-term maintained blog index, containing blog addresses, RSS feeds, descriptions, and tags.
 
-Who it's suitable for:
+Who is it for:
 
-- Those with a stable blog
-- Those with RSS
-- Content is primarily self-written
-- Willing to be publicly indexed
+- People with stable blogs
+- People who have RSS feeds
+- People whose content is mostly self-written
+- People who are willing to be publicly indexed
 
-Many people no longer actively subscribe to blogs; information is now queued and distributed by platforms. The Chinese Independent Blogs List at least preserves an old but effective method: subscribe to whoever you like.
+These days, many people no longer actively subscribe to blogs, as information gets hijacked by platforms and queued up for algorithmic feeds. The Chinese Indie Blog List preserves at least one old but gold way of doing things: subscribing to whoever you like.
 
-If you want to submit your site, make sure these are filled out:
+If you want to submit your own site, make sure you fill these out first:
 
 ```text
-Site Name
-Site URL
+站名
+站点 URL
 RSS URL
-One-sentence description
-Topic tags
+一句话介绍
+主题标签
 ```
 
-# Other Free Domain Options
 
-DNSHE isn't the only option. Here are a few others I've seen:
+# Other Ways to Get Free Domains
 
-[ Collection of Free Domains Available for Registration and CF Hosting](https://www.nodeloc.com/t/topic/70964?u=amiya_desi)
+DNSHE is not the only choice. Here are a few others I've come across:
 
-[https://domain.stackryze.com/](https://domain.stackryze.com/) Friendly reminder, you can register four domains, currently only .in and .cc can be hosted by CF.
+[Collection of currently registerable free domains that can be hosted on CF](https://www.nodeloc.com/t/topic/70964?u=amiya_desi)
 
-A little treasure post from nodeloc, it gathers quite a few.
+[https://domain.stackryze.com/](https://domain.stackryze.com/) Friendly tip: you can register four domains, but currently only .in and .cc can be hosted on CF.
 
-### GitHub Pages' Own Domain
+A little treasure post on nodeloc, which compiles quite a lot of options.
 
-If you don't want to bother with any domain services for now, GitHub Pages itself gives you one:
+### GitHub Pages Default Domains
+
+If you don't feel like messing with any domain services for now, GitHub Pages gives you one by default:
 
 ```text
 你的用户名.github.io
 ```
 
-Cloudflare Pages also provides one:
+Cloudflare Pages does too:
 
 ```text
 你的项目名.pages.dev
 ```
 
-Strictly speaking, these aren't "your domains," but they're sufficient for blogging and showcasing projects. It's not too late to buy a formal domain once you've thought it through.
+Technically, these aren't "your own domains," but they're more than enough for writing blogs and showcasing projects. You can always buy an official domain once you've made up your mind.
 
-## Add a Comment System to Your Blog
+## Adding a Comment System to Your Blog
 
-The last post mentioned covering comment systems, so here it is.
+In the last post, I promised to talk about comment systems, so here it is.
 
-A blog can survive without a comment section, but if you're writing tutorials, experiences, or troubleshooting logs, occasionally receiving a "this helped me" or "I encountered a different issue in step three" can foster communication and your learning, and having a comment section makes it easier to get feedback compared to email contact or similar methods.
+A blog can survive without a comment section, but if you write tutorials, experiences, or troubleshooting guides, occasionally getting a message like "this helped me!" or "I ran into a different issue at step 3" can spark great conversations and help you learn. Plus, having a comment section makes it way easier to get feedback compared to having people email you.
 
-Here are a few comment systems I've seen that are quite suitable for personal static blogs:
+Here are the comment systems I find most suitable for personal static blogs right now:
 
 ### Twikoo
 
 [https://twikoo.js.org/](https://twikoo.js.org/)
 
-GitHub：[https://github.com/twikoojs/twikoo](https://github.com/twikoojs/twikoo)
+GitHub: [https://github.com/twikoojs/twikoo](https://github.com/twikoojs/twikoo)
 
-Twikoo is a widely used comment system in the Chinese independent blogosphere. It supports anonymous comments, email notifications, emojis, and an admin panel.
+Twikoo is a highly popular comment system in the Chinese indie blogging community. It supports anonymous comments, email notifications, emojis, and an admin dashboard.
 
-There are many deployment methods: Vercel, Netlify, cloud functions, self-hosted Docker. For students, free deployment on Vercel is the most hassle-free route.
+There are many deployment options: Vercel, Netlify, Cloud Functions, or self-hosted Docker. For students, deploying on Vercel for free is the easiest path.
 
 Pros:
 
-- Chinese ecosystem, friendly documentation
-- Deployment cost can be zero
-- Admin panel for reviewing, deleting, replying
+- Chinese ecosystem with friendly documentation
+- Deployment cost can be absolutely zero
+- Admin panel allows moderation, deletion, and replies
 - Supports email and WeChat notifications
 
 Cons:
 
-- You need to choose a database backend (MongoDB Atlas free tier, or Vercel KV, or self-hosted)
-- If using a third-party free database, your data isn't entirely in your hands
+- You have to pick a database backend (MongoDB Atlas free tier, Vercel KV, or self-hosted)
+- If you use a third-party free database, the data is not entirely in your hands
 
 ### Giscus
 
 [https://giscus.app/](https://giscus.app/)
 
-GitHub：[https://github.com/giscus/giscus](https://github.com/giscus/giscus)
+GitHub: [https://github.com/giscus/giscus](https://github.com/giscus/giscus)
 
-Giscus uses GitHub Discussions as its comment backend. Visitors can only comment after logging in with a GitHub account.
+Giscus uses GitHub Discussions as its comment backend. Visitors must log in with their GitHub account to leave comments.
 
 Pros:
 
 - Data is stored in your own GitHub repository
 - No extra deployment needed
-- Suitable for tech blogs, readers are likely to have GitHub accounts
-- Native support for Markdown format and code highlighting
+- Perfect for tech blogs, as readers are highly likely to have a GitHub account
+- Native support for Markdown formatting and code syntax highlighting
 
 Cons:
 
-- Requires GitHub login
-- Non-tech readers might be unwilling to register for GitHub just to leave a comment
-- Comments are tied to your repository; changing repositories requires migration
+- Requires a GitHub login
+- Non-technical readers might be reluctant to sign up for GitHub just to comment
+- Comments are locked to your repository, meaning you'll need to migrate if you change repositories
 
 ### Artalk
 
 [https://artalk.js.org/](https://artalk.js.org/)
 
-GitHub：[https://github.com/ArtalkJS/Artalk](https://github.com/ArtalkJS/Artalk)
+GitHub: [https://github.com/ArtalkJS/Artalk](https://github.com/ArtalkJS/Artalk)
 
-Artalk is a self-hosted comment system that requires running a backend service. If you already have a 2C2G server, you can run it with Docker.
+Artalk is a self-hosted comment system that requires running a backend service. If you already have a 2C2G server, you can run it easily via Docker.
 
 Pros:
 
-- Complete control over your data
+- Total control over your own data
 - Supports multi-site management
-- Feature-rich: email notifications, Telegram notifications, CAPTCHA, admin panel
+- Rich features: email notifications, Telegram alerts, CAPTCHAs, and an admin panel
 
 Cons:
 
 - You need a server
-- One more service to maintain, back up, and update
-- Running one more service on a 2C2G server means you need to watch the memory
+- Yet another service to maintain, back up, and update
+- Running another service on a 2C2G instance means you have to keep an eye on memory usage
 
-### How I'd Choose
+### How I Would Choose
 
-If you've just set up your blog and don't have a server, I recommend trying Giscus or Twikoo (Vercel deployment) first.
+If you just built your blog and don't have a server, I recommend starting with Giscus or Twikoo (deployed via Vercel).
 
-If you already have a server and your readers aren't all programmers, you might want to look at Artalk.
+If you already have a server and your audience isn't purely programmers, look into Artalk.
 
-If you don't want to bother with comments for now, that's perfectly fine too. Write your articles first; you can always add comments later when you have readers. A comment system isn't the core of a blog; content is.
+If you don't want to mess around with comments right now, that's completely fine too. Focus on writing good posts first; you can always add comments once you have readers. The comment system is not the heart of a blog—the content is.
 
-## Other Places to Put Links
+## Where Else Can You Place Links?
 
-- Friends page: find bloggers with similar topics to exchange links
-- GitHub Profile: put your blog on your personal homepage
-- Bilibili / YouTube / Xiaohongshu bio: tutorial videos with article links
-- Linux DO / V2EX and other forum signatures: follow community rules, don't spam
-- Open-source project README: if the project is related to your blog, you can include documentation links
+- Friends page (blogroll): Exchange links with bloggers writing about similar topics.
+- GitHub Profile: Put your blog on your GitHub homepage.
+- Video bios (Bilibili / YouTube / Xiaohongshu): Pair tutorial videos with your blog post links.
+- Forum signatures (Linux DO, V2EX, etc.): Keep to community rules, don't spam.
+- Open-source READMEs: If the project relates to your blog, include a link to the documentation.
 
-Opening up more entry points for your website will naturally lead to more visitors.
+By opening up more gateways to your site, more people will naturally find their way to it.
 
-## Blog Data: Knowing If Anyone's Visited
+## Blog Analytics: Knowing If Anyone Has Visited
 
-After adding a domain and community entries, you might start wondering: is anyone actually reading my blog?
+Once you've hooked up your domain and community portals, you might start wondering: is anyone actually reading my blog?
 
 A few lightweight alternatives:
 
-- **Umami**：[https://umami.is/](https://umami.is/), you can self-host or use the official free version. Clean interface, data under your control.
-- **Cloudflare Web Analytics**：If you're already using Cloudflare, its built-in Web Analytics is free and requires no extra code; you can just check it in the Dashboard.
-- **Plausible**：[https://plausible.io/](https://plausible.io/), primarily paid but can be self-hosted.
-- **No analytics at all**：That's fine too. A personal blog isn't a commercial website; it can survive without looking at data.
+- **Umami**: [https://umami.is/](https://umami.is/). Can be self-hosted or used via the official free cloud version. Clean interface, and you control your data.
+- **Cloudflare Web Analytics**: If you are already using Cloudflare, its built-in Web Analytics is free and requires no extra code—just view it directly in the dashboard.
+- **Plausible**: [https://plausible.io/](https://plausible.io/). Primarily paid, but can be self-hosted.
+- **No analytics at all**: That's fine too. A personal blog is not a commercial website—it can survive perfectly well without traffic charts.
 
-My current recommendation is to start with Cloudflare Web Analytics (since you've likely already connected to Cloudflare), and then consider Umami if you feel it's not enough someday.
+My recommendation for now is to just use Cloudflare Web Analytics (since you're highly likely already connected to Cloudflare), and consider Umami down the road if you ever feel it's not enough.
 
-Don't stare at the numbers every day. Writing is more useful than looking at data.
+Don't stare at the numbers every day. Writing things is infinitely more useful than watching stats.
 
 ## Finally
 
-Don't rush to pursue perfection with a freshly set up blog.
+Don't rush to make a newly built blog perfect.
 
-If a free domain works, use it for now. If Cloudflare can resolve, get it running. If you can join a community, apply gradually. It's not too late to add a comment system later.
+Use a free domain if it works, get Cloudflare resolution running first, apply to communities at your own pace, and add a comment system later when you feel like it.
 
-What's truly important is to keep writing.
+What really matters is to keep writing.
 
-Domains, ICP numbers, friend links, Travellings buttons, comment boxes—these are all little decorations that make a blog feel more like a "site." The articles are the reason it stands.
+Domains, ICP badges, blogrolls, "Travellings" buttons, and comment boxes are all just little decorations to make a blog look more like a "website." It's the posts that truly make it stand.

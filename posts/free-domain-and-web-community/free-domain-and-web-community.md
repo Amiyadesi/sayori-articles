@@ -2,10 +2,10 @@
 title: 给刚搭好的博客配一个免费域名，再去站长社区露个脸
 published: 2026-06-22
 created: 2026-06-22
-updated: 2026-10-17
-lastEdited: 2026-10-17
-updateCount: 9
-description: 从 DNSHE 免费二级域名、Cloudflare DNS 到评论系统、开往、萌备、十年之约，给刚搭好的博客补上域名、互动和一点被看见的机会
+updated: 2026-12-28
+lastEdited: 2026-12-28
+updateCount: 11
+description: 从免费二级域名（DNSHE 现状、DigitalPlat DPDNS、is-a.dev、ClouDNS、dynv6）、Cloudflare DNS 到评论系统、开往、萌备、十年之约，给刚搭好的博客补上域名、互动和一点被看见的机会
 image: ""
 tags:
   - 实操教程
@@ -15,6 +15,8 @@ tags:
 category: 教程教学
 draft: false
 alias: ""
+lang: zh-CN
+translationKey: posts/free-domain-and-web-community/free-domain-and-web-community
 ---
 
 上一篇 [[astro-mizuki-blog-from-zero|用 Sayori Lite 搭一个简洁博客]] 写了 GitHub、Cloudflare Pages 和可选的 Obsidian 写作流程
@@ -29,17 +31,26 @@ https://你的项目名.pages.dev
 
 博客有了，下一步很自然就是给它配一个像样的域名，然后去一些站长社区露个脸。不是为了立刻有多少流量，而是让这个网站从「我电脑里一个项目」变成「互联网上一个有名字的小地方」
 
-## 免费域名先够用
+## 免费域名先够用（2026 年 12 月补充现状）
 
 如果暂时不想买域名，可以先用免费二级域名练手
 
-我现在比较推荐看 DNSHE 这类服务：
+我早先用得比较多的是 DNSHE：
 
 [https://my.dnshe.com/](https://my.dnshe.com/)
 
 ![[Pasted image 20260623151351.png]]
 
-我目前会优先看 `cc.cd` 这类能接入 Cloudflare 的后缀
+不过 2026 年 12 月复查了一下，DNSHE 这边也有点变化：基础免费通道目前还在，但新用户免费额度收紧到了 3 个左右，加上 180 天手动续期回收规则，并且后台多出了一个可选的「付费直升永久」和部分付费后缀。拿来练手依然没问题，只是别再当成当年那种完全不管的永久白嫖了
+
+如果你嫌 DNSHE 规则变多、或者刚好想找别的免费域名顶替上，目前圈子里比较稳的还有这几个：
+
+- **DigitalPlat（`dpdns.org` 等）**：这两年挺火的免费子域名项目，后缀已经进了公共后缀列表（PSL），可以直接改 NS 托管到 Cloudflare 挂博客。以前大家爱用的 `.us.kg` 因为滥用收紧了，现在换它家 `dpdns.org` 顺手很多，注册走 GitHub 授权就行
+- **is-a.dev（`你的名字.is-a.dev`）**：面向开发者的开源免费域名，直接在 GitHub 提 PR 申请和改解析，非常适合拿来挂技术博客和个人主页，极客味挺足的
+- **ClouDNS（`cloudns.net` 等免费后缀）**：老牌 DNS 服务商，免费套餐自带免费二级域名和完整解析记录，胜在稳，不容易说关就关，后缀稍微长一点，用来做备用解析和自托管服务挺合适
+- **dynv6（`*.dynv6.net`）**：老牌免费 DDNS，家里跑软路由、NAS 或者挂动态 IP 小服务的可以优先看它
+
+我目前还是优先挑能直接改 NS 接入 Cloudflare 的后缀（比如 `dpdns.org` 或 `cc.cd` 这类）
 
 ![[Pasted image 20260622231201.png]]
 

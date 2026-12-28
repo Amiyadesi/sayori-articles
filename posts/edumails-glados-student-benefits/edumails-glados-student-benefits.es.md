@@ -1,11 +1,12 @@
 ---
-title: "Guía oficial de beneficios para correos universitarios: GitHub Student Pack, JetBrains, Azure y Alibaba Cloud"
+title: "Guía de beneficios oficiales con correos educativos de universidades chinas: GitHub Student Pack, JetBrains, Azure y Alibaba Cloud"
 published: 2026-06-27
 created: 2026-06-27
-updated: 2026-12-18
-lastEdited: 2026-12-18
-updateCount: 11
-description: "Repaso de los beneficios oficiales que puedes solicitar con tu correo educativo universitario: GitHub Student Pack, JetBrains, Zed, 100 USD anuales en Azure, cupón de 300 yuanes de Alibaba Cloud, Heroku, MongoDB, Codespaces, Camber y el plan educativo de GLaDOS"
+updated: 2026-12-28
+lastEdited: 2026-12-28
+majorUpdated: 2026-12-28
+updateCount: 14
+description: "Recopilación de beneficios oficiales que aún se pueden obtener con correos edu.cn de universidades chinas y el GitHub Student Pack (revisado en diciembre de 2026): aclarando qué se puede solicitar directamente con el correo y qué requiere sí o sí el GitHub Student Pack, con un extra sobre la verificación de dominios swot, cambios en Zed/Cursor/Copilot, descuentos educativos de Apple y diferencias con Unity/Tuanjie Engine."
 image: ""
 tags:
   - Tutorial práctico
@@ -13,186 +14,224 @@ tags:
   - Correo educativo
   - GitHub
   - Servicios en la nube
-category: "Tutoriales y guías"
+category: Tutoriales y guías
 draft: false
 alias: ""
 lang: es
 translationKey: posts/edumails-glados-student-benefits/edumails-glados-student-benefits
 ---
 
-No uses tu correo universitario solo para recibir avisos de la facultad
+Lo cierto —y bastante realista— es que muchos estudiantes se graduarán sin tener la más mínima idea de que ya contaban con un correo educativo gratuito en sus manos.
 
-Mi propio orden para solicitarlos es bastante simple: primero pido cosas duraderas como GitHub y JetBrains, y después paso a la IA, la red y los servidores
+Normalmente en China todo se hace con códigos de verificación por SMS, así que si no te complicas mucho con la computadora, puede que ni sepas si tienes un correo normal (de hecho, con solo tener QQ abierto ya tienes una dirección `QQ号@qq.com` lista para usar, y también puedes echarle un ojo a mi artículo de divulgación [[email-guide|Introducción a los correos electrónicos]]), y mucho menos se te ocurriría explorar el portal de información de tu universidad.
 
-También puedes echar un vistazo a este [resumen general de beneficios para correos educativos](https://nav.edumails.cn) recopilado por otra persona. Esta entrada ahora se divide en dos partes: mis registros anteriores de cuando los reclamé, y los beneficios que añadí esta vez tras revisar las páginas oficiales
+Sin embargo, la gran mayoría de las universidades asignan a sus estudiantes un correo `@xxx.edu.cn` en su sitio oficial o portal del campus inteligente. Sirve para recibir avisos del día a día y, de paso, para certificar un montón de herramientas de desarrollo y académicas del extranjero.
 
-Primera publicación: 27 de junio de 2026. Actualización añadida: 13 de octubre de 2026. No se garantiza que las promociones sigan vigentes después de la fecha de publicación o verificación; al reclamarlos, guíate por las reglas oficiales y lo que aparezca en tu propia cuenta
+El orden que a mí me resultó más práctico es: primero recuperar el correo de la escuela, verificar si el dominio está limpio, y luego ir a por los dos más útiles: el GitHub Student Pack y JetBrains. Más adelante, si te hace falta un servidor, almacenamiento en la nube o vas a comprar algún dispositivo Apple, vuelves aquí y buscas el apartado correspondiente.
 
-Los apartados de Zed y GLaDOS más abajo conservan mis registros anteriores; eso no significa que hoy sigas pudiendo conseguir exactamente los mismos planes
+Si quieres ver una lista más completa, también puedes darte una vuelta por esta [recopilación general de beneficios para correos educativos](https://nav.edumails.cn) armada por otros. Este post mezcla dos cosas: por un lado, mi historial de lo que ya solicité y usé en su momento, y por el otro, el estado actual de las cosas tras volver a verificar los sitios oficiales hace poco.
 
-Esta entrada funciona como el índice central de recursos para estudiantes del blog: aquí reúno primero todos los beneficios que se pueden pedir con un correo educativo, y si buscas la configuración práctica de una categoría en concreto, puedes ir a la entrada correspondiente de abajo:
+La primera versión la escribí el 27 de junio de 2026, y esta última revisión la hice el **25 de diciembre de 2026**. Las políticas para estudiantes cambian muy rápido; este artículo solo garantiza el estado de las cosas el día de mi verificación, así que cuando vayas a reclamar algo, fíjate siempre en la web oficial y en la página de pago del momento.
 
-- **Créditos de IA y gestión de entorno**: [[anyrouter-sharedchat-cc-switch-student-guide|Cómo gestionan los universitarios los créditos oficiales de IA, AnyRouter, SharedChat y cc-switch en su entorno de desarrollo]]
-- **Servidor de Azure en Japón**: [[azure-students-100-credit-guide|Reclama 100 USD y levanta un VPS en Japón desde la web o con PowerShell]]
-- **Cupón estudiantil de 300 yuanes de Alibaba Cloud**: [[aliyun-student-300-voucher-guide|Qué se puede comprar con el cupón estudiantil de 300 yuanes de Alibaba Cloud: una guía para no desperdiciarlo]]
-- **El combo gratuito de Cloudflare**: [[cloudflare-free-tier-developer-guide|Qué puede hacer la capa gratuita de Cloudflare por un desarrollador: el paquete completo del gran filántropo cibernético sin gastar un céntimo]]
-- **Dominios gratuitos y dominios del paquete estudiantil**: [[free-domain-and-web-community|Ponle un dominio gratuito al blog que acabas de montar y date una vuelta por las comunidades de webmasters]]
+La sección de GLaDOS que mantengo abajo es solo el registro de lo que obtuve antes; no garantizo que sigan ofreciendo el mismo plan. En cuanto a las herramientas que ya cerraron o recortaron beneficios durante este tiempo, como Zed, Cursor o Copilot Student Pro, también te lo detallo directamente abajo.
 
-## Empieza por las herramientas de desarrollo
+Este post sirve como puerta de acceso general, pero los pasos detallados para configurar cada cosa por separado los he dividido en artículos individuales aquí al lado:
 
-[GitHub Student Developer Pack](https://education.github.com/pack) va en primer lugar
+- **Cuotas de IA y configuración**: [[anyrouter-sharedchat-cc-switch-student-guide|Cómo gestionar las cuotas oficiales de IA, AnyRouter, SharedChat y cc-switch durante la universidad]]
+- **Un servidor en Japón con Azure**: [[azure-students-100-credit-guide|Cómo conseguir 100 dólares y crear un VPS en Japón desde el navegador o con PowerShell]]
+- **Cupón de 300 yuanes de Alibaba Cloud**: [[aliyun-student-300-voucher-guide|En qué gastar los 300 yuanes para estudiantes sin desperdiciar el cupón]]
+- **El plan gratuito de Cloudflare**: [[cloudflare-free-tier-developer-guide|Qué servicios de Cloudflare puedes usar gratis como desarrollador]]
+- **Dominios gratuitos y dominios del Student Pack**: [[free-domain-and-web-community|Cómo conseguir un dominio gratis para tu blog y conocer a otros blogueros]]
 
-Una vez aprobada la verificación, obtienes GitHub Pro y un montón de beneficios de socios que solo se pueden reclamar a través del paquete estudiantil de GitHub; basta con entrar en tu página del Pack para verlos
+## Antes de empezar: Recupera tu correo y, de paso, verifica si el dominio de tu universidad está limpio
 
-[Licencia estudiantil de JetBrains](https://www.jetbrains.com/community/education/#students): si quieres probar las herramientas de JetBrains, ya puedes registrarte con tu correo educativo y echarles un vistazo
+Conseguir el correo no tiene mayor ciencia: entra al portal de información de tu universidad o campus inteligente, busca "correo de estudiante" y actívalo con tu matrícula para iniciar sesión. De paso, descárgate el informe de estatus estudiantil (en chino e inglés) de CHSI (学信网) y guárdalo en tu computadora. Hoy en día, los sitios extranjeros se han vuelto muy astutos; muchas veces no les basta con un simple correo de verificación y te rechazan de primeras, pidiéndote constantemente que subas documentos que lo prueben.
 
-También solicité [Zed Education](https://zed.dev/education) y me dieron un año del plan Student, con 10 USD mensuales en tokens para el Agent y predicciones de edición ilimitadas
+Pero una vez que tengas el correo, no te lances a registrarte a lo loco en todos lados. Primero ve a GitHub y revisa el repositorio [JetBrains/swot](https://github.com/JetBrains/swot), busca si el sufijo de tu universidad está en el [directorio de universidades de China edu.cn (lib/domains/cn/edu)](https://github.com/JetBrains/swot/tree/master/lib/domains/cn/edu), y dale una mirada a la [lista de bloqueados por abuso (abused.txt)](https://github.com/JetBrains/swot/blob/master/lib/domains/abused.txt) y a la [lista de suspendidos (stoplist.txt)](https://github.com/JetBrains/swot/blob/master/lib/domains/stoplist.txt). Un montón de promociones para estudiantes en el extranjero usan este repositorio directamente como su lista blanca de universidades.
 
-No es el plan Pro completo; Claude Opus no está incluido
+Si resulta que el correo de tu escuela fue sobreexplotado por antiguos alumnos o revendedores de cuentas y acabó en la lista negra, las cosas que podrás conseguir con la simple verificación automática por correo se reducirán drásticamente. Toparse con esto es, la verdad, para echarse a llorar (sad).
 
-En Zed piden dos requisitos: que la cuenta de GitHub tenga más de 30 días de antigüedad y que el dominio del correo de tu universidad figure en [JetBrains/swot](https://github.com/JetBrains/swot)
+Si de verdad está en la lista negra, todavía hay formas de esquivarlo. Tanto JetBrains como GitHub Education tienen canales de revisión manual: subes tu informe de CHSI y una foto nítida de tu credencial de estudiante, esperas unos días y obtendrás la licencia igual. Si sospechas que tu escuela fue bloqueada por error, también puedes enviar un PR al repositorio `swot` o mandar un correo a soporte técnico preguntando.
 
-## Primero aclaremos: crédito en efectivo, cupones y cuotas mensuales
+## A finales de 2026 varios beneficios ya cambiaron, no pierdas el tiempo con guías viejas
 
-Los siguientes beneficios fueron verificados en las páginas oficiales el 13 de octubre de 2026. De ellos, Azure y Alibaba Cloud se pueden verificar por separado con tu correo universitario o mediante CHSI; en cambio, **Heroku, MongoDB, Codespaces y Camber exigen haber aprobado primero el GitHub Student Developer Pack para poder reclamarlos**
+Por cierto, un aviso: muchas de esas guías de hace uno o dos años en internet ya no sirven para nada. Yo mismo lo comprobé a finales de 2026 y varios de los antiguos beneficios ya cerraron o sufrieron recortes importantes. Por ejemplo, el plan de estudiantes de Zed lo aproveché gratis durante un año con un crédito mensual de 10 dólares para el Agent y autocompletado ilimitado, pero después de que falsos estudiantes lo saquearan por completo, suspendieron las nuevas solicitudes (puedes ver los detalles en [zed.dev/education](https://zed.dev/education)). Menos mal que el editor en sí es gratuito, así que puedes seguir programando si configuras tu propia API Key o un Agent local.
 
-| Servicio | Vía de solicitud | Qué incluye | Validez o renovación | Qué revisar primero |
-| --- | --- | --- | --- | --- |
-| Azure for Students | Solicitud directa con correo universitario | 100 USD de crédito para servicios de Azure | 12 meses; renovable cada año mientras sigas cumpliendo los requisitos de estudiante | Tener al menos 18 años y estar matriculado a tiempo completo en una institución elegible; no pide tarjeta de crédito |
-| [Alibaba Cloud Yungong Kaiwu](https://university.aliyun.com/course/promotion25-activity?clubTaskBiz=subTask..12655012..10273..&userCode=gv5jbukv) | CHSI / correo universitario | Cupón exclusivo para estudiantes de 300 yuanes | Mientras mantengas la verificación estudiantil, puedes pedir uno cada 12 meses; cada cupón dura 1 año | Solo se aplica a determinados productos; compruébalo en la página de pago |
-| Heroku | Solo mediante GitHub Student Pack | 13 USD mensuales de crédito en la plataforma | 24 meses en total; el saldo no usado en el mes no se acumula | Requiere tarjeta de crédito o débito válida; el exceso se cobra |
-| MongoDB Atlas | Solo mediante GitHub Student Pack | 50 USD de crédito en Atlas, más beneficio de certificación | Debe usarse en los 90 días siguientes a generar el código; el plazo tras acreditarse depende de la cuenta | Requiere tarjeta de crédito o PayPal; no son 200 USD en efectivo |
-| GitHub Codespaces | Solo mediante GitHub Student Pack | Plan Pro con 180 horas-núcleo y 20 GB-mes de almacenamiento al mes | Se reinicia cada mes; el estado del beneficio depende de la cuenta | Un entorno de 2 núcleos da para unas 90 horas; el almacenamiento va aparte |
-| Camber Student | Solo mediante GitHub Student Pack | 40 horas de CPU, 5 horas de GPU, 50 GB de almacenamiento y 50 mensajes de agente al mes | La página oficial del Pack indica que está disponible mientras seas estudiante; el ciclo exacto se ve en la consola | No garantiza modelos de GPU ni especificaciones concretas de máquina |
+Cursor tuvo el mismo destino: la promoción para conseguir un año de Pro gratis a través de SheerID cerró a finales de junio de 2026, así que ahora como mucho puedes esperar a pescar algún código de evento del campus. Además, Copilot Student Pro en realidad ya no existe; pasó a llamarse GitHub Copilot Student. El autocompletado de código sigue estando cubierto, pero ya no te permite cambiar al modelo premium que quieras como antes; ahora se asigna automáticamente y con un límite de cuota. Canva Pro tampoco está en la lista del Student Pack, y el crédito de DigitalOcean también ha cambiado; cuando vayas a reclamarlos, mejor fíjate en la página del día (guiño, guiño).
 
-Todo esto son créditos de servicio, no dinero que puedas retirar; y la renovación anual tampoco se abona automáticamente de por vida
+## Consigue primero el GitHub Student Pack y JetBrains
 
-### Azure: 100 USD al año, revisa primero los requisitos
+[GitHub Student Developer Pack](https://education.github.com/pack) sigue estando a la cabeza de la lista.
 
-[Azure for Students](https://azure.microsoft.com/en-us/free/students/) es uno de los beneficios que más merece la pena añadir: no pide vincular tarjeta de crédito y los 100 USD se pueden usar durante 12 meses en la mayoría de los servicios de Azure
+De por sí te otorga GitHub Pro, pero lo más importante es que un montón de valiosos beneficios de socios colaboradores están vinculados a él. Si no pasas este filtro, no podrás reclamar nada más. Eso sí, últimamente la verificación de `.edu.cn` en China es más estricta que antes, por lo que recomiendo alinear bien tu comprobante de estudios en inglés de CHSI, tu nombre real y tus datos de ubicación antes de enviarlo, e intentar que te lo aprueben a la primera.
 
-La forma más precisa de entender esos "100 USD al año" es que los estudiantes que sigan cumpliendo los requisitos pueden renovar su suscripción estudiantil año tras año. Hay que volver a confirmar la elegibilidad y no está garantizado que al vencer te abonen automáticamente otra recarga
+La licencia para estudiantes del paquete completo de [JetBrains](https://www.jetbrains.com/community/education/#students) (IDEA, PyCharm, WebStorm, CLion, Rider, GoLand, etc.) es completamente gratuita mientras sigas estudiando. Si tu correo no está en la lista negra de `swot`, el proceso toma solo unos minutos. Si el dominio de tu universidad tiene problemas, haz clic directamente en la opción para autorizar mediante vinculación con tu cuenta de GitHub, o bien elige "Official Document" para subir tu comprobante de CHSI y saltarte la restricción del dominio.
 
-Los [términos oficiales](https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0170p/) exigen tener al menos 18 años, cursar estudios a tiempo completo en una institución educativa elegible y verificarse mediante el correo universitario. Azure for Students Starter es otro plan distinto; no lo confundas con este paquete de 100 USD
+## Distingue qué puedes solicitar directamente con tu `.edu.cn` y qué requiere obligatoriamente el GitHub Student Pack
 
-Viene muy bien para practicar con una API pequeña, un proyecto de clase o un despliegue en la nube. Sigue habiendo límites de región, servicios y cuotas de recursos, así que no des por hecho que puedas comprar cualquier modelo de IA, GPU o producto del Marketplace
+La versión de Azure para estudiantes y el paquete completo de JetBrains son geniales en este sentido: se pueden conseguir solicitándolos directamente con el correo de la escuela o bien a través del Student Pack.
 
-Cuando se agota el crédito, la suscripción estudiantil se desactiva; si decides pasarla manualmente a pago por uso, las reglas de facturación cambian por completo
+Notion Plus, Autodesk, Figma y Shapr3D básicamente también se pueden solicitar directamente en sus páginas oficiales usando el correo educativo junto con un comprobante de estudios. Además, en la tienda de Microsoft en China puedes obtener un 10 % de descuento directo al comprar una Surface.
 
-Los pasos para reclamarlo, las especificaciones gratuitas y cómo levantar una instancia en la región de Japón están en [[azure-students-100-credit-guide|Tutorial del servidor estudiantil de Azure]], tanto por interfaz web como con PowerShell
+But with Termius Pro la historia es totalmente distinta: no puedes solicitarlo directamente; tienes que pasar primero por el GitHub Student Pack y luego iniciar sesión vinculando esa cuenta para que te den la versión gratuita.
 
-## Beneficios exclusivos del GitHub Student Developer Pack (se reclaman a través del paquete)
+Heroku, MongoDB, Codespaces, Camber, el primer año de dominio `.me` con Namecheap, 1Password y esos cursos online asociados son exactamente iguales: todo está integrado en el Student Pack, así que pasar primero el filtro de GitHub es el camino más sencillo.
 
-Los siguientes servicios en la nube, entornos de desarrollo, dominios y cursos están vinculados al [GitHub Student Developer Pack](https://education.github.com/pack), y solo se pueden activar tras superar la verificación estudiantil de GitHub:
+Aquí he preparado una tabla de referencia rápida según la vía de acceso; dale un vistazo antes de reclamar para saber qué camino tomar:
 
-### 1. Heroku: 13 USD al mes, no 312 USD para gastar de golpe
+| Proyecto | Solicitud directa con `.edu.cn` en China | GitHub Student Pack | CHSI / Identidad escolar | Estado real actual |
+| ------------------------------------------------------ | ----------------- | ------------ | ---------------- | --------------------------- |
+| Azure for Students (100 USD/año)                           | Sí                | Sí           | —                | 18 años o más, no requiere tarjeta, ambas vías disponibles           |
+| Paquete completo de JetBrains                                          | Mientras el dominio no esté en la lista negra de `swot` | Sí (vinculando cuenta)         | Sí (revisión manual)           | El más estable, si falla se sube el informe de CHSI               |
+| Notion Education (Plan Plus)                               | Sí                | Sí           | —                | Sube a plan Personal Plus con correo educativo, subida de archivos ilimitada        |
+| Comunidad educativa de Autodesk (Maya/CAD/Fusion)                         | Sí                | —            | Con informe de CHSI          | Renovación anual, gratis mientras sigas estudiando              |
+| Figma Education / Shapr3D Education                                | Sí                | —            | Con credencial o comprobante de estudios       | Figma se ha vuelto estricto últimamente en China; saca fotos muy claras       |
+| Tienda Microsoft China / Microsoft 365                                 | Según convenio de la escuela           | —            | —                | 10% de descuento habitual en Surface, etc., con correo educativo en la tienda de China |
+| Termius Pro & Team                                     | No                | **Obligatorio vía Pack** | —                | Excelente cliente SSH multiplataforma, pero no acepta el correo directamente       |
+| Heroku / MongoDB / Codespaces / Camber                 | No                | **Obligatorio vía Pack** | —                | Todo está vinculado en la página del Pack               |
+| Namecheap `.me` / Name.com / 1Password / Sentry / Cursos online asociados | No                | **Obligatorio vía Pack** | —                | Todos son beneficios de socios del Student Pack                   |
+| Cupón de 300 RMB de Alibaba Cloud                                           | Soportado en algunos accesos            | —            | Verificación de CHSI vía Alipay         | El descuento real solo se confirma en la página de pago                  |
+| OSCA Alliance Cloud de la CAS (1 TB)                                       | Sí                | —            | Soporta inicio de sesión CARSI      | Compatible con S3, se puede montar como disco en Windows       |
+| Descuentos educativos de Apple y Apple Music                               | —                 | —            | UNiDAYS / CHSI vía Alipay | Precios educativos habituales de Apple; regalos extra en la temporada de regreso a clases          |
 
-El [portal estudiantil y FAQ de Heroku](https://www.heroku.com/github-students) exige haber aprobado primero el GitHub Student Developer Pack y tener al menos 18 años
+## Aclara los créditos de servicios en la nube: cuáles son montos en efectivo y cuáles son cuotas mensuales
 
-El crédito es de 13 USD al mes durante 24 meses, hasta un máximo acumulado de 312 USD. Lo que no gastes dentro del mes caduca al terminar ese mes: no se acumula para el siguiente ni puedes volver a solicitar el mismo ciclo de 24 meses. El crédito empieza a contar desde el primer día del mes en que te lo aprueban, así que conviene pedirlo a principios de mes
+Los siguientes elementos son los que verifiqué en sus páginas oficiales en octubre de 2026. Para Azure y Alibaba Cloud solo tienes que hacer la verificación tú mismo; Heroku, MongoDB, Codespaces y Camber forman parte del GitHub Student Pack.
 
-Sirve para cubrir contenedores de aplicaciones propios de Heroku (Eco / Basic dynos), Postgres y Key-Value Store; los Add-ons de pago de terceros quedan fuera
+| Proyecto | Acceso de reclamo | Qué ofrece | Validez y renovación | Fíjate bien antes de reclamar |
+| ----------------------------------------------------------------------------------------------------------------------------- | ------------- | ------------------------------------------ | ---------------------- | ------------------------ |
+| Azure for Students                                                                                                            | Correo escolar directo o Student Pack    | 100 USD de crédito en servicios de Azure                          | 12 meses, renovable si sigues estudiando           | 18 años o más, universidad de tiempo completo; sin tarjeta de crédito       |
+| [Alibaba Cloud Yungong Kaiwu](https://university.aliyun.com/course/promotion25-activity?clubTaskBiz=subTask..12655012..10273..&userCode=gv5jbukv) | CHSI / Correo universitario    | Cupón exclusivo para estudiantes de 300 RMB                                 | Uno cada 12 meses durante tu etapa estudiantil, válido por 1 año | Solo aplica a ciertos productos, agrégalos al carrito y mira la página de pago        |
+| Heroku                                                                                                                        | Solo con GitHub Student Pack | 13 USD mensuales de crédito en la plataforma                               | 24 meses consecutivos, expira a fin de mes si no se usa       | Requiere tarjeta de crédito o débito válida; se cobrará directamente si te excedes       |
+| MongoDB Atlas                                                                                                                 | Solo con GitHub Student Pack | 50 USD de crédito en Atlas, incluye beneficios de certificación                      | Válido por 90 días tras generar el código de canje         | Requiere tarjeta de crédito o PayPal; no son 200 USD en efectivo |
+| GitHub Codespaces                                                                                                             | Solo con GitHub Student Pack | Plan Pro con 180 horas-núcleo mensuales + 20 GB-mes de almacenamiento            | Se restablece mensualmente                   | Una máquina de 2 núcleos rinde unas 90 horas; almacenamiento aparte     |
+| Camber Student                                                                                                                | Solo con GitHub Student Pack | 40 h de CPU, 5 h de GPU, 50 GB de almacenamiento y 50 mensajes de Agent al mes | Disponible mientras estudies, ver consola          | No se garantiza ningún modelo de GPU en específico             |
 
-Aquí sí necesitas una tarjeta de crédito o débito válida, y cualquier consumo que supere el crédito mensual se cargará directamente. Sirve para mantener un backend ligero de clase o una API pequeña, pero no para reclamarlo y olvidarte de la factura
+Todos estos son créditos para deducir costos de servicios, no se pueden retirar en efectivo y, para renovarlos al vencimiento, tendrás que volver a verificar tus credenciales; no se renovarán solos de forma automática.
 
-### 2. MongoDB: 50 USD para base de datos; la certificación va aparte
+### Azure: 100 USD al año, la opción más tranquila sin vincular tarjeta
 
-El [portal estudiantil de MongoDB](https://www.mongodb.com/students) se reclama tras la verificación estudiantil de GitHub, y esos 50 USD son crédito para bases de datos Atlas, no crédito para servidores en la nube
+[Azure for Students](https://azure.microsoft.com/en-us/free/students/) es, en mi opinión, el primero que deberías reclamar: no requiere vincular una tarjeta de crédito y te da 100 dólares para gastar en la mayoría de los servicios de Azure durante 12 meses.
 
-Los 200 USD que menciona la página corresponden a 50 USD de crédito en Atlas más un beneficio de certificación valorado en 150 USD; no se puede tomar como un saldo de 200 USD para base de datos. Para la certificación hay que completar y aprobar primero la ruta de aprendizaje correspondiente; no te dan el certificado solo por canjear un cupón
+Eso que se suele decir de "100 dólares al año" significa, para ser más exactos, que puedes volver a verificar tu estatus de estudiante año tras año para renovarlo; no es que te depositen automáticamente otra ronda de dinero al expirar.
 
-Para canjear el crédito de Atlas necesitas una tarjeta de crédito válida o PayPal. Una vez generado el código, tienes 90 días para aplicarlo a la organización elegida, y cada código solo se canjea una vez; la fecha de caducidad y el alcance tras acreditarse se consultan en Billing
+De acuerdo con los [términos oficiales](https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0170p/), debes tener al menos 18 años, estar inscrito en una institución de educación superior a tiempo completo y pasar la verificación con tu correo escolar o el Student Pack. Cuidado de no hacer clic por error en "Azure for Students Starter", que es otra historia diferente y no incluye estos 100 dólares.
 
-Si solo vas a hacer prácticas pequeñas, mira primero si te basta con el clúster gratuito de Atlas (M0); no hace falta saltar de inmediato a un clúster de pago solo por gastar el crédito
+Viene de perlas para correr una API pequeña, entregar tareas de clase o practicar despliegues en la nube. Sin embargo, hay restricciones de regiones y cuotas; no pienses que vas a poder levantar cualquier GPU o usar libremente los modelos de pago del Marketplace. Una vez agotado el crédito, la suscripción se detendrá automáticamente, a menos que decidas cambiar manualmente a la modalidad de pago por uso.
 
-### 3. Codespaces y Camber: entornos de desarrollo medidos por consumo
+Los steps detallados para solicitarlo, las especificaciones gratuitas para no meter la pata y cómo abrir una pequeña instancia en la región de Japón, los dejé explicados en el [[azure-students-100-credit-guide|Tutorial del servidor Azure para estudiantes]], con opciones tanto por interfaz web como por PowerShell.
 
-Según la [documentación de facturación de Codespaces](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces), el plan Pro incluye 180 horas-núcleo y 20 GB-mes de almacenamiento al mes, y el paquete estudiantil da acceso directo a ese nivel Pro
+## Cosas del GitHub Student Pack que vale la pena reclamar de paso
 
-180 horas-núcleo no significan 180 horas con cualquier configuración: un entorno de 2 núcleos consume 2 horas-núcleo por cada hora de uso (da para unas 90 horas), uno de 4 núcleos consume 4 horas-núcleo (unas 45 horas) y uno de 8 núcleos consume 8 horas-núcleo (unas 22,5 horas)
+Todo lo siguiente está incluido en el [GitHub Student Developer Pack](https://education.github.com/pack). Una vez aprobado tu acceso, solo tienes que ir a la página de socios y activarlos uno por uno.
 
-Detener el entorno frena el consumo de cómputo, pero un entorno conservado sigue ocupando almacenamiento. Cuando termines con un Codespace y no quieras que consuma espacio, recuerda hacer primero `git push` y luego eliminar el entorno. Si no tienes un método de pago vinculado, al superar la cuota se bloquea automáticamente el uso adicional
+### 1. Termius Pro y otras herramientas útiles
 
-Los [beneficios estudiantiles de Camber](https://education.github.com/pack#cambercloud) están más orientados al análisis de datos y experimentos de IA. La página oficial del Pack lista 40 horas de CPU, 5 horas de GPU, 50 GB de almacenamiento y 50 mensajes de agente al mes. Esto no equivale a tener un modelo concreto de GPU gratis de forma permanente; las especificaciones exactas y multiplicadores se consultan en la [documentación de Camber](https://docs.cambercloud.com/) y en su consola
+- **Termius Pro & Team**: El cliente SSH que más utilizo para conectarme a mis instancias de Alibaba Cloud y Azure. Tiene una interfaz impecable y sincroniza la configuración de hosts y claves entre múltiples dispositivos de forma cifrada. Te lo recuerdo una vez más: **no puedes solicitarlo directamente en su web con un correo `.edu.cn`; es obligatorio iniciar sesión vinculando el GitHub Student Pack**.
+- **GitHub Copilot Student**: Como mencioné antes, la antigua versión Pro ya no existe; lo que queda ahora es autocompletado de código ilimitado junto con una pequeña cuota de chat con modelos automáticos, lo cual sigue siendo bastante práctico para resolver tareas y armar estructuras de proyectos.
+- **Dominio gratis el primer año con Namecheap / Name.com**: Te permite conseguir un dominio `.me` o con ciertas extensiones específicas gratis durante el primer año, con SSL incluido. El segundo año se renueva a precio normal; si no quieres preocuparte por los costos de renovación, también puedes usar subdominios gratuitos (de lo que hablaré por separado más adelante).
+- **Sentry y 1Password**: Si estás desarrollando webs o apps y quieres monitorear errores en producción, puedes llevarte Sentry de paso. 1Password también te ofrece uno o dos años en el plan personal, que incluye gestión de claves SSH; al reclamarlo, presta atención a la configuración de renovación al vencimiento.
+- **Plataformas de cursos interactivos asociadas**: FrontendMasters (6 meses de desarrollo frontend), Educative (6 meses con acceso a más de 70 cursos prácticos), DataCamp (3 meses de ciencia de datos y Python) y Boot.dev (3 meses de backend y DevOps). Actívalos únicamente cuando de verdad tengas tiempo libre para estudiar, no los actives todos de golpe al inicio del semestre para que luego se venzan sin usar.
 
-### 4. IA, dominios y herramientas de aprendizaje dentro del GitHub Student Pack
+### 2. Heroku: 13 USD al mes, no te dan 312 USD de golpe
 
-- GitHub Copilot Student: disponible para estudiantes verificados; incluye autocompletado de código ilimitado junto con uso limitado de chat, agente y GitHub AI Credits; los modelos se asignan mediante selección automática, lo que no equivale a uso ilimitado de todos los modelos avanzados
-- Namecheap: registro del primer año de un dominio `.me` y un certificado SSL por un año; la renovación no es gratuita de por vida
-- Name.com: primer año gratuito para una selección de extensiones de dominio, incluidas `.app`, `.dev` y otras; el nombre, los requisitos y el precio de renovación se ven en las páginas de canje y pago
-- Educative: 6 meses de acceso a más de 70 cursos prácticos seleccionados; no desbloquea de por vida todo el catálogo
-- Boot.dev: 3 meses de membresía interactiva completa, ideal para estudiar backend y DevOps de forma intensiva
-- 1Password: 1 año de membresía individual; revisa antes cómo funciona la renovación posterior
+Para acceder al [acceso de estudiantes y preguntas frecuentes de Heroku](https://www.heroku.com/github-students), primero debes pasar la validación del Student Pack y tener al menos 18 años.
 
-### 5. Cómo combinar estos créditos estudiantiles para sacar adelante un proyecto real
+El crédito es de 13 dólares al mes durante 24 meses, lo que suma un máximo de 312 dólares. Lo que no consumas en el mes se pierde a fin de mes, no se acumula para el siguiente y tampoco se puede volver a solicitar. El crédito empieza a contar desde el día 1 del mes en que te lo aprueban, así que es más conveniente solicitarlo a inicios de mes.
 
-No hace falta activar a la vez todos los beneficios con límite de tiempo solo porque "valen varios cientos de dólares". Lo más sensato es definir primero un proyecto pequeño que puedas terminar (por ejemplo, una web de presentación para una asignatura, una API personal pequeña o una utilidad) y reclamar solo el par de cosas que realmente necesites:
+Sirve para cubrir los dynos Eco / Basic de la propia Heroku, Postgres y Key-Value Store; los complementos de pago de terceros no están incluidos. Requiere asociar una tarjeta bancaria válida y, si te excedes de la cuota, te cobrarán de verdad. Es ideal para correr un backend ligero, pero no es de esos servicios que reclamas y te olvidas.
 
-- **Frontend / blog**: sigue el [[astro-mizuki-blog-from-zero|tutorial de blog minimalista]] para subirlo a Cloudflare Pages y añádele un [[free-domain-and-web-community|dominio gratuito]]
-- **Entorno temporal para programar**: cuando tu ordenador se quede corto o cambies entre varios equipos, abre GitHub Codespaces (máquina de 2 núcleos, y acuérdate de detenerla al terminar)
-- **Backend ligero / base de datos**: empieza con la capa gratuita de MongoDB Atlas o el crédito de 50 USD, y para el backend elige Azure (sin tarjeta de crédito) o Heroku (manteniéndote dentro de los 13 USD mensuales)
-- **Servicios autoalojados 24/7**: levanta una máquina con el [[aliyun-student-300-voucher-guide|cupón estudiantil de Alibaba Cloud]] o el [[azure-students-100-credit-guide|crédito estudiantil de Azure]], y luego elige qué montar según esta [[2c2g-server-service-index|lista de servicios para servidores pequeños]]
+### 3. MongoDB: 50 USD de crédito para base de datos, no lo confundas con un saldo de 200 USD
 
-## Red y servidores
+El [acceso para estudiantes de MongoDB](https://www.mongodb.com/students) también va de la mano con el GitHub Student Pack. Esos 50 dólares son para crédito en la base de datos Atlas, no para servidores en la nube.
 
-El [portal educativo](https://glados.one/console/education) de [GLaDOS](https://glados.space/register)
+En la página dice que tiene un valor de 200 dólares, pero en realidad consiste en 50 dólares de crédito en Atlas más el derecho a un examen de certificación valorado en 150 dólares. Además, para presentar la certificación primero debes completar la ruta de aprendizaje correspondiente; no es que te den el título nada más reclamar el cupón. Para canjearlo debes vincular una tarjeta o PayPal, y tienes 90 días desde que se genera el código para asociarlo a tu organización. Para las tareas escolares normales, fíjate primero si el clúster gratuito M0 es suficiente; si te alcanza, no tengas prisa por cambiar a un clúster de pago.
+
+### 4. Codespaces y Camber: Entornos en la nube con cobro por uso
+
+El plan Pro que se detalla en la [explicación de facturación de Codespaces](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces) incluye 180 horas-núcleo mensuales y 20 GB-mes de almacenamiento, y se desbloquea directamente con el Student Pack.
+
+Ojo, las horas-núcleo no son horas reloj: abrir un entorno de 2 núcleos durante 1 hora consume 2 horas-núcleo (rinde unas 90 horas), uno de 4 núcleos consume 4 horas (45 horas en total), y uno de 8 núcleos consume 8 horas (22.5 horas en total). Al apagarlo se detiene el consumo de cómputo, pero los entornos que dejes guardados siguen ocupando almacenamiento. Recuerda hacer un `git push` al terminar de programar y borrar los entornos que ya no uses. Si no tienes vinculada una tarjeta, el servicio se detendrá automáticamente si excedes el límite, sin cargos inesperados.
+
+Los [beneficios estudiantiles de Camber](https://education.github.com/pack#cambercloud) están más enfocados en análisis de datos y experimentos de IA, ofreciendo al mes 40 horas de CPU, 5 horas de GPU, 50 GB de almacenamiento y 50 mensajes de Agent. Las especificaciones de las tarjetas gráficas y el factor de conversión se rigen en tiempo real por la [documentación de Camber](https://docs.cambercloud.com/) y lo que muestre la consola.
+
+## Descuento educativo de Apple y un par de menciones rápidas
+
+En cuanto a hardware, es muy raro que las grandes marcas en China ofrezcan precios reducidos permanentes para estudiantes durante todo el año; la Tienda Educativa de Apple es de las pocas excepciones que mantiene este tipo de promociones a largo plazo.
+
+Puedes realizar la verificación en el sitio web oficial a través de UNiDAYS o CHSI con Alipay; también sirve llevar tu credencial de estudiante a una tienda física (Apple Store). Con esto, puedes ahorrarte desde unos cientos hasta más de mil yuanes en Macs y iPads durante todo el año, y el AppleCare+ también tiene descuento. Si coincide con la temporada de "Regreso a clases" entre julio y septiembre, a menudo regalan unos AirPods o un Apple Pencil de extra. Por cierto, la versión para estudiantes de Apple Music cuesta solo unos 6 RMB al mes, con el mismo catálogo que la versión individual, ideal para quienes escuchan mucha música.
+
+En cuanto a CARSI, los portales de software original de cada escuela y los boletos de tren con descuento de 12306, son cosas que casi todo el mundo conoce, así que solo las menciono de pasada. Si estás en casa durante las vacaciones y necesitas descargar artículos académicos, búscalo mediante CARSI sin tener que conectarte a la VPN de tu universidad; si vas a instalar Office o MATLAB, fíjate primero si tu escuela cuenta con licencias originales, y recuerda realizar la validación anual de 12306 mediante CHSI.
+
+## No actives todos estos créditos de golpe; elige un proyecto pequeño para ponerlos a prueba
+
+No hace falta que te dejes deslumbrar por eso de que "vale cientos de dólares" y reclames todos los cupones temporales el mismo día. Lo ideal es definir primero un objetivo pequeño e ir pidiendo solo lo que vayas necesitando:
+
+- **Crear un blog personal o página de portafolio**: Súbelo a Cloudflare Pages siguiendo el [[astro-mizuki-blog-from-zero|Tutorial de blog minimalista]] y configúrale un [[free-domain-and-web-community|Dominio gratuito]] (por cierto, el antes popular DNSHE recortó recientemente la cuota para cuentas nuevas y añadió una opción de pago para actualizar a permanente; si quieres una alternativa totalmente gratuita, puedes revisar el `dpdns.org` de DigitalPlat, is-a.dev o ClouDNS, he actualizado todos los detalles en el post de dominios gratuitos).
+- **Si tu computadora no da para más o necesitas programar en un dispositivo temporal**: Levanta una máquina de 2 núcleos en GitHub Codespaces y apágala en cuanto termines.
+- **Si tus tareas escolares requieren un backend ligero y base de datos**: Para la base de datos usa primero el plan gratuito M0 de MongoDB Atlas o el crédito de 50 USD; para el backend, recurre a Azure (que no te pide tarjeta) o a Heroku manteniéndote bajo el límite de los 13 USD al mes.
+- **Si quieres tener corriendo servicios autohospedados las 24 horas**: Levanta una pequeña máquina virtual con el [[aliyun-student-300-voucher-guide|Cupón de 300 RMB de Alibaba Cloud]] o el [[azure-students-100-credit-guide|Crédito para estudiantes de Azure]], y para ver qué servicios correr puedes revisar la [[2c2g-server-service-index|Lista de servicios para servidores pequeños]].
+
+## Redes y servidores
+
+[GLaDOS](https://glados.space/register) y su [acceso educativo](https://glados.one/console/education)
 
 GLaDOS Education ofrece:
-1. Si eres estudiante o profesor de secundaria a universidad (en China), puedes obtener gratis el plan educativo de 360 días de GLaDOS
-2. Si eres estudiante o profesor de una facultad de medicina (en China), puedes obtener gratis el Pro Plan de 360 días de GLaDOS
-3. Si eres estudiante fuera de China continental, puedes obtener gratis el plan educativo de 14 días de GLaDOS (también vale edu.kg)
-4. Es una promoción de un solo uso
-5. Admite 3 dispositivos activos y hasta 100 GB de tráfico al mes; son servidores económicos (no optimizados para contenido en streaming), sin desbloqueo de Netflix ni funciones avanzadas
+1. Si eres estudiante o docente de bachillerato a universidad (en China), puedes obtener de forma gratuita el Plan Educativo de GLaDOS por 360 días.
+2. Si eres estudiante o docente de una facultad de medicina (en China), puedes obtener gratis el Plan Pro de GLaDOS por 360 días.
+3. Si eres estudiante fuera de China continental, puedes obtener gratis el Plan Educativo de GLaDOS por 14 días (los correos edu.kg también aplican).
+4. Esta promoción es de un único uso.
+5. Soporta hasta 3 dispositivos activos, con un límite mensual de hasta 100 GB de tráfico. Se clasifica como servidores económicos (no optimizados para contenido en streaming), no desbloquea Netflix y no incluye funciones avanzadas.
 
-Para registrarte puedes usar este código de invitación: `JZELF-GSULR-G5LFS-BD1S4`
+Para registrarte puedes usar este código de invitación: `JZELF-GSULR-G5LFS-BD1S4`.
 
-Si al final decides pagar, puedes poner mi código promocional `AMIYADESI` al pasar por caja; pagando con Alipay aplica un 10 % de descuento
+Si decides pagar por algún servicio, puedes ingresar mi código de descuento `AMIYADESI` al pasar por caja; obtendrás un 10 % de descuento si pagas con Alipay.
 
-El cupón de 300 yuanes del [portal estudiantil de Alibaba Cloud](https://university.aliyun.com/course/promotion25-activity?clubTaskBiz=subTask..12655012..10273..&userCode=gv5jbukv) no es dinero en efectivo y tampoco sirve para todos los productos
+El cupón de 300 RMB del [Acceso para estudiantes de Alibaba Cloud](https://university.aliyun.com/course/promotion25-activity?clubTaskBiz=subTask..12655012..10273..&userCode=gv5jbukv) no es dinero en efectivo, ni se puede usar para descontar cualquier tipo de producto.
 
-Si quieres comprar ECS, servidores ligeros, API de Bailian o Wuying, mételos primero en el carrito y compruébalo en la página de pago
+Si quieres comprar ECS, Servidores Ligeros, API de Bailian o Wuying, agrégalos primero al carrito de compras y fíjate en la página de pago.
 
-Mis tropiezos reales y varias opciones recomendables están en [[aliyun-student-300-voucher-guide|Qué se puede comprar con el cupón estudiantil de 300 yuanes de Alibaba Cloud]]
+Mis tropiezos reales y las distintas alternativas recomendadas las escribí en [[aliyun-student-300-voucher-guide|Qué puedes comprar con el cupón de 300 RMB para estudiantes de Alibaba Cloud]].
 
-Si tu página solo va a alojar un proyecto de clase, documentación o un portafolio, usa primero [GitHub Pages](https://pages.github.com/) o [Cloudflare Pages](https://pages.cloudflare.com/); toca un servidor solo cuando eso ya no te alcance
+Si tu web es únicamente para publicar proyectos escolares, documentación o portafolios, usa primero [GitHub Pages](https://pages.github.com/) o [Cloudflare Pages](https://pages.cloudflare.com/); si ves que te queda corto, recién ahí ponte a trastear con servidores.
 
-## OSCA Alliance Cloud: almacenamiento para universidades e investigación
+## OSCA Alliance Cloud: Almacenamiento en la nube para universidades e instituciones científicas
 
-Además de los paquetes para estudiantes, puedes explorar [OSCA Alliance Cloud](https://user-ocloud.ihep.ac.cn/). Es un proyecto de almacenamiento en la nube de interés público de la Open Science Computing Alliance, operado y mantenido por el centro de computación del Instituto de Física de Altas Energías de la Academia China de Ciencias. Ofrece almacenamiento y acceso a datos entre sitios para universidades e instituciones de investigación. Es compatible con S3: puedes gestionar archivos en la web o conectarte con herramientas S3 para proyectos de clase y datos de investigación.
+Además del Student Pack, también puedes echarle un ojo a [OSCA Alliance Cloud](https://user-ocloud.ihep.ac.cn/). Se trata de un proyecto de almacenamiento en la nube de carácter público y sin fines de lucro de la Open Science Computing Alliance (OSCA), operado y mantenido por el Centro de Computación del Instituto de Física de Altas Energías de la Academia China de Ciencias (IHEP, CAS). Ofrece almacenamiento y acceso a datos multisitio para universidades e instituciones de investigación científica. Es totalmente compatible con S3, lo que permite administrar archivos mediante interfaz web o conectarse con herramientas S3, adaptándose muy bien a las necesidades de almacenamiento de proyectos académicos y datos de investigación científica.
 
-Regístrate en el [portal de usuarios](https://user-ocloud.ihep.ac.cn/) y envía tu cuenta para revisión. Si tu institución admite CARSI, también puedes iniciar sesión mediante CARSI. Tras la aprobación podrás consultar y utilizar los recursos asignados a tu cuenta. La [guía oficial de inicio rápido](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fquick-start%2Fquick-start.html) explica el registro, el acceso y el uso; consulta en tu cuenta y en la plataforma la capacidad disponible y las condiciones.
+Regístrate y envía tu solicitud en el [acceso de usuario](https://user-ocloud.ihep.ac.cn/); si tu escuela soporta la autenticación unificada de CARSI, también puedes iniciar sesión a través de ella. Una vez aprobada tu cuenta, podrás ver y utilizar los recursos asignados. El registro, inicio de sesión y la demostración de uso se detallan en la [Guía rápida oficial](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fquick-start%2Fquick-start.html); la capacidad disponible y las condiciones de uso específicas dependerán de la información publicada en tu cuenta y en la plataforma.
 
-### Cómo usar 1 TB: dos buckets de 512 GB
+### Cómo usar 1 TB: Dividirlo en dos buckets de 512 GB
 
-Lo que recibí fue una **cuota total de 1 TB**, y a cada bucket se le pueden asignar 512 GB, así que con dos buckets puedes usar el espacio por separado. En la consola web, abre 桶列表 (lista de buckets), haz clic en 创建桶 (crear bucket), escribe el nombre del bucket y fija su cuota en 512 GB; después crea el segundo bucket de la misma forma.
+En mi caso, lo que recibí fue una **cuota total de 1 TB**, asignando 512 GB a cada bucket; puedes crear dos buckets para mantener el espacio dividido. Al crearlos, dirígete a "Lista de buckets" (桶列表) en la consola web, haz clic en "Crear bucket" (创建桶), introduce un nombre y establece la cuota en 512 GB; luego, repite el mismo procedimiento para el segundo bucket.
 
-El nombre de un bucket no se puede cambiar después de crearlo. Solo admite minúsculas, números y guiones, y el sistema le añade tu ID de usuario como prefijo. Cuando lo montes más adelante, copia el **nombre completo del bucket** que muestra la consola.
+Ten en cuenta que el nombre del bucket no se puede modificar una vez creado. Los nombres solo pueden contener letras minúsculas, números y guiones, y el sistema les añadirá el prefijo de tu ID de usuario. Al momento de montarlos, asegúrate de copiar el **nombre completo del bucket** tal como se muestra en la consola.
 
-Monté los dos buckets como las unidades `X:` e `Y:` de Windows, así que en Este equipo aparecen como dos unidades separadas:
+He montado cada uno de los dos buckets en Windows bajo las letras `X:` y `Y:`, por lo que en "Este equipo" aparecen como dos discos independientes:
 
-![Los dos buckets de 512 GB de OSCA montados como las unidades X e Y en Windows](osca-windows-drives.png)
+![Los dos buckets de 512 GB de OSCA montados en Windows como discos X e Y](osca-windows-drives.png)
 
-Estas dos unidades son los dos buckets en la nube; no amplían el disco de tu ordenador. La cuota total de la cuenta y la capacidad asignable se pueden consultar en la consola.
+Estos dos discos corresponden a los dos buckets en la nube, no representan una ampliación real de tu disco duro físico. Puedes consultar la cuota total de tu cuenta y la capacidad asignable desde la consola.
 
-### Montarlo en Windows y usarlo como un disco local
+### Montaje en Windows para acceder como un disco local
 
-Uso JCli, el cliente de línea de comandos de OSCA, junto con WinFsp. El ejemplo usa dos letras de unidad libres, `X:` e `Y:`:
+Para realizar el montaje, utilizo el cliente de línea de comandos JCli de OSCA en combinación con WinFsp. A continuación, muestro el procedimiento tomando como ejemplo las letras de unidad disponibles `X:` y `Y:`:
 
-1. Instala primero [WinFsp](https://winfsp.dev/rel/) y descarga la versión de Windows adecuada para tu equipo desde la [guía oficial de descarga de JCli](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Finstall.html); deja `jcli.exe` en un lugar fácil de encontrar.
-2. Inicia sesión en la consola de OSCA. Las claves de acceso AK y SK están en 密钥管理 (gestión de claves), y la dirección de la pasarela S3, en 网关列表 (lista de pasarelas). Las claves son las credenciales de tu cuenta: guárdalas bien y no se las envíes a nadie.
-3. Abre PowerShell en la carpeta donde está `jcli.exe`, ejecuta el siguiente comando e introduce la AK, la SK, la dirección de la pasarela y el nombre del bucket cuando se te pidan para completar la autenticación:
+1. Primero instala [WinFsp](https://winfsp.dev/rel/) y luego descarga la versión de Windows correspondiente para tu equipo desde las [Instrucciones oficiales de descarga de JCli](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Finstall.html). Coloca `jcli.exe` en un directorio de fácil acceso.
+2. Inicia sesión en la consola de OSCA, revisa tus claves de acceso AK y SK en "Gestión de claves" (密钥管理), y consulta la dirección de tu puerta de enlace S3 en "Lista de pasarelas" (网关列表). Las claves son las credenciales de tu cuenta, así que resguárdalas bien y nunca las compartas.
+3. Abre PowerShell en el directorio donde se encuentra `jcli.exe`, ejecuta el siguiente comando e introduce la AK, SK, dirección de pasarela S3 y nombre del bucket conforme te lo solicite el sistema para completar la autenticación:
 
 ```powershell
 .\jcli.exe auth
 ```
 
-4. Con los dos nombres completos de bucket de la consola, ejecuta los siguientes comandos para montarlos en dos letras de unidad **que aún no estén en uso**. Sustituye `nombre-completo-del-primer-bucket` y `nombre-completo-del-segundo-bucket` por los nombres de tus buckets:
+4. Utiliza los dos nombres completos de los buckets obtenidos de la consola para ejecutar los comandos que se muestran a continuación, montándolos en dos letras de unidad que **estén libres**. Reemplaza `第一个桶的完整名称` y `第二个桶的完整名称` con los nombres reales de tus propios buckets:
 
 ```powershell
-.\jcli.exe mount -bucket "nombre-completo-del-primer-bucket" -f X:
-.\jcli.exe mount -bucket "nombre-completo-del-segundo-bucket" -f Y:
+.\jcli.exe mount -bucket "第一个桶的完整名称" -f X:
+.\jcli.exe mount -bucket "第二个桶的完整名称" -f Y:
 ```
 
-Al terminar, abre Este equipo y podrás explorar y gestionar los archivos de ambos buckets como si fueran un disco. Para más opciones y otros sistemas, consulta la [guía oficial de montaje de JCli](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Fmount.html).
+Al finalizar, abre "Este equipo" y podrás navegar y gestionar los archivos de ambos buckets tal como si se tratara de unidades de almacenamiento locales. Para más parámetros y operaciones en otros sistemas operativos, consulta las [Instrucciones oficiales de montaje de JCli](https://ocloud.ihep.ac.cn/docs?slug=%2Fdocs%2Fosca-oss%2Fclient%2Fjcli%2Fmount.html).
 
-La lectura y la escritura en una unidad montada dependen de la red, y JCli también usa una caché local que escribe en segundo plano. Después de copiar archivos importantes, comprueba en la consola web que la subida ha terminado y guarda una copia de seguridad aparte. Sigue sin ser lo mismo que un disco local de verdad.
+Ten en cuenta que la velocidad de lectura y escritura del disco montado depende por completo de tu conexión a internet; JCli utiliza caché local y realiza escrituras asíncronas en segundo plano. Te recomiendo comprobar en la consola web que la carga de archivos importantes haya concluido con éxito tras copiarlos, y mantener siempre un respaldo independiente de los mismos. Presenta diferencias respecto a un disco duro físico local convencional, ya que estará subiendo archivos constantemente; a menos que estés conectado por Wi-Fi, lo ideal es conectarlo y desconectarlo según sea necesario. Para facilitarlo, yo mismo tengo un script de conexión y desconexión en mi escritorio.
