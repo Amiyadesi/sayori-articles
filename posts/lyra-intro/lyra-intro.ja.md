@@ -13,7 +13,7 @@ tags:
   - Lyra
 category: 個人記録
 draft: false
-alias: []
+alias: ""
 lang: ja
 translationKey: posts/lyra-intro/lyra-intro
 ---

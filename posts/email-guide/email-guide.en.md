@@ -13,7 +13,7 @@ tags:
   - Edu Email
 category: Tutorials & Guides
 draft: false
-alias: []
+alias: ""
 lang: en
 translationKey: posts/email-guide/email-guide
 ---

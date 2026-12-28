@@ -13,7 +13,7 @@ tags:
   - E-mail educacional
 category: Tutoriais e guias
 draft: false
-alias: []
+alias: ""
 lang: pt-BR
 translationKey: posts/email-guide/email-guide
 ---

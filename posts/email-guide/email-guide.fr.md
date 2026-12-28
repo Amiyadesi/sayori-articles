@@ -13,7 +13,7 @@ tags:
   - E-mail universitaire
 category: Tutoriels et guides
 draft: false
-alias: []
+alias: ""
 lang: fr
 translationKey: posts/email-guide/email-guide
 ---

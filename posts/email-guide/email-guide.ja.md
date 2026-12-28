@@ -13,7 +13,7 @@ tags:
   - 教育用メール
 category: チュートリアル・ガイド
 draft: false
-alias: []
+alias: ""
 lang: ja
 translationKey: posts/email-guide/email-guide
 ---

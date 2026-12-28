@@ -13,7 +13,7 @@ tags:
   - Lyra
 category: Journal personnel
 draft: false
-alias: []
+alias: ""
 lang: fr
 translationKey: posts/lyra-intro/lyra-intro
 ---

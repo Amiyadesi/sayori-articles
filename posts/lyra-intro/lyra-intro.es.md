@@ -13,7 +13,7 @@ tags:
   - Lyra
 category: Diario personal
 draft: false
-alias: []
+alias: ""
 lang: es
 translationKey: posts/lyra-intro/lyra-intro
 ---

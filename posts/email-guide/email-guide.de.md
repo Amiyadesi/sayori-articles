@@ -13,7 +13,7 @@ tags:
   - Uni-Mail
 category: Anleitungen & Tutorials
 draft: false
-alias: []
+alias: ""
 lang: de
 translationKey: posts/email-guide/email-guide
 ---

@@ -13,7 +13,7 @@ tags:
   - 教育邮箱
 category: 教程教学
 draft: false
-alias: []
+alias: ""
 lang: zh-CN
 translationKey: posts/email-guide/email-guide
 ---

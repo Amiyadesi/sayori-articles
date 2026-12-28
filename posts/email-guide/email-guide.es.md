@@ -13,7 +13,7 @@ tags:
   - Correo educativo
 category: Tutoriales y guías
 draft: false
-alias: []
+alias: ""
 lang: es
 translationKey: posts/email-guide/email-guide
 ---

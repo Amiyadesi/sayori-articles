@@ -13,7 +13,7 @@ tags:
   - Lyra
 category: Registros pessoais
 draft: false
-alias: []
+alias: ""
 lang: pt-BR
 translationKey: posts/lyra-intro/lyra-intro
 ---

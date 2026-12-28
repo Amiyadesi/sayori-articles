@@ -13,7 +13,7 @@ tags:
   - 교육용 이메일
 category: 튜토리얼 및 가이드
 draft: false
-alias: []
+alias: ""
 lang: ko
 translationKey: posts/email-guide/email-guide
 ---

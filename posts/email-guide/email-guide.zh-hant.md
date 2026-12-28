@@ -13,7 +13,7 @@ tags:
   - 教育郵箱
 category: 教程教學
 draft: false
-alias: []
+alias: ""
 lang: zh-Hant
 translationKey: posts/email-guide/email-guide
 ---
