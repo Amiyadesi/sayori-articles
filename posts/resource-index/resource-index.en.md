@@ -138,7 +138,7 @@ Organization rules:
 | [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | OpenClaw skill collection. | See categories and skill organization methods. | Open-source repo, check License. |
 | [agency-agents](https://github.com/msitarzewski/agency-agents?tab=readme-ov-file#-multi-tool-integrations) | AI Agent role library. | Learn multi-Agent division of labor and prompt structure. | Open-source repo, check License. |
 | [claude-desktop-app](https://github.com/pretend1111/claude-desktop-app) | Claude desktop assistant project. | See implementation or run locally. | Requires Claude API, pay attention to key security. |
-| [free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) | List of free LLM API resources. | Do your research, don't just push production traffic to it. | Free resources are unstable; self-check security and terms. |
+| [awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) | List of free LLM API resources. | Do your research, don't just push production traffic to it. | Free resources are unstable; self-check security and terms. |
 | [HuntScreens](https://huntscreens.com/zh) | AI tool/product discovery. | Find new tools by category. | Navigation site, conditions vary for each tool. |
 | [Inferri](https://inferri.com/zh-CN) | AI open-source project navigation. | Search for projects and trends. | Navigation site, Licenses vary for each project. |
 | [AIHOT](https://aihot.virxact.com/) | AI tool navigation. | Check by category. | Navigation site, conditions vary for each tool. |

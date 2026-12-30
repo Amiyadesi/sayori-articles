@@ -143,7 +143,7 @@ draft: false
 | [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | OpenClaw 스킬 모음. | 카테고리와 스킬 구성 방식 참고. | 오픈소스 저장소, License 확인. |
 | [agency-agents](https://github.com/msitarzewski/agency-agents?tab=readme-ov-file#-multi-tool-integrations) | AI 에이전트 역할 라이브러리. | 멀티 에이전트 분업과 프롬프트 구조 학습. | 오픈소스 저장소, License 확인. |
 | [claude-desktop-app](https://github.com/pretend1111/claude-desktop-app) | Claude 데스크톱 어시스턴트 프로젝트. | 구현 방식 확인 또는 로컬 실행. | Claude API 필요, 키 보안 주의. |
-| [free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) | 무료 LLM API 리소스 목록. | 리서치용으로만 쓰고 프로덕션 트래픽을 직접 연결하지 말 것. | 무료 리소스는 불안정하므로 보안성과 약관 자체 확인 필요. |
+| [awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) | 무료 LLM API 리소스 목록. | 리서치용으로만 쓰고 프로덕션 트래픽을 직접 연결하지 말 것. | 무료 리소스는 불안정하므로 보안성과 약관 자체 확인 필요. |
 | [HuntScreens](https://huntscreens.com/zh) | AI 도구/제품 발굴. | 카테고리별로 새 도구 찾기. | 내비게이션 사이트, 도구마다 조건 상이. |
 | [Inferri](https://inferri.com/zh-CN) | AI 오픈소스 프로젝트 내비게이션. | 프로젝트와 트렌드 검색. | 내비게이션 사이트, 프로젝트마다 License 상이. |
 | [AIHOT](https://aihot.virxact.com/) | AI 도구 내비게이션. | 카테고리별로 조회. | 내비게이션 사이트, 도구마다 조건 상이. |

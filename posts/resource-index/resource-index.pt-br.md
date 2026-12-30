@@ -142,7 +142,7 @@ Regras de organização:
 | [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | Coletânea de skills do OpenClaw. | Ver categorias e formas de organizar skills. | Repositório open source; ver License. |
 | [agency-agents](https://github.com/msitarzewski/agency-agents?tab=readme-ov-file#-multi-tool-integrations) | Biblioteca de personas/papéis de agente de IA. | Estudar divisão multiagente e estrutura de prompts. | Repositório open source; ver License. |
 | [claude-desktop-app](https://github.com/pretend1111/claude-desktop-app) | Projeto de assistente desktop do Claude. | Ver como é implementado ou rodar localmente. | Exige API do Claude; cuidado com segurança das chaves. |
-| [free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) | Lista de recursos gratuitos de API de LLM. | Usar para pesquisa; não jogar tráfego de produção direto nisso. | Recursos gratuitos são instáveis; verificar segurança e termos por conta própria. |
+| [awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) | Lista de recursos gratuitos de API de LLM. | Usar para pesquisa; não jogar tráfego de produção direto nisso. | Recursos gratuitos são instáveis; verificar segurança e termos por conta própria. |
 | [HuntScreens](https://huntscreens.com/zh) | Descoberta de ferramentas/produtos de IA. | Achar ferramentas novas por categoria. | Site diretório; condições variam por ferramenta. |
 | [Inferri](https://inferri.com/zh-CN) | Diretório de projetos open source de IA. | Buscar projetos e tendências. | Site diretório; cada projeto tem sua License. |
 | [AIHOT](https://aihot.virxact.com/) | Diretório de ferramentas de IA. | Consultar por categoria. | Site diretório; condições variam por ferramenta. |
