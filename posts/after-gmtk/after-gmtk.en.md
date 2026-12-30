@@ -2,9 +2,9 @@
 title: Reflections After GMTK Jam
 published: 2026-07-27
 created: 2026-07-27
-updated: 2026-10-17
-lastEdited: 2026-10-17
-updateCount: 3
+updated: 2026-12-30
+lastEdited: 2026-12-30
+updateCount: 4
 description: In the last six hours of GMTK Jam, I cut down the unfinished puzzles and submitted a small game that was actually playable.
 image: ""
 tags: ["Summer 2026","Game Jam","Game Development","Growth Reflection"]
@@ -14,6 +14,8 @@ alias: ""
 lang: en
 translationKey: posts/after-gmtk/after-gmtk
 ---
+
+I also made a video version of this post. Watch it [in Chinese on Bilibili](https://www.bilibili.com/video/BV1PQ2MzYEMp/).
 
 # It's done, but I can't be happy about it.
 GMTK is done, here's the link: [Last Minute Echo by Amiya_desi](https://amiya-desi.itch.io/last-minute-echo). In the end, it turned out to be just a small game. Even though it's at least a complete little game with win and loss conditions, I can't feel happy about it at all.

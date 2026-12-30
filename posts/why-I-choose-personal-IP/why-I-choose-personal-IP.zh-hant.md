@@ -2,9 +2,9 @@
 title: AI時代新生存方法論：PIP理論
 published: 2026-12-17
 created: 2026-12-17
-updated: 2026-12-17
-lastEdited: 2026-12-17
-updateCount: 0
+updated: 2026-12-30
+lastEdited: 2026-12-30
+updateCount: 1
 description: 面對日新月異的 AI 時代，我在想，怎樣才能脫穎而出？
 image: ""
 tags:
@@ -17,6 +17,9 @@ alias: ""
 lang: zh-Hant
 translationKey: posts/why-I-choose-personal-IP/why-I-choose-personal-IP
 ---
+
+這篇文章我也做成了視頻：[B 站 · 中文版](https://www.bilibili.com/video/BV1pwSezCEZu/) / [YouTube · 英文版](https://youtu.be/v_glMS_eo4A)
+
 # 序
 
 從今年年初的 GPT-5.3-Codex，到寫下這篇文章時的 GPT-6.3-Astra，版本號只加了個一，但對於我乃至整個世界而言，這一年 AI 所帶來的變化卻是前所未有的

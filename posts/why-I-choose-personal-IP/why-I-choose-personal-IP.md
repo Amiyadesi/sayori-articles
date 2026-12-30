@@ -2,9 +2,9 @@
 title: AI时代新生存方法论：PIP理论
 published: 2026-12-17
 created: 2026-12-17
-updated: 2026-12-17
-lastEdited: 2026-12-17
-updateCount: 0
+updated: 2026-12-30
+lastEdited: 2026-12-30
+updateCount: 1
 description: 面对日新月异的AI时代，我对于如果在其中突出的思考
 image: ""
 tags:
@@ -15,6 +15,9 @@ category: 主观思考
 draft: false
 alias: ""
 ---
+
+这篇文章我也做成了视频：[B 站 · 中文版](https://www.bilibili.com/video/BV1pwSezCEZu/) / [YouTube · 英文版](https://youtu.be/v_glMS_eo4A)
+
 # 序
 
 从今年年初的 GPT-5.3-Codex，到写下这篇文章时的 GPT-6.3-Astra，版本号只加了个一，但对于我乃至整个世界而言，这一年 AI 所带来的变化却是前所未有的

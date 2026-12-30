@@ -2,9 +2,9 @@
 title: GmtkJam之後的總結
 published: 2026-07-27
 created: 2026-07-27
-updated: 2026-10-17
-lastEdited: 2026-10-17
-updateCount: 3
+updated: 2026-12-30
+lastEdited: 2026-12-30
+updateCount: 4
 description: GMTK Jam 最後六小時，我砍掉做不完的謎題，交出了一個真正能玩完的小遊戲
 image: ""
 tags:
@@ -18,6 +18,8 @@ alias: ""
 lang: zh-Hant
 translationKey: posts/after-gmtk/after-gmtk
 ---
+
+這篇文章我也做成了視頻：[B 站 · 中文版](https://www.bilibili.com/video/BV1PQ2MzYEMp/)
 
 # 做完了，卻高興不起來
 gtmk做完了，鏈接在這裡，[Last Minute Echo by Amiya_desi](https://amiya-desi.itch.io/last-minute-echo)，最後沒想到卻只做成了一個小遊戲，雖然至少來說是一個完整的有勝利和失敗的小遊戲吧，我卻一點也高興不起來

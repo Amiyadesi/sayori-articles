@@ -2,9 +2,9 @@
 title: 虚拟娘化Amiya_desi，详细介绍
 published: 2026-12-22
 created: 2026-12-22
-updated: 2026-12-22
-lastEdited: 2026-12-22
-updateCount: 0
+updated: 2026-12-30
+lastEdited: 2026-12-30
+updateCount: 1
 description: 鼠标呆毛、窗口发卡、手表和笔，顺便看看站长是怎么用三个能力跳过一个坑的（雾
 image: ""
 tags:
@@ -16,6 +16,8 @@ alias: ""
 lang: zh-CN
 translationKey: posts/amiya-desi-intro/amiya-desi-intro
 ---
+
+这篇文章我也做成了视频：[B 站 · 中文版](https://www.bilibili.com/video/BV1Zx1fzbEte/)
 
 # 大家好，我是 Amiya_desi
 

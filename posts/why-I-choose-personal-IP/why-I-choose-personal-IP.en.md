@@ -2,9 +2,9 @@
 title: "A New Way to Survive the Age of AI: PIP Theory"
 published: 2026-12-17
 created: 2026-12-17
-updated: 2026-12-17
-lastEdited: 2026-12-17
-updateCount: 0
+updated: 2026-12-30
+lastEdited: 2026-12-30
+updateCount: 1
 description: "Some thoughts on how to stand out when AI changes by the day."
 image: ""
 tags:
@@ -17,6 +17,9 @@ alias: ""
 lang: en
 translationKey: posts/why-I-choose-personal-IP/why-I-choose-personal-IP
 ---
+
+I also made a video version of this post. Watch it [in English on YouTube](https://youtu.be/v_glMS_eo4A) or [in Chinese on Bilibili](https://www.bilibili.com/video/BV1pwSezCEZu/).
+
 # A few words first
 
 We started the year with GPT-5.3-Codex, and as I write this, we’re on GPT-6.3-Astra. The version number’s only gone up by one. But I’ve never seen AI change so many things in a single year, in my own life or in the world at large.

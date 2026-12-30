@@ -2,9 +2,9 @@
 title: 虛擬娘化Amiya_desi，詳細介紹
 published: 2026-12-22
 created: 2026-12-22
-updated: 2026-12-22
-lastEdited: 2026-12-22
-updateCount: 0
+updated: 2026-12-30
+lastEdited: 2026-12-30
+updateCount: 1
 description: 鼠標呆毛、窗口髮卡、手錶和筆，順便看看站長是怎麼用三個能力跳過一個坑的（霧
 image: ""
 tags:
@@ -16,6 +16,8 @@ alias: ""
 lang: zh-Hant
 translationKey: posts/amiya-desi-intro/amiya-desi-intro
 ---
+
+這篇文章我也做成了視頻：[B 站 · 中文版](https://www.bilibili.com/video/BV1Zx1fzbEte/)
 
 # 大家好，我是 Amiya_desi
 

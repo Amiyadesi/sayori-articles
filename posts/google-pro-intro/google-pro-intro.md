@@ -2,9 +2,9 @@
 title: 你买的是 Google AI Pro，又不是 Gemini Pro
 published: 2026-12-15
 created: 2026-12-15
-updated: 2026-12-23
-lastEdited: 2026-12-23
-updateCount: 2
+updated: 2026-12-30
+lastEdited: 2026-12-30
+updateCount: 3
 description: 黑五上车 Google AI Pro，除了 Gemini 和氖龙组合，还有 Colab 每月 200 CU、开发者赠金和 Flow。听了评论区的建议，拿下一期视频试了试动画和配乐，顺便弄清了那 10 刀到底怎么用。
 image: ""
 tags:
@@ -16,6 +16,9 @@ alias: ""
 lang: zh-CN
 translationKey: posts/google-pro-intro/google-pro-intro
 ---
+
+这篇也有视频版，最新一期在这里：[B 站 · 中文版](https://www.bilibili.com/video/BV14KUpz7Eo8/) / [YouTube · 英文版](https://youtu.be/Rw1gXx7F_Fc)
+
 # 起因
 
 黑五上车买了一个年付半价的 Google AI Pro，也是终于有了一个长期保障了

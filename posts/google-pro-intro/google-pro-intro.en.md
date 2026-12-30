@@ -2,9 +2,9 @@
 title: "You Bought Google AI Pro, Not Just Gemini Pro"
 published: 2026-12-15
 created: 2026-12-15
-updated: 2026-12-23
-lastEdited: 2026-12-23
-updateCount: 2
+updated: 2026-12-30
+lastEdited: 2026-12-30
+updateCount: 3
 description: "I bought Google AI Pro on Black Friday. Beyond Gemini and the Neon-Dragon combo, there are 200 Colab compute units a month, developer credits and Flow. I tried animating and scoring my next video on readers’ advice, and figured out how to use that $10."
 image: ""
 tags:
@@ -16,6 +16,9 @@ alias: ""
 lang: en
 translationKey: posts/google-pro-intro/google-pro-intro
 ---
+
+Prefer video? Watch the latest episode [in English on YouTube](https://youtu.be/Rw1gXx7F_Fc) or [in Chinese on Bilibili](https://www.bilibili.com/video/BV14KUpz7Eo8/).
+
 # How This Started
 
 I hopped on a half-price annual deal for Google AI Pro on Black Friday, so I finally have some long-term peace of mind.

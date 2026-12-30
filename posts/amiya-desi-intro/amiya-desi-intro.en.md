@@ -2,9 +2,9 @@
 title: "A Closer Look at My Gender-Bent Virtual Persona, Amiya_desi"
 published: 2026-12-22
 created: 2026-12-22
-updated: 2026-12-22
-lastEdited: 2026-12-22
-updateCount: 0
+updated: 2026-12-30
+lastEdited: 2026-12-30
+updateCount: 1
 description: A mouse-shaped ahoge, a window hair clip, a watch and a pen—and how I used three abilities to skip a pitfall.
 image: ""
 tags:
@@ -16,6 +16,8 @@ alias: ""
 lang: en
 translationKey: posts/amiya-desi-intro/amiya-desi-intro
 ---
+
+I also made a video version of this post. Watch it [in Chinese on Bilibili](https://www.bilibili.com/video/BV1Zx1fzbEte/).
 
 # Hello everyone, I'm Amiya_desi
 
